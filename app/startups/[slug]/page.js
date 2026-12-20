@@ -1,6 +1,7 @@
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import Drawing from "../../../components/Drawings";
+import SiteHeader from "../../../components/SiteHeader";
+import Stage from "../../../components/Stage";
 import { getStartup, getStartups, themeOf } from "../../../lib/startups";
 
 export const dynamicParams = false;
@@ -69,14 +70,14 @@ export default async function StartupPage({ params }) {
   return (
     <main style={themeOf(s)}>
       <header>
-        <nav><Link href="/">All startups</Link></nav>
+        <SiteHeader />
         <div className="two">
           <div>
             <p className="tag">{s.name} · {s.place} · {s.field}</p>
             <h1>{s.headline}</h1>
             <p>{s.summary}</p>
           </div>
-          <Drawing name={s.slug} label={s.drawingLabel} />
+          <Stage><Drawing name={s.slug} label={s.drawingLabel} /></Stage>
         </div>
       </header>
 

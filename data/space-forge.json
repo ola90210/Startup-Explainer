@@ -2,6 +2,10 @@
   "name": "Space Forge",
   "place": "Cardiff, Wales",
   "field": "Space manufacturing",
+  "topics": [
+    "Space",
+    "Computing"
+  ],
   "hook": "A tiny factory in space, making better materials for computer chips.",
   "drawingLabel": "A small satellite grows a crystal in orbit, then returns to Earth behind a fold-out heat shield",
   "theme": {

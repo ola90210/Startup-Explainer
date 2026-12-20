@@ -2,6 +2,9 @@
   "name": "Quaise Energy",
   "place": "Houston, Texas",
   "field": "Geothermal energy",
+  "topics": [
+    "Energy"
+  ],
   "hook": "Melting through rock with energy beams to reach endless heat.",
   "drawingLabel": "An energy beam travels down a hole and turns deep rock into vapor",
   "theme": {

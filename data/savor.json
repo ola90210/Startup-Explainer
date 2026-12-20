@@ -2,6 +2,9 @@
   "name": "Savor",
   "place": "San Jose, California",
   "field": "Food",
+  "topics": [
+    "Food"
+  ],
   "hook": "Butter made from gas. No cows, no crops.",
   "drawingLabel": "Gases go into a machine and come out as a block of butter",
   "theme": {

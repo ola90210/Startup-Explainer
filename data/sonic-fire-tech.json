@@ -2,6 +2,9 @@
   "name": "Sonic Fire Tech",
   "place": "Cleveland, Ohio",
   "field": "Fire safety",
+  "topics": [
+    "Buildings"
+  ],
   "hook": "Putting out kitchen fires with sound too low to hear.",
   "drawingLabel": "A generator sends sound through ceiling pipes onto a stove fire",
   "theme": {

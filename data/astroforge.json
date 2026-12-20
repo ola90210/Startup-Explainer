@@ -2,6 +2,9 @@
   "name": "AstroForge",
   "place": "Seal Beach, California",
   "field": "Space mining",
+  "topics": [
+    "Space"
+  ],
   "hook": "Mining precious metals from asteroids.",
   "drawingLabel": "A small spacecraft approaches a metal-rich asteroid",
   "theme": {

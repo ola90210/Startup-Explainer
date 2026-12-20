@@ -2,6 +2,9 @@
   "name": "Osmo",
   "place": "Elizabeth, New Jersey",
   "field": "AI and fragrance",
+  "topics": [
+    "Computing"
+  ],
   "hook": "Teaching computers to smell.",
   "drawingLabel": "A flower scent becomes data, then a bottle of perfume",
   "theme": {
