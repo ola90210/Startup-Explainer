@@ -5,7 +5,7 @@
   "topics": [
     "Food"
   ],
-  "hook": "Butter made from gas. No cows, no crops.",
+  "hook": "Butter made from gas instead of cows.",
   "drawingLabel": "Gases go into a machine and come out as a block of butter",
   "theme": {
     "main": "#a8dd7a",
@@ -16,7 +16,7 @@
   },
   "disclaimer": "Environmental claims are mostly the company's own.",
   "headline": "They make butter from gas instead of cows",
-  "summary": "Fat is mostly carbon and hydrogen. Savor takes gases such as carbon dioxide, hydrogen and methane, then uses heat and chemistry to build fats like the ones in butter.",
+  "summary": "Fat is mostly carbon and hydrogen. Savor takes gases such as carbon dioxide, hydrogen and methane, then uses heat and chemistry to build fats like the ones in butter. The finished butter also has a few ordinary ingredients, including sunflower lecithin, which comes from a plant.",
   "researched": "20 December 2026",
   "facts": [
     {
@@ -63,6 +63,10 @@
     {
       "name": "Dealroom",
       "url": "https://app.dealroom.co/news/note/savor-lands-32m-strategic-round-from-aak-to-scale-carbon-to-fats-production"
+    },
+    {
+      "name": "Green Queen on the factory plan",
+      "url": "https://www.greenqueen.com.hk/savor-butter-carbon-animal-free-fat-alternative-facility-funding-one65/"
     }
   ],
   "background": {
@@ -205,8 +209,8 @@
         "title": "Why it might work",
         "points": [
           {
-            "title": "It uses far less land",
-            "text": "No fields of crops and no cows to feed."
+            "title": "It could use far less land",
+            "text": "The fat doesn't need fields of crops or cows to feed. The savings are the company's estimate."
           },
           {
             "title": "Fat is already a giant market",
@@ -248,6 +252,10 @@
       {
         "name": "Quasa",
         "url": "https://quasa.io/media/savor-s-butter-from-air-the-next-big-thing-in-food-tech-or-just-another-eco-hype"
+      },
+      {
+        "name": "Green Queen on the factory plan",
+        "url": "https://www.greenqueen.com.hk/savor-butter-carbon-animal-free-fat-alternative-facility-funding-one65/"
       }
     ]
   },

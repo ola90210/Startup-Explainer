@@ -20,7 +20,7 @@ button:hover { transform: translateY(-2px); }
 [class^="m-"] { transform-box: fill-box; transform-origin: center; }
 .m-steam, .m-placed { opacity: 0; }
 .m-cable { transform-origin: top; }
-.m-flame, .m-flicker { transform-origin: bottom; }
+.m-flicker { transform-origin: bottom; }
 .m-laser { transform-origin: top; }
 .m-needle { transform-origin: 0 100%; }
 
@@ -29,10 +29,6 @@ button:hover { transform: translateY(-2px); }
     .m-steam { opacity: 1; animation: steam .7s linear infinite; }
     .m-core { animation: glow 1.2s ease-in-out infinite; }
     .m-lights { animation: lights .8s steps(4) infinite; }
-
-    .m-cone { animation: thump .35s ease-in-out infinite; }
-    .m-wave { animation: wave 1.05s ease-out infinite; }
-    .m-flame { animation: snuff 3s ease-in-out infinite; }
 
     .m-cell { animation: thump .9s ease-in-out infinite; }
     .m-ball { animation: ball 1.8s linear infinite; }
@@ -84,8 +80,6 @@ button:hover { transform: translateY(-2px); }
 @keyframes glow { 50% { fill: #4fd0ff; } }
 @keyframes lights { 50% { opacity: .35; } }
 @keyframes thump { 50% { transform: scale(1.16); } }
-@keyframes wave { 0% { opacity: 0; transform: translateY(-14px); } 40% { opacity: 1; } 100% { opacity: 1; transform: none; } }
-@keyframes snuff { 0%, 100% { transform: none; } 15% { transform: scale(1.15, .9); } 30% { transform: scale(.9, 1.1); } 55%, 75% { transform: scale(0); } }
 @keyframes ball { 0%, 100% { transform: none; } 18% { transform: translate(34px, 24px); } 50% { transform: translate(-120px, 40px); } 68% { transform: translate(-60px, -35px); } }
 @keyframes bat-left { 50% { transform: translateY(50px); } }
 @keyframes bat-right { 18% { transform: translateY(-8px); } 60% { transform: translateY(-30px); } }

@@ -79,24 +79,28 @@
         "title": "There may not be enough bricklayers",
         "bars": [
           {
-            "label": "Extra bricklayers needed",
+            "label": "Extra bricklayers needed, Monumental's estimate",
             "text": "20,000",
             "value": 20000,
             "highlight": true
           },
           {
-            "label": "Qualified in 2024",
+            "label": "Finished apprenticeships in 2024",
             "text": "1,990",
             "value": 1990
           }
         ],
         "text": [
-          "The UK needs at least 20,000 more bricklayers to meet its housebuilding goals, according to one report. Only about 1,990 qualified in 2024."
+          "Monumental estimates that the UK needs 20,000 more bricklayers to meet its housebuilding goals. It also says only about 1,990 people finished bricklaying apprenticeships in 2024."
         ],
         "sources": [
           {
             "name": "Tech Funding News",
             "url": "https://techfundingnews.com/monumental-raises-32m-khosla-ventures-bricklaying-robots/"
+          },
+          {
+            "name": "The Next Web",
+            "url": "https://thenextweb.com/news/monumental-32m-khosla-bricklaying-robots-uk-us"
           }
         ]
       }

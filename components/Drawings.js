@@ -21,19 +21,6 @@ function Reactors({ label }) {
   );
 }
 
-function SoundVersusFire({ label }) {
-  return (
-    <svg viewBox="0 0 720 470" role="img" aria-label={label}>
-<rect x="20" y="70" width="680" height="370" fill="#fff1ee"/><rect x="20" y="400" width="680" height="40" fill="#c9483a"/>
-<rect x="50" y="250" width="120" height="150" rx="10" fill="#3a1fa8"/><circle className="m-cone" cx="110" cy="325" r="42" fill="#c3b5ff"/><circle cx="110" cy="325" r="17" fill="#23140a"/>
-<path d="M110 250V120H510V150" fill="none" stroke="#3a1fa8" strokeWidth="20"/><path d="M475 150h70l16 22H459z" fill="#3a1fa8"/>
-<g fill="none" stroke="#3a1fa8" strokeWidth="7" strokeLinecap="round"><path className="m-wave" d="M465 192q45 24 90 0"/><path className="m-wave m-d1" d="M448 216q62 34 124 0"/><path className="m-wave m-d2" d="M431 240q79 44 158 0"/></g>
-<path className="m-flame" d="M510 268q34 26 26 50q-6 18-26 18t-26-18q-4-16 10-26q2 10 8 12q2-18 8-36z" fill="#ff7a66"/><path d="M462 336h96l-8 18h-80z" fill="#23140a"/>
-<rect x="430" y="354" width="160" height="46" fill="#8b7bd8"/><circle cx="470" cy="377" r="8" fill="#23140a"/><circle cx="510" cy="377" r="8" fill="#23140a"/><circle cx="550" cy="377" r="8" fill="#23140a"/>
-<text x="20" y="48">Sound travels through ceiling pipes</text><text x="190" y="330">Generator</text><text x="575" y="310">Fire</text></svg>
-  );
-}
-
 function BrainCellChip({ label }) {
   const cells = [[110, 190], [215, 150], [300, 215], [185, 265], [95, 285], [300, 300]];
   const links = "M110 190L215 150L300 215L185 265L110 190M95 285L185 265L300 300M95 285L110 190M300 215V300";
@@ -248,7 +235,6 @@ const drawings = {
   "quaise-energy": BeamDrill,
   "reflect-orbital": SpaceMirror,
   "savor": ButterMachine,
-  "sonic-fire-tech": SoundVersusFire,
   "space-forge": SpaceFactory,
 };
 

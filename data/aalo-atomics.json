@@ -77,7 +77,7 @@
       {
         "title": "A software founder teamed up with a reactor designer",
         "text": [
-          "Matt Loszak studied engineering and physics, then founded Humi, a business software company. Aalo says it sold for nine figures.",
+          "Matt Loszak studied nuclear engineering and physics, then founded Humi and worked in software. Aalo says Humi sold for nine figures.",
           "Yasir Arafat led MARVEL, a small reactor project at Idaho National Laboratory, a US government lab. Aalo's design is inspired by it.",
           "One knew how to build and fund a company. The other had already led a reactor project."
         ],
@@ -87,12 +87,12 @@
             "url": "https://www.aalo.com/company"
           },
           {
-            "name": "Slush",
-            "url": "https://slush.org/?p=13288"
-          },
-          {
             "name": "Arafat's hiring post",
             "url": "https://aalo.com/post/yasir-arafat-of-inls-marvel-to-join-aalo-atomics-as-cto"
+          },
+          {
+            "name": "MCJ interview",
+            "url": "https://ovr.vc/inevitable-archive/aalo/"
           }
         ]
       },

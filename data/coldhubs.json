@@ -37,7 +37,7 @@
     {
       "label": "Customers",
       "value": "More than 11,000",
-      "note": "2026 figure"
+      "note": "2024 figure"
     },
     {
       "label": "Raised",
@@ -73,12 +73,20 @@
         "title": "The idea came from a radio presenter",
         "text": [
           "Ikegwuonu grew up on a farm, then spent years making radio shows for farmers.",
-          "Traveling around Nigeria, he met farmers who lost money because their food didn't last. In 2013 he had the idea for a cold room."
+          "In 2013 he saw how quickly food spoiled in markets, and began looking for a way to keep it cold."
         ],
         "sources": [
           {
-            "name": "Cool Coalition",
-            "url": "https://coolcoalition.org/?p=3064"
+            "name": "Hali",
+            "url": "https://www.hali.africa/stories/nnaemeka-ikegwuonu-coldhubs-solar-pioneer"
+          },
+          {
+            "name": "Africa.com",
+            "url": "https://africa.com/feature/cool-scheme-to-reduce-food-waste-in-nigeria"
+          },
+          {
+            "name": "How we made it in Africa",
+            "url": "https://www.howwemadeitinafrica.com/rotten-tomatoes-nigerian-entrepreneur-offers-solution-age-old-farming-problem/59762/"
           }
         ]
       },
@@ -138,19 +146,19 @@
         ]
       },
       {
-        "title": "He tried asking farmers to buy one",
+        "title": "It keeps the fridges and sells the space",
         "text": [
-          "They liked the fridge but couldn't afford it. So ColdHubs kept the rooms and sold the storage instead.",
+          "Many farmers can't afford a cold room of their own. ColdHubs decided it was better to own the rooms, look after them and charge people to use them.",
           "The catch is that ColdHubs has to pay for every room first, then earn the money back a few coins at a time."
         ],
         "sources": [
           {
-            "name": "Cool Coalition",
-            "url": "https://coolcoalition.org/?p=3064"
-          },
-          {
             "name": "Feed the Future",
             "url": "https://feedthefuture.gov/?p=17116"
+          },
+          {
+            "name": "Hali",
+            "url": "https://www.hali.africa/stories/nnaemeka-ikegwuonu-coldhubs-solar-pioneer"
           }
         ]
       }

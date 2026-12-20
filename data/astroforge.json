@@ -16,7 +16,7 @@
   },
   "disclaimer": "Future plans are the company's own.",
   "headline": "They want to mine platinum from asteroids",
-  "summary": "Some asteroids are thought to be rich in valuable metals. AstroForge wants to send small, cheap spacecraft to find one, extract the metal and bring it back.",
+  "summary": "AstroForge thinks some asteroids are full of valuable metals, though scientists say that isn't proven. It wants to send small, cheap spacecraft to find one, extract the metal and bring it back.",
   "researched": "20 December 2026",
   "facts": [
     {
@@ -156,6 +156,10 @@
     "title": "Two missions failed, and a bigger one is ready",
     "events": [
       {
+        "when": "2023",
+        "what": "Its first test mission, Brokkr-1, fails in orbit."
+      },
+      {
         "when": "February 2025",
         "what": "Odin launches, then goes silent."
       },
@@ -190,6 +194,10 @@
       {
         "name": "Discovery Alert",
         "url": "https://discoveryalert.com/analysis/asteroid-mining-financing-milestones-december-2026/"
+      },
+      {
+        "name": "AOL",
+        "url": "https://aol.com/articles/two-failed-space-missions-scrappy-185627571.html"
       }
     ]
   },
@@ -216,6 +224,10 @@
       {
         "title": "What could kill it",
         "points": [
+          {
+            "title": "The metal might not be there",
+            "text": "Scientists quoted in one report say there's no proof that these asteroids are rich in metal."
+          },
           {
             "title": "They still haven't reached an asteroid",
             "text": "Getting there is the easy half. Mining comes after."

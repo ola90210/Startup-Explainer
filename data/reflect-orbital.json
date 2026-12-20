@@ -27,7 +27,8 @@
     },
     {
       "label": "Started",
-      "value": "2021"
+      "value": "2021",
+      "note": "Company records show it was incorporated in 2023"
     },
     {
       "label": "Raised",
@@ -55,6 +56,10 @@
     {
       "name": "citybiz",
       "url": "https://www.citybiz.co/?p=933651"
+    },
+    {
+      "name": "FourWeekMBA",
+      "url": "https://fourweekmba.com/companies/reflect-orbital/"
     }
   ],
   "background": {
@@ -118,9 +123,9 @@
   "business": {
     "blocks": [
       {
-        "title": "It plans to rent out sunlight by the hour",
+        "title": "It plans to sell sunlight as a service",
         "text": [
-          "The reported early price is about $5,000 an hour, and it could change with location.",
+          "The company hasn't published a price. One group reported a plan for about $5,000 an hour, but we couldn't confirm it.",
           "Solar farms are the obvious customer because they earn nothing after dark. Lighting for emergencies and large sites is another possible use."
         ],
         "sources": [
@@ -131,13 +136,17 @@
           {
             "name": "citybiz",
             "url": "https://www.citybiz.co/?p=933651"
+          },
+          {
+            "name": "Shattered",
+            "url": "https://shattered.io/reflect-orbital-space-mirror-earendil-1-2-lux-2-5-hours-q2-2027-dec-7/"
           }
         ]
       },
       {
         "title": "The light has to be worth more than it costs",
         "text": [
-          "The first satellite is expected to give about 2 lux, far too dim to run a solar farm. It's a test of whether the mirror can aim.",
+          "The company's published targets go up to 2 lux, which it compares to street lighting. That's far too dim to run a solar farm, and nothing has been measured from orbit yet.",
           "Useful solar power would need many more mirrors. The company has talked about tens of thousands."
         ],
         "sources": [
