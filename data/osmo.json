@@ -26,7 +26,7 @@
     {
       "label": "Started",
       "value": "2022",
-      "note": "Came out of Google"
+      "note": "Came out of Google. One report says 2023"
     },
     {
       "label": "Raised",
@@ -198,6 +198,10 @@
       {
         "title": "What could kill it",
         "points": [
+          {
+            "title": "Some claims haven't been shown",
+            "text": "Smell scientist Avery Gilbert says some of Osmo's marketing claims are undocumented, and that its patents still rely on human testers."
+          },
           {
             "title": "The big fragrance houses can fight back",
             "text": "They have decades of data, perfumers and customers."
