@@ -1,0 +1,283 @@
+{
+  "name": "ColdHubs",
+  "place": "Owerri, Nigeria",
+  "field": "Food and solar energy",
+  "topics": [
+    "Food",
+    "Energy"
+  ],
+  "hook": "Solar-powered fridges you can walk into, rented by the crate.",
+  "drawingLabel": "A solar-powered cold room keeps crates of tomatoes fresh",
+  "theme": {
+    "main": "#8fe0e8",
+    "soft": "#e0f8fa",
+    "softDark": "#12343a",
+    "accent": "#b02a1a",
+    "accentDark": "#ffb3a6"
+  },
+  "disclaimer": "Impact figures are mostly the company's own.",
+  "headline": "They rent out space in giant solar fridges, one crate at a time",
+  "summary": "Fresh tomatoes can spoil within days in the heat, and many farmers have no reliable electricity. ColdHubs puts solar-powered cold rooms in markets and farming areas, then charges a small daily fee.",
+  "researched": "20 December 2026",
+  "facts": [
+    {
+      "label": "Founder and CEO",
+      "value": "Nnaemeka Ikegwuonu"
+    },
+    {
+      "label": "Started",
+      "value": "2015",
+      "note": "First cold room tested around 2014"
+    },
+    {
+      "label": "Cold rooms",
+      "value": "About 58",
+      "note": "Reports range from 54 to 58"
+    },
+    {
+      "label": "Customers",
+      "value": "More than 11,000",
+      "note": "2026 figure"
+    },
+    {
+      "label": "Raised",
+      "value": "No total found",
+      "note": "Mix of grants, loans and investment"
+    },
+    {
+      "label": "Revenue",
+      "value": "Not disclosed"
+    }
+  ],
+  "factSources": [
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/ColdHubs"
+    },
+    {
+      "name": "Hali",
+      "url": "https://www.hali.africa/stories/nnaemeka-ikegwuonu-coldhubs-solar-pioneer"
+    },
+    {
+      "name": "Disrupt Africa",
+      "url": "https://disrupt-africa.com/2018/10/how-nigerias-coldhubs-is-solar-refrigerating-farms-to-profitability/"
+    },
+    {
+      "name": "Abuja City",
+      "url": "https://www.abujacity.com/post/cop31-solar-cold-storage-abuja"
+    }
+  ],
+  "background": {
+    "blocks": [
+      {
+        "title": "The idea came from a radio presenter",
+        "text": [
+          "Ikegwuonu grew up on a farm, then spent years making radio shows for farmers.",
+          "Traveling around Nigeria, he met farmers who lost money because their food didn't last. In 2013 he had the idea for a cold room."
+        ],
+        "sources": [
+          {
+            "name": "Cool Coalition",
+            "url": "https://coolcoalition.org/?p=3064"
+          }
+        ]
+      },
+      {
+        "title": "Cold storage buys farmers time",
+        "bars": [
+          {
+            "label": "Without cooling",
+            "text": "about 2 days",
+            "value": 2
+          },
+          {
+            "label": "In a ColdHub",
+            "text": "up to 21 days",
+            "value": 21,
+            "highlight": true
+          }
+        ],
+        "text": [
+          "That time matters. A farmer who doesn't have to sell today can wait for a better price tomorrow.",
+          "The shelf life figures come from the company and vary by food."
+        ],
+        "sources": [
+          {
+            "name": "MIT Solve",
+            "url": "https://solve.mit.edu/challenges/coastal-communities/solutions/5035"
+          }
+        ]
+      }
+    ]
+  },
+  "business": {
+    "blocks": [
+      {
+        "title": "Farmers pay per crate, per day",
+        "text": [
+          "Customers rent a 20 kg crate. The price was 100 naira a day in earlier reports and about 200 more recently, roughly 25 to 50 US cents at the time.",
+          "A typical user stores about 10 crates at once."
+        ],
+        "sources": [
+          {
+            "name": "MIT Solve, earlier price",
+            "url": "https://solve.mit.edu/solutions/31462"
+          },
+          {
+            "name": "BusinessDay",
+            "url": "https://clone.businessday.ng/?p=993298"
+          },
+          {
+            "name": "How we made it in Africa",
+            "url": "https://www.howwemadeitinafrica.com/pay-as-you-go-cold-rooms-businessman-wants-to-expand-beyond-nigeria/145059/"
+          },
+          {
+            "name": "Feed the Future",
+            "url": "https://feedthefuture.gov/?p=17116"
+          }
+        ]
+      },
+      {
+        "title": "He tried asking farmers to buy one",
+        "text": [
+          "They liked the fridge but couldn't afford it. So ColdHubs kept the rooms and sold the storage instead.",
+          "The catch is that ColdHubs has to pay for every room first, then earn the money back a few coins at a time."
+        ],
+        "sources": [
+          {
+            "name": "Cool Coalition",
+            "url": "https://coolcoalition.org/?p=3064"
+          },
+          {
+            "name": "Feed the Future",
+            "url": "https://feedthefuture.gov/?p=17116"
+          }
+        ]
+      }
+    ]
+  },
+  "timeline": {
+    "title": "It has been running for over a decade",
+    "events": [
+      {
+        "when": "2014",
+        "what": "Tests the first cold rooms."
+      },
+      {
+        "when": "2015",
+        "what": "ColdHubs launches as a company."
+      },
+      {
+        "when": "2023",
+        "what": "Adds its first 100-ton cold rooms."
+      },
+      {
+        "when": "2026",
+        "what": "Runs about 58 rooms across Nigeria."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Hali",
+        "url": "https://www.hali.africa/stories/nnaemeka-ikegwuonu-coldhubs-solar-pioneer"
+      },
+      {
+        "name": "Energy Base",
+        "url": "https://energy-base.org/news/coldhubs-revolutionising-nigerias-agriculture-with-cooling-solutions/"
+      },
+      {
+        "name": "Abuja City",
+        "url": "https://www.abujacity.com/post/cop31-solar-cold-storage-abuja"
+      }
+    ]
+  },
+  "verdict": {
+    "sourcesLabel": "Our analysis, using",
+    "blocks": [
+      {
+        "title": "Why it might work",
+        "points": [
+          {
+            "title": "The benefit is immediate",
+            "text": "Less food rots, so people have more to sell."
+          },
+          {
+            "title": "Sunshine is free",
+            "text": "It doesn't need diesel or a reliable power grid."
+          },
+          {
+            "title": "Busy markets can fill a room",
+            "text": "One older study found two of its rooms were being used beyond their planned capacity."
+          }
+        ]
+      },
+      {
+        "title": "What could kill it",
+        "points": [
+          {
+            "title": "Every new room costs a lot upfront",
+            "text": "Small daily fees take time to pay that back."
+          },
+          {
+            "title": "Demand can jump around",
+            "text": "It may rise and fall with harvests and prices."
+          },
+          {
+            "title": "Repairs are harder in remote places",
+            "text": "A broken fridge can ruin everyone's food at once."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Energypedia",
+        "url": "https://energypedia.info/wiki/ColdHubs_-_Solar_Cold_Rooms_in_Nigeria"
+      },
+      {
+        "name": "CNN",
+        "url": "https://amp.cnn.com/cnn/2021/09/23/africa/coldhubs-nigeria-food-supply-chain-hnk-spc-intl"
+      },
+      {
+        "name": "Feed the Future",
+        "url": "https://feedthefuture.gov/?p=17116"
+      }
+    ]
+  },
+  "rivals": {
+    "blocks": [
+      {
+        "title": "Diesel cold rooms are the older option",
+        "text": [
+          "They burn 20 to 30 liters of fuel a day, according to one report. Solar rooms avoid that bill."
+        ],
+        "sources": [
+          {
+            "name": "BusinessDay",
+            "url": "https://clone.businessday.ng/?p=993298"
+          }
+        ]
+      },
+      {
+        "title": "The biggest rival is doing nothing",
+        "text": [
+          "Many farmers still sell quickly, accept a low price or throw food away. ColdHubs has to cost less than that loss."
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Sell the use, not the machine",
+      "text": "Farmers needed a cold crate for a day, not a fridge."
+    },
+    {
+      "title": "Spend time with your customers first",
+      "text": "Years of talking to farmers came before the product."
+    },
+    {
+      "title": "Simple can be smart",
+      "text": "The technology isn't magical. The pricing is what made it work."
+    }
+  ]
+}
