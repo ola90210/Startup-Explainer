@@ -1,0 +1,261 @@
+{
+  "name": "Monumental",
+  "place": "Amsterdam, Netherlands",
+  "field": "Construction",
+  "hook": "Small robots that build brick walls.",
+  "drawingLabel": "Two small robots lay bricks on a growing wall",
+  "theme": {
+    "main": "#b9c8d1",
+    "soft": "#e8eef1",
+    "softDark": "#222c32",
+    "accent": "#a83a1e",
+    "accentDark": "#ffb39e"
+  },
+  "disclaimer": "Future plans are the company's own.",
+  "headline": "Their robots build brick walls on real building sites",
+  "summary": "Small electric robots drive around the site, spread mortar and place bricks with a little crane arm. Cameras and software tell them where every brick goes.",
+  "researched": "20 December 2026",
+  "facts": [
+    {
+      "label": "Founders",
+      "value": "Salar al Khafaji, Sebastiaan Visser",
+      "note": "CEO and CTO"
+    },
+    {
+      "label": "Started",
+      "value": "2021"
+    },
+    {
+      "label": "Raised",
+      "value": "About $57M",
+      "note": "Our sum of its two announced rounds"
+    },
+    {
+      "label": "Robots",
+      "value": "More than 150"
+    },
+    {
+      "label": "Valuation",
+      "value": "Not disclosed"
+    },
+    {
+      "label": "Revenue",
+      "value": "Not disclosed"
+    }
+  ],
+  "factSources": [
+    {
+      "name": "I amsterdam",
+      "url": "https://www.iamsterdam.com/en/business/key-sectors-for-business/tech-and-ai/monumental-raises-32-million-to-scale-its-construction-robots-to-more-building-sites"
+    },
+    {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/07/15/construction-robotics-startup-monumental-raises-32-million-from-khosla-ventures-to-tackle-labor-shortages/"
+    },
+    {
+      "name": "The Next Web",
+      "url": "https://thenextweb.com/news/monumental-32m-khosla-bricklaying-robots-uk-us"
+    }
+  ],
+  "background": {
+    "blocks": [
+      {
+        "title": "Friends told him it was a terrible idea",
+        "text": [
+          "The founders sold their last company, Silk, to the software firm Palantir in 2016.",
+          "When al Khafaji chose construction next, most people warned him off. Many technology companies have failed there."
+        ],
+        "sources": [
+          {
+            "name": "Fortune",
+            "url": "https://fortune.com/2026/07/15/construction-robotics-startup-monumental-raises-32-million-from-khosla-ventures-to-tackle-labor-shortages/"
+          }
+        ]
+      },
+      {
+        "title": "There may not be enough bricklayers",
+        "bars": [
+          {
+            "label": "Extra bricklayers needed",
+            "text": "20,000",
+            "value": 20000,
+            "highlight": true
+          },
+          {
+            "label": "Qualified in 2024",
+            "text": "1,990",
+            "value": 1990
+          }
+        ],
+        "text": [
+          "The UK needs at least 20,000 more bricklayers to meet its housebuilding goals, according to one report. Only about 1,990 qualified in 2024."
+        ],
+        "sources": [
+          {
+            "name": "Tech Funding News",
+            "url": "https://techfundingnews.com/monumental-raises-32m-khosla-ventures-bricklaying-robots/"
+          }
+        ]
+      }
+    ]
+  },
+  "business": {
+    "blocks": [
+      {
+        "title": "It doesn't sell the robots",
+        "text": [
+          "Builders hire Monumental like any other bricklaying team and pay for finished work. The price is similar to a human bricklayer's.",
+          "That makes it easy to say yes. The builder doesn't need to buy, repair or understand a robot."
+        ],
+        "sources": [
+          {
+            "name": "The Next Web",
+            "url": "https://thenextweb.com/news/monumental-32m-khosla-bricklaying-robots-uk-us"
+          },
+          {
+            "name": "Silicon Canals",
+            "url": "https://siliconcanals.com/?p=489"
+          }
+        ]
+      },
+      {
+        "title": "That means Monumental takes the risk",
+        "text": [
+          "If a robot breaks, it's Monumental's problem. It also has to pay for the whole fleet before earning the money back.",
+          "An Australian rival's machine was reported to cost nearly $6M. Asking a builder to buy one of those is a much harder sale."
+        ],
+        "sources": [
+          {
+            "name": "The Next Web",
+            "url": "https://thenextweb.com/news/monumental-32m-khosla-bricklaying-robots-uk-us"
+          },
+          {
+            "name": "Fortune",
+            "url": "https://fortune.com/2026/07/15/construction-robotics-startup-monumental-raises-32-million-from-khosla-ventures-to-tackle-labor-shortages/"
+          }
+        ]
+      }
+    ]
+  },
+  "timeline": {
+    "title": "It's already working on homes",
+    "events": [
+      {
+        "when": "2023",
+        "what": "Robots finish their first large wall, 15 meters long."
+      },
+      {
+        "when": "February 2024",
+        "what": "Announces $25M in funding."
+      },
+      {
+        "when": "July 2026",
+        "what": "Raises $32M and has worked on more than 100 homes."
+      },
+      {
+        "when": "Next, planned",
+        "what": "More UK projects and first tests in the US.",
+        "planned": true
+      }
+    ],
+    "sources": [
+      {
+        "name": "The Robot Report",
+        "url": "https://www.therobotreport.com/monumental-raises-25m-for-bricklaying-robots/"
+      },
+      {
+        "name": "Fortune",
+        "url": "https://fortune.com/2026/07/15/construction-robotics-startup-monumental-raises-32-million-from-khosla-ventures-to-tackle-labor-shortages/"
+      },
+      {
+        "name": "Construction Management",
+        "url": "https://constructionmanagement.co.uk/bricklaying-robots-from-the-netherlands-target-the-uk/"
+      }
+    ]
+  },
+  "verdict": {
+    "sourcesLabel": "Our analysis, using",
+    "blocks": [
+      {
+        "title": "Why it might work",
+        "points": [
+          {
+            "title": "The customer's life barely changes",
+            "text": "They order a wall and get a wall."
+          },
+          {
+            "title": "The machines are small",
+            "text": "Several can work at once, and one broken robot doesn't stop everything."
+          },
+          {
+            "title": "It can make unusual patterns affordable",
+            "text": "A robot doesn't mind placing every brick differently."
+          }
+        ]
+      },
+      {
+        "title": "What could kill it",
+        "points": [
+          {
+            "title": "Building sites are messy",
+            "text": "Rain, mud and uneven ground are much harder than a factory."
+          },
+          {
+            "title": "One robot isn't faster than a person",
+            "text": "In 2024 the company said it worked at about the same speed. The savings depend on running many together."
+          },
+          {
+            "title": "Owning the fleet is expensive",
+            "text": "Growth means paying for more machines and more repairs."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Fortune, 2024",
+        "url": "https://fortune.com/2024/02/15/bricklaying-robotics-startup-monumental-emerges-from-stealth-with-25-million-venture-capital-round/amp/"
+      },
+      {
+        "name": "The Next Web",
+        "url": "https://thenextweb.com/news/monumental-32m-khosla-bricklaying-robots-uk-us"
+      }
+    ]
+  },
+  "rivals": {
+    "blocks": [
+      {
+        "title": "One rival went much bigger",
+        "text": [
+          "FBR, in Australia, built a truck with a long robot arm that can lay up to 360 blocks an hour. Monumental chose many small machines instead."
+        ],
+        "sources": [
+          {
+            "name": "Fortune",
+            "url": "https://fortune.com/2026/07/15/construction-robotics-startup-monumental-raises-32-million-from-khosla-ventures-to-tackle-labor-shortages/"
+          }
+        ]
+      },
+      {
+        "title": "Builders could also skip bricks",
+        "text": [
+          "Factory-made wall panels can go up quickly. Monumental needs people to keep wanting real brickwork built on site."
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Sell the result, not the machine",
+      "text": "Customers wanted walls. Nobody was asking for a robot."
+    },
+    {
+      "title": "A bad reputation can hide a good market",
+      "text": "Other companies' failures kept many people away from construction."
+    },
+    {
+      "title": "Fit in with how people already buy",
+      "text": "Charging like a bricklayer removed a big reason to say no."
+    }
+  ]
+}

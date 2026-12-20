@@ -1,0 +1,275 @@
+{
+  "name": "Quaise Energy",
+  "place": "Houston, Texas",
+  "field": "Geothermal energy",
+  "hook": "Melting through rock with energy beams to reach endless heat.",
+  "drawingLabel": "An energy beam travels down a hole and turns deep rock into vapor",
+  "theme": {
+    "main": "#e9b872",
+    "soft": "#faecd6",
+    "softDark": "#35260f",
+    "accent": "#a12a12",
+    "accentDark": "#ffb199"
+  },
+  "disclaimer": "Future plans are the company's own.",
+  "headline": "They drill with energy beams, not drill bits",
+  "summary": "There is enormous heat deep underground, but very hard, hot rock destroys drills. Quaise uses powerful microwaves to turn the rock into vapor without touching it.",
+  "researched": "20 December 2026",
+  "facts": [
+    {
+      "label": "Founders",
+      "value": "Carlos Araque, Matt Houde",
+      "note": "Based on Paul Woskov's research at MIT"
+    },
+    {
+      "label": "Started",
+      "value": "2018"
+    },
+    {
+      "label": "Raised",
+      "value": "$280M"
+    },
+    {
+      "label": "Biggest project",
+      "value": "50 MW plant",
+      "note": "Planned for Oregon"
+    },
+    {
+      "label": "Valuation",
+      "value": "Not disclosed"
+    },
+    {
+      "label": "Revenue",
+      "value": "None found",
+      "note": "Still building toward its first sales"
+    }
+  ],
+  "factSources": [
+    {
+      "name": "MIT Energy Initiative",
+      "url": "https://energy.mit.edu/?p=49983"
+    },
+    {
+      "name": "Quaise",
+      "url": "https://www.quaise.com/news/quaise-energy-closes-180-million-series-b-with-35-million-investment-by-nabors-industries"
+    },
+    {
+      "name": "ThinkGeoEnergy",
+      "url": "https://www.thinkgeoenergy.com/quaise-energy-seeks-to-raise-200m-for-50-mw-geothermal-development-in-oregon/"
+    }
+  ],
+  "background": {
+    "blocks": [
+      {
+        "title": "The tool came from nuclear fusion research",
+        "text": [
+          "In 2008 an MIT researcher, Paul Woskov, suggested aiming a gyrotron at rock. Gyrotrons make powerful beams and were used in fusion experiments.",
+          "Araque and Houde started Quaise ten years later to turn the idea into a business."
+        ],
+        "sources": [
+          {
+            "name": "MIT Energy Initiative",
+            "url": "https://energy.mit.edu/?p=49983"
+          }
+        ]
+      },
+      {
+        "title": "The holes are getting deeper fast",
+        "bars": [
+          {
+            "label": "2025 test",
+            "text": "118 m",
+            "value": 118
+          },
+          {
+            "label": "Reported in July 2026",
+            "text": "nearly 1,000 m",
+            "value": 950
+          },
+          {
+            "label": "Long-term target",
+            "text": "more than 5,000 m",
+            "value": 5000,
+            "highlight": true
+          }
+        ],
+        "text": [
+          "The 2025 hole went through granite. In July 2026 the company said it was approaching 1 km. It needs to go several times deeper for its full plan."
+        ],
+        "sources": [
+          {
+            "name": "MIT on the 2025 drilling test",
+            "url": "https://energy.mit.edu/?p=47371"
+          },
+          {
+            "name": "Interesting Engineering",
+            "url": "https://interestingengineering.com/energy/quaise-superhot-geothermal-millimeter-wave-drilling"
+          }
+        ]
+      }
+    ]
+  },
+  "business": {
+    "blocks": [
+      {
+        "title": "It plans to sell electricity from underground heat",
+        "text": [
+          "Water goes down, comes back hot and turns a turbine. The power can run day and night, unlike solar or wind.",
+          "Its first plant, Project Obsidian, is being built near a volcano in Oregon, where heat is closer to the surface."
+        ],
+        "sources": [
+          {
+            "name": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/energy/articles/quaise-energy-secures-134m-project-110317453.html"
+          },
+          {
+            "name": "ThinkGeoEnergy",
+            "url": "https://www.thinkgeoenergy.com/quaise-energy-seeks-to-raise-200m-for-50-mw-geothermal-development-in-oregon/"
+          }
+        ]
+      },
+      {
+        "title": "It mixes old drills with the new beam",
+        "text": [
+          "Ordinary drills can handle the easier rock near the top. The beam is for the hard, hot rock below.",
+          "Nabors, a major drilling company, has invested $35M. That gives Quaise access to rigs and people who know how to use them."
+        ],
+        "sources": [
+          {
+            "name": "ThinkGeoEnergy",
+            "url": "https://www.thinkgeoenergy.com/quaise-energy-seeks-to-raise-200m-for-50-mw-geothermal-development-in-oregon/"
+          },
+          {
+            "name": "Quaise",
+            "url": "https://www.quaise.com/news/quaise-energy-closes-180-million-series-b-with-35-million-investment-by-nabors-industries"
+          }
+        ]
+      }
+    ]
+  },
+  "timeline": {
+    "title": "It has started drilling at its first power plant site",
+    "events": [
+      {
+        "when": "July 2025",
+        "what": "Drills 118 m in Texas."
+      },
+      {
+        "when": "July 2026",
+        "what": "Drilling begins at the Oregon site."
+      },
+      {
+        "when": "August 2026",
+        "what": "Completes a $180M funding round."
+      },
+      {
+        "when": "2030, planned",
+        "what": "First power reaches the grid.",
+        "planned": true
+      }
+    ],
+    "sources": [
+      {
+        "name": "MIT on the 2025 drilling test",
+        "url": "https://energy.mit.edu/?p=47371"
+      },
+      {
+        "name": "ThinkGeoEnergy funding report",
+        "url": "https://www.thinkgeoenergy.com/quaise-raises-180-million-in-final-close-of-series-b-to-fund-superhot-geothermal-project/"
+      },
+      {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/energy/articles/quaise-energy-secures-134m-project-110317453.html"
+      }
+    ]
+  },
+  "verdict": {
+    "sourcesLabel": "Our analysis, using",
+    "blocks": [
+      {
+        "title": "Why it might work",
+        "points": [
+          {
+            "title": "Heat is almost everywhere",
+            "text": "Drill deep enough and you don't need to be near a volcano."
+          },
+          {
+            "title": "It can use existing know-how",
+            "text": "Oil and gas workers already understand rigs and deep holes."
+          },
+          {
+            "title": "It has worked outside the lab",
+            "text": "The beam has drilled through real granite in the field."
+          }
+        ]
+      },
+      {
+        "title": "What could kill it",
+        "points": [
+          {
+            "title": "Deep is much harder than shallow",
+            "text": "A clean beam in a short hole may not behave the same way kilometers down."
+          },
+          {
+            "title": "It could cost too much",
+            "text": "The beam uses a lot of power, and the hole has to pay for itself."
+          },
+          {
+            "title": "The first plant isn't the full dream",
+            "text": "The Oregon site has heat near the surface. Working anywhere on Earth is a bigger test."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Yahoo News",
+        "url": "https://www.yahoo.com/news/smell-toasted-rock-could-spell-073000549.html"
+      },
+      {
+        "name": "EurekAlert",
+        "url": "https://www.eurekalert.org/news-releases/1098689"
+      },
+      {
+        "name": "Canary Media",
+        "url": "https://canarymedia.com/articles/geothermal/quaise-energy-raises-134m"
+      }
+    ]
+  },
+  "rivals": {
+    "blocks": [
+      {
+        "title": "Other companies are improving normal drilling",
+        "text": [
+          "Eavor, a Canadian company, drilled a test well 3.4 miles deep using more conventional methods."
+        ],
+        "sources": [
+          {
+            "name": "Yahoo News",
+            "url": "https://www.yahoo.com/news/smell-toasted-rock-could-spell-073000549.html"
+          }
+        ]
+      },
+      {
+        "title": "Quaise is betting on a different limit",
+        "text": [
+          "Better drill bits may be enough to reach useful heat. Quaise thinks the deepest, hottest rock needs a completely new tool."
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Borrow a tool from another field",
+      "text": "A fusion machine became a drill."
+    },
+    {
+      "title": "Bring in the old industry",
+      "text": "Quaise works with drilling companies instead of trying to replace them all."
+    },
+    {
+      "title": "Start where it's easiest",
+      "text": "A site near a volcano gives the technology its best chance."
+    }
+  ]
+}
