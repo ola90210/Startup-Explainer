@@ -1,0 +1,282 @@
+{
+  "name": "AstroForge",
+  "place": "Seal Beach, California",
+  "field": "Space mining",
+  "hook": "Mining precious metals from asteroids.",
+  "drawingLabel": "A small spacecraft approaches a metal-rich asteroid",
+  "theme": {
+    "main": "#b9a3ff",
+    "soft": "#ebe4ff",
+    "softDark": "#2a2045",
+    "accent": "#4a1d8c",
+    "accentDark": "#d0c0ff"
+  },
+  "disclaimer": "Future plans are the company's own.",
+  "headline": "They want to mine platinum from asteroids",
+  "summary": "Some asteroids are thought to be rich in valuable metals. AstroForge wants to send small, cheap spacecraft to find one, extract the metal and bring it back.",
+  "researched": "20 December 2026",
+  "facts": [
+    {
+      "label": "Founders",
+      "value": "Matt Gialich, Jose Acain",
+      "note": "CEO and CTO"
+    },
+    {
+      "label": "Started",
+      "value": "2022"
+    },
+    {
+      "label": "Raised",
+      "value": "$55M to $60M",
+      "note": "Reports differ slightly"
+    },
+    {
+      "label": "Team",
+      "value": "51",
+      "note": "Wikipedia figure"
+    },
+    {
+      "label": "Valuation",
+      "value": "Not disclosed"
+    },
+    {
+      "label": "Revenue",
+      "value": "Not disclosed"
+    }
+  ],
+  "factSources": [
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AstroForge"
+    },
+    {
+      "name": "SpaceNews",
+      "url": "https://spacenews.com/?p=498888"
+    },
+    {
+      "name": "Yahoo News",
+      "url": "https://www.yahoo.com/news/asteroid-hunting-company-could-history-192257193.html"
+    }
+  ],
+  "background": {
+    "blocks": [
+      {
+        "title": "They met at a scooter company",
+        "text": [
+          "Gialich was working on vehicle software at Bird, the electric scooter company, when he met Acain, who had worked at NASA and SpaceX.",
+          "Their spacecraft Odin launched in February 2025. The team lost contact within about a day."
+        ],
+        "sources": [
+          {
+            "name": "AOL",
+            "url": "https://aol.com/articles/two-failed-space-missions-scrappy-185627571.html"
+          },
+          {
+            "name": "Futurism",
+            "url": "https://futurism.com/astroforge-asteroid-mining-mission-loses-contact"
+          }
+        ]
+      },
+      {
+        "title": "The spacecraft is cheap by space standards",
+        "bars": [
+          {
+            "label": "Seed funding",
+            "text": "about $13M",
+            "value": 13
+          },
+          {
+            "label": "Series A, 2024",
+            "text": "$40M",
+            "value": 40
+          }
+        ],
+        "text": [
+          "Odin's mission was reported to cost less than $7M. The plan is to launch often, accept failures and learn quickly."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/AstroForge"
+          },
+          {
+            "name": "SpaceNews",
+            "url": "https://spacenews.com/?p=498888"
+          },
+          {
+            "name": "Yahoo News",
+            "url": "https://www.yahoo.com/news/asteroid-hunting-company-could-history-192257193.html"
+          }
+        ]
+      }
+    ]
+  },
+  "business": {
+    "blocks": [
+      {
+        "title": "It makes money if the metal is worth the journey",
+        "text": [
+          "The target is platinum and related metals, which are expensive and useful in industry.",
+          "Nobody has done this commercially. As of December 2026, no private company had brought back asteroid material that someone would buy."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/AstroForge"
+          },
+          {
+            "name": "Discovery Alert",
+            "url": "https://discoveryalert.com/analysis/asteroid-mining-financing-milestones-december-2026/"
+          }
+        ]
+      },
+      {
+        "title": "First it has to find the right rock",
+        "text": [
+          "The next spacecraft is designed to photograph an asteroid and study what it's made of. It won't mine anything.",
+          "Later missions are meant to use lasers to separate the metal."
+        ],
+        "sources": [
+          {
+            "name": "AstroForge",
+            "url": "https://www.astroforge.com/deepspace-2"
+          },
+          {
+            "name": "Australian Mining Review",
+            "url": "https://australianminingreview.com.au/issue/2025/09/the-missions-making-asteroid-mining-a-reality/"
+          }
+        ]
+      }
+    ]
+  },
+  "timeline": {
+    "title": "Two missions failed, and a bigger one is ready",
+    "events": [
+      {
+        "when": "February 2025",
+        "what": "Odin launches, then goes silent."
+      },
+      {
+        "when": "June 2026",
+        "what": "The next spacecraft, DeepSpace-2, is fully assembled."
+      },
+      {
+        "when": "Late 2026 or 2027, planned",
+        "what": "DeepSpace-2 sets off for an asteroid.",
+        "planned": true
+      },
+      {
+        "when": "By 2030, hoped for",
+        "what": "A first mining mission.",
+        "planned": true
+      }
+    ],
+    "sources": [
+      {
+        "name": "Futurism",
+        "url": "https://futurism.com/astroforge-asteroid-mining-mission-loses-contact"
+      },
+      {
+        "name": "SpaceNews",
+        "url": "https://spacenews.com/astroforge-completes-deepspace-2-spacecraft/"
+      },
+      {
+        "name": "Payload",
+        "url": "https://payloadspace.com/astroforge-completes-its-deepspace-2-spacecraft/"
+      },
+      {
+        "name": "Discovery Alert",
+        "url": "https://discoveryalert.com/analysis/asteroid-mining-financing-milestones-december-2026/"
+      }
+    ]
+  },
+  "verdict": {
+    "sourcesLabel": "Our analysis, using",
+    "blocks": [
+      {
+        "title": "Why it might work",
+        "points": [
+          {
+            "title": "Cheap missions mean more attempts",
+            "text": "If each try costs less, one failure doesn't end the company."
+          },
+          {
+            "title": "They publish what went wrong",
+            "text": "The company shared a detailed account of losing Odin, then changed the next design."
+          },
+          {
+            "title": "The metal is already useful",
+            "text": "They don't need to invent demand for platinum."
+          }
+        ]
+      },
+      {
+        "title": "What could kill it",
+        "points": [
+          {
+            "title": "They still haven't reached an asteroid",
+            "text": "Getting there is the easy half. Mining comes after."
+          },
+          {
+            "title": "The sums may never work",
+            "text": "Bringing metal home has to cost less than digging it up on Earth."
+          },
+          {
+            "title": "Success could lower the price",
+            "text": "Bring back too much platinum and each piece is worth less."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "AOL",
+        "url": "https://aol.com/articles/two-failed-space-missions-scrappy-185627571.html"
+      },
+      {
+        "name": "The Space Review",
+        "url": "https://thespacereview.com/article/4955/1"
+      },
+      {
+        "name": "Discovery Alert",
+        "url": "https://discoveryalert.com/analysis/asteroid-mining-financing-milestones-december-2026/"
+      }
+    ]
+  },
+  "rivals": {
+    "blocks": [
+      {
+        "title": "Others are chasing the same rocks",
+        "text": [
+          "Karman+ raised $20M in 2025 for its own asteroid mining missions."
+        ],
+        "sources": [
+          {
+            "name": "The Space Review",
+            "url": "https://thespacereview.com/article/4955/1"
+          }
+        ]
+      },
+      {
+        "title": "The bigger rival is an ordinary mine",
+        "text": [
+          "Mines on Earth are dirty, difficult and expensive, but they work today. AstroForge has to beat them, not just reach space."
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Make failure affordable",
+      "text": "A cheap attempt that fails can teach you more than a perfect plan."
+    },
+    {
+      "title": "Explain your mistakes in public",
+      "text": "Being open about Odin's failure gave people a reason to keep paying attention."
+    },
+    {
+      "title": "Split the impossible goal into steps",
+      "text": "Reach it, study it, then mine it."
+    }
+  ]
+}

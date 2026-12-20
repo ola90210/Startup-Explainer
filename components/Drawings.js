@@ -88,10 +88,135 @@ function SpaceFactory({ label }) {
   );
 }
 
+function SpaceMirror({ label }) {
+  return (
+    <svg viewBox="0 0 720 470" role="img" aria-label={label}>
+      <rect width="720" height="470" fill="#1c1b5e" />
+      <path d="M300 50h5M560 60h5M650 190h5M40 250h5M250 180h5" stroke="#fff" strokeWidth="6" strokeLinecap="round" />
+      <circle cx="70" cy="80" r="62" fill="#ffd84d" />
+      <path d="M130 92L420 112L470 168Z" fill="#ffd84d" opacity=".55" />
+      <path d="M425 110L480 170L610 382L440 382Z" fill="#ffe98a" opacity=".6" />
+      <path d="M410 88L510 180L492 194L396 106Z" fill="#dfe9ff" />
+      <path d="M410 88L510 180" stroke="#fff" strokeWidth="6" />
+      <rect x="474" y="96" width="46" height="34" rx="5" fill="#8b8cf0" transform="rotate(42 497 113)" />
+      <rect y="382" width="720" height="88" fill="#11104a" />
+      <path d="M430 382l34-46h60l-34 46zM530 382l34-46h60l-34 46z" fill="#5fa8ff" />
+      <path d="M447 359h60M547 359h60" stroke="#1c1b5e" strokeWidth="4" />
+      <text x="150" y="60" style={{ fill: "#fff" }}>Sun</text>
+      <text x="530" y="150" style={{ fill: "#fff" }}>Mirror</text>
+      <text x="430" y="430" style={{ fill: "#fff" }}>Solar farm at night</text>
+    </svg>
+  );
+}
+
+function AsteroidMiner({ label }) {
+  return (
+    <svg viewBox="0 0 720 470" role="img" aria-label={label}>
+      <rect width="720" height="470" fill="#1d1238" />
+      <path d="M60 70h5M240 50h5M330 400h5M120 380h5M660 60h5M300 130h5" stroke="#fff" strokeWidth="6" strokeLinecap="round" />
+      <path d="M430 150L540 90L650 130L700 250L650 370L520 410L410 340L380 230Z" fill="#8d8396" />
+      <path d="M650 130L700 250L650 370L520 410L590 300L610 200Z" fill="#5f5670" />
+      <ellipse cx="480" cy="215" rx="38" ry="26" fill="#5f5670" /><ellipse cx="560" cy="170" rx="22" ry="14" fill="#5f5670" />
+      <path d="M450 310l22-22 26 12-8 28-30 4zM540 250l18-16 22 14-12 22h-24zM530 350l16-12 18 10-8 18h-20z" fill="#ffd166" />
+      <rect x="40" y="218" width="76" height="54" fill="#b9a3ff" /><rect x="218" y="218" width="76" height="54" fill="#b9a3ff" />
+      <path d="M65 218v54M91 218v54M243 218v54M269 218v54" stroke="#1d1238" strokeWidth="4" />
+      <path d="M116 245h102" stroke="#fff" strokeWidth="7" />
+      <rect x="134" y="205" width="66" height="80" rx="8" fill="#f3efe8" /><circle cx="167" cy="245" r="17" fill="#4a1d8c" />
+      <path d="M310 245h58M352 229l18 16-18 16" fill="none" stroke="#fff" strokeWidth="6" />
+      <text x="40" y="180" style={{ fill: "#fff" }}>Small spacecraft</text>
+      <text x="690" y="450" textAnchor="end" style={{ fill: "#fff" }}>Metal-rich asteroid</text>
+    </svg>
+  );
+}
+
+function BeamDrill({ label }) {
+  return (
+    <svg viewBox="0 0 720 470" role="img" aria-label={label}>
+      <rect y="130" width="720" height="80" fill="#c98a45" />
+      <rect y="210" width="720" height="100" fill="#8a5230" />
+      <rect y="310" width="720" height="160" fill="#5a2a1c" />
+      <path d="M0 440q90-34 180 0t180 0t180 0t180 0v30H0z" fill="#ff6b2c" />
+      <path d="M300 130L345 20h30L420 130" fill="none" stroke="#23140a" strokeWidth="10" /><path d="M318 88h84M332 54h56" stroke="#23140a" strokeWidth="7" />
+      <rect x="450" y="72" width="120" height="58" rx="6" fill="#a12a12" /><path d="M450 100H378" stroke="#a12a12" strokeWidth="10" />
+      <rect x="338" y="130" width="44" height="250" fill="#2a130c" />
+      <path d="M354 100h12v250h-12z" fill="#ffe08a" />
+      <path d="M360 330l34 46-18 4 8 26-24-14-24 14 8-26-18-4z" fill="#ffd166" />
+      <text x="40" y="110">Rig</text><text x="590" y="110">Beam</text>
+      <text x="690" y="270" textAnchor="end" style={{ fill: "#fff" }}>Hard rock</text>
+      <text x="690" y="405" textAnchor="end" style={{ fill: "#fff" }}>Very hot rock</text>
+    </svg>
+  );
+}
+
+function DigitalNose({ label }) {
+  return (
+    <svg viewBox="0 0 720 470" role="img" aria-label={label}>
+      {[0, 72, 144, 216, 288].map((a) => (
+        <ellipse key={a} cx="120" cy="160" rx="27" ry="46" fill="#fff0f7" transform={`rotate(${a} 120 200)`} />
+      ))}
+      <path d="M120 220V370M120 310q44-40 66-8q-30 30-66 8" fill="#3f8a4a" stroke="#3f8a4a" strokeWidth="9" />
+      <circle cx="120" cy="200" r="24" fill="#ffc83d" />
+      <path d="M190 170q24-18 48 0M196 204q24-18 48 0M190 238q24-18 48 0" fill="none" stroke="#7a1f5c" strokeWidth="8" strokeLinecap="round" />
+      <rect x="270" y="130" width="180" height="180" rx="16" fill="#7a1f5c" />
+      <path d="M300 130v-18M360 130v-18M420 130v-18M300 328v-18M360 328v-18M420 328v-18" stroke="#7a1f5c" strokeWidth="12" />
+      <path d="M315 190L360 165L405 190V242L360 270L315 242ZM360 165V130M405 242L435 260" fill="none" stroke="#ffa6cf" strokeWidth="7" />
+      <g fill="#fff"><circle cx="315" cy="190" r="12" /><circle cx="360" cy="165" r="12" /><circle cx="405" cy="190" r="12" /><circle cx="405" cy="242" r="12" /><circle cx="360" cy="270" r="12" /><circle cx="315" cy="242" r="12" /></g>
+      <path d="M468 220h48M500 204l18 16-18 16" fill="none" stroke="#23140a" strokeWidth="8" />
+      <rect x="584" y="112" width="56" height="44" rx="5" fill="#23140a" /><rect x="598" y="156" width="28" height="24" fill="#ffc83d" />
+      <rect x="545" y="180" width="134" height="180" rx="18" fill="#fff0f7" /><path d="M545 250h134v92q0 18-18 18h-98q-18 0-18-18z" fill="#ff7fb8" />
+      <text x="120" y="425" textAnchor="middle">Smell</text><text x="360" y="425" textAnchor="middle">Data</text><text x="612" y="425" textAnchor="middle">New scent</text>
+    </svg>
+  );
+}
+
+function ButterMachine({ label }) {
+  return (
+    <svg viewBox="0 0 720 470" role="img" aria-label={label}>
+      <g fill="#fff"><circle cx="60" cy="130" r="30" /><circle cx="115" cy="112" r="38" /><circle cx="165" cy="136" r="28" /><rect x="56" y="130" width="112" height="34" rx="17" /></g>
+      <g fill="#d8f0ff"><circle cx="60" cy="280" r="30" /><circle cx="115" cy="262" r="38" /><circle cx="165" cy="286" r="28" /><rect x="56" y="280" width="112" height="34" rx="17" /></g>
+      <path d="M205 145h60M205 290h60" stroke="#23140a" strokeWidth="9" />
+      <path d="M265 90h150q14 0 14 14v236q0 14-14 14H265z" fill="#1f5a2c" /><path d="M395 90h20q14 0 14 14v236q0 14-14 14h-20z" fill="#143e1e" />
+      <circle cx="335" cy="170" r="42" fill="#e9f7dc" /><path d="M335 170l22-24" stroke="#a83a1e" strokeWidth="8" strokeLinecap="round" />
+      <path d="M335 244q34 34 14 62q-14 16-30 0q-18-24 16-62" fill="#ffb02e" />
+      <path d="M430 300h270" stroke="#23140a" strokeWidth="12" /><circle cx="470" cy="322" r="15" fill="#23140a" /><circle cx="565" cy="322" r="15" fill="#23140a" /><circle cx="660" cy="322" r="15" fill="#23140a" />
+      <path d="M490 225l30-30h160l-26 30z" fill="#fff3b0" /><path d="M490 225h164v69H490z" fill="#ffe066" /><path d="M654 225l26-30v69l-26 30z" fill="#e8bd3c" />
+      <path d="M535 225v69" stroke="#e8bd3c" strokeWidth="5" />
+      <text x="112" y="215" textAnchor="middle">Carbon gas</text><text x="112" y="365" textAnchor="middle">Hydrogen</text><text x="347" y="405" textAnchor="middle">Heat and chemistry</text><text x="585" y="165" textAnchor="middle">Butter</text>
+    </svg>
+  );
+}
+
+function BrickRobots({ label }) {
+  return (
+    <svg viewBox="0 0 720 470" role="img" aria-label={label}>
+      <rect y="395" width="720" height="75" fill="#8497a3" />
+      {Array.from({ length: 8 }, (_, row) =>
+        Array.from({ length: row > 5 ? 3 : row > 3 ? 4 : 5 }, (_, i) => (
+          <rect key={`${row}-${i}`} x={30 + i * 66 + (row % 2) * 33} y={365 - row * 34} width="60" height="28" fill={(row + i) % 3 ? "#c4502f" : "#a83a1e"} />
+        ))
+      )}
+      <rect x="500" y="300" width="120" height="66" rx="10" fill="#ffc83d" /><path d="M590 300h20q10 0 10 10v46q0 10-10 10h-20z" fill="#d99a12" />
+      <circle cx="528" cy="378" r="20" fill="#23140a" /><circle cx="594" cy="378" r="20" fill="#23140a" />
+      <path d="M560 300V95H330V120" fill="none" stroke="#23140a" strokeWidth="13" strokeLinejoin="round" />
+      <path d="M560 160L490 95" stroke="#23140a" strokeWidth="8" />
+      <rect x="316" y="118" width="28" height="16" fill="#23140a" /><rect x="300" y="134" width="60" height="28" fill="#c4502f" />
+      <circle cx="536" cy="330" r="13" fill="#fff" /><circle cx="536" cy="330" r="6" fill="#23140a" />
+      <rect x="640" y="367" width="60" height="28" fill="#c4502f" /><rect x="640" y="335" width="60" height="28" fill="#a83a1e" />
+      <text x="690" y="70" textAnchor="end">Small crane arm</text><text x="30" y="445">Finished wall</text><text x="690" y="445" textAnchor="end">Electric robot</text>
+    </svg>
+  );
+}
+
 // Matches each data file's name to its picture.
 const drawings = {
   "aalo-atomics": Reactors,
+  "astroforge": AsteroidMiner,
   "cortical-labs": BrainCellChip,
+  "monumental": BrickRobots,
+  "osmo": DigitalNose,
+  "quaise-energy": BeamDrill,
+  "reflect-orbital": SpaceMirror,
+  "savor": ButterMachine,
   "sonic-fire-tech": SoundVersusFire,
   "space-forge": SpaceFactory,
 };

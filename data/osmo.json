@@ -1,0 +1,270 @@
+{
+  "name": "Osmo",
+  "place": "Elizabeth, New Jersey",
+  "field": "AI and fragrance",
+  "hook": "Teaching computers to smell.",
+  "drawingLabel": "A flower scent becomes data, then a bottle of perfume",
+  "theme": {
+    "main": "#ffa6cf",
+    "soft": "#ffe6f1",
+    "softDark": "#3a1a2b",
+    "accent": "#7a1f5c",
+    "accentDark": "#ffb8e0"
+  },
+  "disclaimer": "Performance claims are mostly the company's own.",
+  "headline": "They're teaching computers to smell",
+  "summary": "Computers can see and hear, but smell is still hard for them. Osmo trains AI to connect molecules with the smells people describe, then uses it to design fragrances.",
+  "researched": "20 December 2026",
+  "facts": [
+    {
+      "label": "Founder and CEO",
+      "value": "Alex Wiltschko"
+    },
+    {
+      "label": "Started",
+      "value": "2022",
+      "note": "Came out of Google"
+    },
+    {
+      "label": "Raised",
+      "value": "$130M"
+    },
+    {
+      "label": "Trained smellers",
+      "value": "About 70",
+      "note": "They sniff and describe samples"
+    },
+    {
+      "label": "Valuation",
+      "value": "Not disclosed"
+    },
+    {
+      "label": "Revenue",
+      "value": "Not disclosed"
+    }
+  ],
+  "factSources": [
+    {
+      "name": "BeautyMatter",
+      "url": "https://beautymatter.com/articles/ai-fragrance-company-osmo-raises-70-million-series-b"
+    },
+    {
+      "name": "Cosmetics Business",
+      "url": "https://cosmeticsbusiness.com/osmo-digital-scent-startup-seriesb-$70m-scale-olfaction-technology"
+    },
+    {
+      "name": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/11/18/1148816/smell-startup-osmo-ai-nose-good-as-humans/amp/"
+    }
+  ],
+  "background": {
+    "blocks": [
+      {
+        "title": "He's been collecting scents since he was 12",
+        "text": [
+          "Wiltschko studied the science of smell at Harvard, started and sold two AI companies, then worked on smell at Google.",
+          "He jokes that only one person fits that job description."
+        ],
+        "sources": [
+          {
+            "name": "AOL",
+            "url": "https://www.aol.com/finance/term-sheet-next-alex-wiltschko-113702944.html"
+          }
+        ]
+      },
+      {
+        "title": "It raised two large rounds",
+        "bars": [
+          {
+            "label": "Series A, 2023",
+            "text": "$60M",
+            "value": 60
+          },
+          {
+            "label": "Series B, 2026",
+            "text": "$70M",
+            "value": 70
+          }
+        ],
+        "text": [
+          "Lux Capital and Google Ventures led the first. Two Sigma Ventures led the second. The founder of payments company Stripe also invested."
+        ],
+        "sources": [
+          {
+            "name": "Cosmetics Business",
+            "url": "https://cosmeticsbusiness.com/osmo-digital-scent-startup-seriesb-$70m-scale-olfaction-technology"
+          }
+        ]
+      }
+    ]
+  },
+  "business": {
+    "blocks": [
+      {
+        "title": "It makes money by making perfumes for brands",
+        "text": [
+          "A brand describes what it wants. Osmo designs the scent, then handles production and packaging.",
+          "It wants to be faster and cheaper than traditional fragrance houses, so smaller brands can afford a custom scent."
+        ],
+        "sources": [
+          {
+            "name": "BeautyMatter",
+            "url": "https://beautymatter.com/articles/ai-fragrance-company-osmo-raises-70-million-series-b"
+          },
+          {
+            "name": "Glossy",
+            "url": "https://www.glossy.co/beauty/ai-powered-fragrance-company-osmo-raises-70-million-in-series-b-funding/"
+          }
+        ]
+      },
+      {
+        "title": "Perfume pays while it works on stranger things",
+        "text": [
+          "Osmo worked with StockX, an online marketplace, on spotting fake sneakers by their smell.",
+          "It also found eight substances that repelled insects better than DEET, a common repellent, according to MIT Technology Review.",
+          "Medical uses are a long-term hope, not a proven product."
+        ],
+        "sources": [
+          {
+            "name": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/11/18/1148816/smell-startup-osmo-ai-nose-good-as-humans/amp/"
+          },
+          {
+            "name": "Fast Company",
+            "url": "https://www.fastcompany.com/91226556/osmo-smell-ai-counterfeit-sneakers"
+          }
+        ]
+      }
+    ]
+  },
+  "timeline": {
+    "title": "The perfume business is real, the rest is early",
+    "events": [
+      {
+        "when": "2022",
+        "what": "Leaves Google as its own company."
+      },
+      {
+        "when": "2024",
+        "what": "Recreates a scent from data with no human help, by its own account."
+      },
+      {
+        "when": "2025",
+        "what": "Launches Generation, its own fragrance house."
+      },
+      {
+        "when": "May 2026",
+        "what": "Opens a large factory and head office in New Jersey."
+      }
+    ],
+    "sources": [
+      {
+        "name": "BeautyMatter",
+        "url": "https://beautymatter.com/articles/ai-fragrance-company-osmo-raises-70-million-series-b"
+      },
+      {
+        "name": "Awesmai",
+        "url": "https://awesmai.com/news/ai-fragrance-company-osmo-raises-70-million-series-b-funding"
+      },
+      {
+        "name": "AI Market Watch",
+        "url": "https://www.ai-market-watch.com/company/osmo"
+      }
+    ]
+  },
+  "verdict": {
+    "sourcesLabel": "Our analysis, using",
+    "blocks": [
+      {
+        "title": "Why it might work",
+        "points": [
+          {
+            "title": "There's a paying market already",
+            "text": "Brands buy fragrances today, so it doesn't have to wait for science fiction."
+          },
+          {
+            "title": "Its data is hard to copy",
+            "text": "Trained people have to smell and describe every sample."
+          },
+          {
+            "title": "Small brands want quicker service",
+            "text": "Independent perfume companies are growing and need help."
+          }
+        ]
+      },
+      {
+        "title": "What could kill it",
+        "points": [
+          {
+            "title": "The big fragrance houses can fight back",
+            "text": "They have decades of data, perfumers and customers."
+          },
+          {
+            "title": "Good smells aren't just data",
+            "text": "Taste, memory and fashion all matter. A model may miss them."
+          },
+          {
+            "title": "It may be chasing too many ideas",
+            "text": "Perfume, fake shoes, insects and health are very different businesses."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Glossy",
+        "url": "https://www.glossy.co/beauty/ai-powered-fragrance-company-osmo-raises-70-million-in-series-b-funding/"
+      },
+      {
+        "name": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/11/18/1148816/smell-startup-osmo-ai-nose-good-as-humans/amp/"
+      },
+      {
+        "name": "Fast Company",
+        "url": "https://www.fastcompany.com/91226556/osmo-smell-ai-counterfeit-sneakers"
+      }
+    ]
+  },
+  "rivals": {
+    "blocks": [
+      {
+        "title": "It competes with giants in perfume",
+        "text": [
+          "Givaudan and DSM-Firmenich create scents for many of the products people already use."
+        ],
+        "sources": [
+          {
+            "name": "Awesmai",
+            "url": "https://awesmai.com/news/ai-fragrance-company-osmo-raises-70-million-series-b-funding"
+          }
+        ]
+      },
+      {
+        "title": "Startups are building electronic noses too",
+        "text": [
+          "Aryballe, Canaery and Noze are among the companies working on machines that detect smells."
+        ],
+        "sources": [
+          {
+            "name": "CB Insights",
+            "url": "https://www.cbinsights.com/company/osmo-1"
+          }
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Pay for the big dream with a smaller business",
+      "text": "Perfume sales can support harder research."
+    },
+    {
+      "title": "Follow your odd obsession",
+      "text": "A childhood hobby became a rare kind of expertise."
+    },
+    {
+      "title": "Make data nobody else has",
+      "text": "Osmo pays people to create what the internet doesn't contain."
+    }
+  ]
+}

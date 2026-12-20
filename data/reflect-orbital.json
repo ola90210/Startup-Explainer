@@ -1,0 +1,281 @@
+{
+  "name": "Reflect Orbital",
+  "place": "Hawthorne, California",
+  "field": "Space and energy",
+  "hook": "Sunlight after dark, delivered by mirrors in space.",
+  "drawingLabel": "A mirror in orbit bounces sunlight down to solar panels at night",
+  "theme": {
+    "main": "#ffd84d",
+    "soft": "#fff4c9",
+    "softDark": "#383010",
+    "accent": "#2b2a8c",
+    "accentDark": "#bcbcff"
+  },
+  "disclaimer": "Future plans are the company's own.",
+  "headline": "They want to sell sunlight at night using mirrors in space",
+  "summary": "A satellite unfolds a huge, thin mirror. It catches sunlight that would have missed Earth and points it at one spot on the ground, such as a solar farm.",
+  "researched": "20 December 2026",
+  "facts": [
+    {
+      "label": "Founders",
+      "value": "Ben Nowack, Tristan Semmelhack",
+      "note": "CEO and CTO"
+    },
+    {
+      "label": "Started",
+      "value": "2021"
+    },
+    {
+      "label": "Raised",
+      "value": "More than $100M"
+    },
+    {
+      "label": "Team",
+      "value": "60",
+      "note": "2026 figure"
+    },
+    {
+      "label": "Valuation",
+      "value": "Not disclosed"
+    },
+    {
+      "label": "Revenue",
+      "value": "Not disclosed"
+    }
+  ],
+  "factSources": [
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Reflect_Orbital"
+    },
+    {
+      "name": "citybiz",
+      "url": "https://www.citybiz.co/?p=933651"
+    }
+  ],
+  "background": {
+    "blocks": [
+      {
+        "title": "It partly started with YouTube",
+        "text": [
+          "Semmelhack first came across Nowack by watching his YouTube channel. Nowack had worked at SpaceX and the drone company Zipline.",
+          "Nowack's other ideas reportedly included damming oceans and attaching a giant cable to the moon. Space mirrors were, somehow, the practical one."
+        ],
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2024/09/24/sequoias-first-space-investment-since-spacex-is-sunlight-seller-reflect-orbital"
+          },
+          {
+            "name": "citybiz",
+            "url": "https://www.citybiz.co/?p=933651"
+          },
+          {
+            "name": "Monocle",
+            "url": "https://monocle.com/business/aviation/reflect-orbital-aerospace-startup/"
+          }
+        ]
+      },
+      {
+        "title": "Investors are paying before anything has flown",
+        "bars": [
+          {
+            "label": "Seed, 2024",
+            "text": "$6.5M",
+            "value": 6.5
+          },
+          {
+            "label": "Series A, 2025",
+            "text": "$20M",
+            "value": 20
+          },
+          {
+            "label": "New funding, 2026",
+            "text": "$73.5M",
+            "value": 73.5
+          }
+        ],
+        "text": [
+          "The first investors included Sequoia and Lux Capital, two well-known Silicon Valley firms."
+        ],
+        "sources": [
+          {
+            "name": "FourWeekMBA",
+            "url": "https://fourweekmba.com/companies/reflect-orbital/"
+          },
+          {
+            "name": "citybiz",
+            "url": "https://www.citybiz.co/?p=933651"
+          }
+        ]
+      }
+    ]
+  },
+  "business": {
+    "blocks": [
+      {
+        "title": "It plans to rent out sunlight by the hour",
+        "text": [
+          "The reported early price is about $5,000 an hour, and it could change with location.",
+          "Solar farms are the obvious customer because they earn nothing after dark. Lighting for emergencies and large sites is another possible use."
+        ],
+        "sources": [
+          {
+            "name": "Space Frontier Foundation",
+            "url": "https://www.spacefrontier.org/sbsp-company-reports/reflect-orbital"
+          },
+          {
+            "name": "citybiz",
+            "url": "https://www.citybiz.co/?p=933651"
+          }
+        ]
+      },
+      {
+        "title": "The light has to be worth more than it costs",
+        "text": [
+          "The first satellite is expected to give about 2 lux, far too dim to run a solar farm. It's a test of whether the mirror can aim.",
+          "Useful solar power would need many more mirrors. The company has talked about tens of thousands."
+        ],
+        "sources": [
+          {
+            "name": "Shattered",
+            "url": "https://shattered.io/reflect-orbital-space-mirror-earendil-1-2-lux-2-5-hours-q2-2027-dec-7/"
+          },
+          {
+            "name": "Space.com",
+            "url": "https://www.space.com/space-exploration/satellites/reflect-orbital-just-got-permission-to-launch-its-1st-space-mirror-to-orbit-tens-of-thousands-more-could-follow"
+          }
+        ]
+      }
+    ]
+  },
+  "timeline": {
+    "title": "It has permission, but no mirror in orbit",
+    "events": [
+      {
+        "when": "March 2024",
+        "what": "Tests a small mirror from a hot-air balloon."
+      },
+      {
+        "when": "July 2026",
+        "what": "A US regulator approves its first satellite."
+      },
+      {
+        "when": "November 2026",
+        "what": "Announces $73.5M in new funding."
+      },
+      {
+        "when": "Spring 2027, planned",
+        "what": "Launches the Eärendil-1 test satellite.",
+        "planned": true
+      }
+    ],
+    "sources": [
+      {
+        "name": "Space Bandits",
+        "url": "https://spacebandits.io/startups/reflect-orbital"
+      },
+      {
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-07-fcc-space-reflector-constellation.html"
+      },
+      {
+        "name": "FourWeekMBA",
+        "url": "https://fourweekmba.com/companies/reflect-orbital/"
+      },
+      {
+        "name": "Daily Galaxy",
+        "url": "https://dailygalaxy.com/2026/12/sunlight-earth-after-dark-scientists-warn"
+      }
+    ]
+  },
+  "verdict": {
+    "sourcesLabel": "Our analysis, using",
+    "blocks": [
+      {
+        "title": "Why it might work",
+        "points": [
+          {
+            "title": "Solar's biggest weakness is night",
+            "text": "Anything that gives solar farms extra working hours could be valuable."
+          },
+          {
+            "title": "The test is simple to judge",
+            "text": "Either the light lands where they aimed it or it doesn't."
+          },
+          {
+            "title": "It has money to try",
+            "text": "More than $100M should pay for real hardware, not just drawings."
+          }
+        ]
+      },
+      {
+        "title": "What could kill it",
+        "points": [
+          {
+            "title": "Batteries may win",
+            "text": "Storing daytime power is already a working business. Mirrors have to beat it on price."
+          },
+          {
+            "title": "People may not want brighter nights",
+            "text": "Astronomers object, and scientists worry about effects beyond the target area."
+          },
+          {
+            "title": "It needs a huge number of mirrors",
+            "text": "One satellite is a demo. A business needs a whole fleet."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Space.com",
+        "url": "https://www.space.com/space-exploration/satellites/reflect-orbital-just-got-permission-to-launch-its-1st-space-mirror-to-orbit-tens-of-thousands-more-could-follow"
+      },
+      {
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-07-fcc-space-reflector-constellation.html"
+      },
+      {
+        "name": "Daily Galaxy",
+        "url": "https://dailygalaxy.com/2026/12/sunlight-earth-after-dark-scientists-warn"
+      }
+    ]
+  },
+  "rivals": {
+    "blocks": [
+      {
+        "title": "Its real rival is the battery",
+        "text": [
+          "We didn't find another startup close to selling this. Solar farms already have another way to earn after sunset, though: store the power and sell it later."
+        ]
+      },
+      {
+        "title": "The idea has been tried before",
+        "text": [
+          "Russia tested mirrors in space in the 1990s. The science was possible, but it never became a business."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Reflect_Orbital"
+          }
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Attack the biggest weakness in a growing market",
+      "text": "Solar is growing fast, and night is its obvious gap."
+    },
+    {
+      "title": "Put your work online",
+      "text": "Nowack's videos helped him find a co-founder."
+    },
+    {
+      "title": "Expect a fight if you affect everyone",
+      "text": "A product that changes the night sky needs public trust as well as engineering."
+    }
+  ]
+}
