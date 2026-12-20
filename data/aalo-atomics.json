@@ -1,0 +1,349 @@
+{
+  "name": "Aalo Atomics",
+  "place": "Austin, Texas",
+  "field": "Nuclear energy",
+  "hook": "Nuclear reactors built in a factory, then parked next to AI data centers.",
+  "drawingLabel": "Five small reactors feed shared turbine equipment, which powers a data center",
+  "theme": {
+    "main": "#ff9a1f",
+    "soft": "#ffe9cf",
+    "softDark": "#38230f",
+    "accent": "#0b3fd6",
+    "accentDark": "#9db8ff"
+  },
+  "disclaimer": "Plans and price targets are the company's own.",
+  "headline": "They want to build nuclear reactors like cars, then park them next to AI data centers",
+  "summary": "Most nuclear plants are giant one-off construction projects. Aalo wants to make small reactors on an assembly line, truck them to the site and bolt five together into one power plant.",
+  "researched": "20 December 2026",
+  "facts": [
+    {
+      "label": "Founders",
+      "value": "Matt Loszak, Yasir Arafat",
+      "note": "CEO and CTO"
+    },
+    {
+      "label": "Started",
+      "value": "2023",
+      "note": "One trade report says late 2022"
+    },
+    {
+      "label": "Team",
+      "value": "About 197",
+      "note": "Tracxn estimate, October 2026"
+    },
+    {
+      "label": "Raised",
+      "value": "$136M+",
+      "note": "Company figure, August 2025. Trackers say $133M"
+    },
+    {
+      "label": "Valuation",
+      "value": "Not confirmed",
+      "note": "Forge lists $443M; Dealroom says $500M to $1B. Both date from 2025"
+    },
+    {
+      "label": "Revenue",
+      "value": "Not public",
+      "note": "No commercial plant is running yet"
+    }
+  ],
+  "factSources": [
+    {
+      "name": "Tracxn",
+      "url": "https://tracxn.com/d/companies/aalo-atomics/__GYXfHmNWLqjVd-8GhmJC92tGTuAdGdLzJ7cXATZjFwQ"
+    },
+    {
+      "name": "Aalo press release",
+      "url": "https://www.businesswire.com/news/home/20250820559252/en"
+    },
+    {
+      "name": "Forge",
+      "url": "https://forgeglobal.com/aalo-atomics_ipo/"
+    },
+    {
+      "name": "Dealroom",
+      "url": "https://dealroom.co/companies/aalo-atomics/"
+    },
+    {
+      "name": "POWER",
+      "url": "https://www.powermag.com/?p=239717"
+    }
+  ],
+  "background": {
+    "blocks": [
+      {
+        "title": "A software founder teamed up with a reactor designer",
+        "text": [
+          "Matt Loszak studied engineering and physics, then founded Humi, a business software company. Aalo says it sold for nine figures.",
+          "Yasir Arafat led MARVEL, a small reactor project at Idaho National Laboratory, a US government lab. Aalo's design is inspired by it.",
+          "One knew how to build and fund a company. The other had already led a reactor project."
+        ],
+        "sources": [
+          {
+            "name": "Aalo",
+            "url": "https://www.aalo.com/company"
+          },
+          {
+            "name": "Slush",
+            "url": "https://slush.org/?p=13288"
+          },
+          {
+            "name": "Arafat's hiring post",
+            "url": "https://aalo.com/post/yasir-arafat-of-inls-marvel-to-join-aalo-atomics-as-cto"
+          }
+        ]
+      },
+      {
+        "title": "Each round was about four times the last",
+        "bars": [
+          {
+            "label": "Seed, 2023",
+            "text": "$6.3M",
+            "value": 6.26
+          },
+          {
+            "label": "Series A, 2024",
+            "text": "$27M",
+            "value": 27
+          },
+          {
+            "label": "Series B, 2025",
+            "text": "$100M",
+            "value": 100
+          }
+        ],
+        "text": [
+          "Valor Equity Partners led the largest round. Hitachi Ventures and the power company NRG Energy also invested."
+        ],
+        "sources": [
+          {
+            "name": "NEI Magazine",
+            "url": "https://www.neimagazine.com/news/aalo-atomics-secures-27m-funding/"
+          },
+          {
+            "name": "Power Technology",
+            "url": "https://www.power-technology.com/news/aalo-atomics-100m-modular-nuclear-technology/"
+          }
+        ]
+      }
+    ]
+  },
+  "business": {
+    "blocks": [
+      {
+        "title": "It makes money if it can sell power, or power plants, cheaply enough",
+        "text": [
+          "Data centers need huge amounts of steady electricity, and connecting to the grid can be slow. Aalo's first bet is that they'll pay extra for a plant next door.",
+          "As factory volume grows, costs should fall, opening up bigger markets. That's the theory. Aalo hasn't said when it will reach 3¢.",
+          "Its deal with data center company Crusoe doesn't reveal the price, or whether customers buy the plant or just the electricity."
+        ]
+      },
+      {
+        "subtitle": "Aalo's target price per kWh, and who it unlocks",
+        "bars": [
+          {
+            "label": "AI data centers",
+            "text": "12 to 15¢",
+            "value": 15
+          },
+          {
+            "label": "Small utilities, industry, military",
+            "text": "7 to 10¢",
+            "value": 10
+          },
+          {
+            "label": "Every grid",
+            "text": "3¢",
+            "value": 3
+          }
+        ],
+        "text": [
+          "What that could mean: one 50 MW plant running 90% of the year would sell about $47M of power at 12¢, but only about $12M at 3¢. Our own rough sum, before any costs."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Aalo price targets",
+        "url": "https://aalo.com/"
+      },
+      {
+        "name": "Data Center Dynamics",
+        "url": "https://www.datacenterdynamics.com/en/news/microreactor-firm-aalo-atomics-raises-100m-in-funding-aims-to-power-data-centers-at-scale/"
+      },
+      {
+        "name": "POWER on Crusoe",
+        "url": "https://powermag.com/aalo-crusoe-plan-2027-inl-demonstration-pairing-nuclear-power-and-ai-data-center-load"
+      }
+    ]
+  },
+  "timeline": {
+    "title": "The test reactor works, but it hasn't made electricity yet",
+    "events": [
+      {
+        "when": "July 2026",
+        "what": "First self-sustaining nuclear reaction, in a full-scale test reactor that produces essentially no power."
+      },
+      {
+        "when": "December 2026",
+        "what": "Texas awards up to $7.9M towards a factory expansion."
+      },
+      {
+        "when": "2027, planned",
+        "what": "Aalo-X, a 10 MW plant in Idaho, powers a small data center.",
+        "planned": true
+      },
+      {
+        "when": "2028, planned",
+        "what": "Construction starts on the first commercial plant.",
+        "planned": true
+      },
+      {
+        "when": "End of 2029, planned",
+        "what": "Plants running at Crusoe data centers.",
+        "planned": true
+      }
+    ],
+    "sources": [
+      {
+        "name": "American Nuclear Society",
+        "url": "https://www.ans.org/news/2026-07-06/article-8182/aalo-atomics-achieves-criticality-on-july-4/"
+      },
+      {
+        "name": "Texas grant",
+        "url": "https://finance.yahoo.com/energy/articles/aalo-atomics-receives-grant-texas-204100070.html"
+      },
+      {
+        "name": "Aalo roadmap",
+        "url": "https://www.aalo.com/aalo-x"
+      }
+    ]
+  },
+  "verdict": {
+    "blocks": [
+      {
+        "title": "Why it might work",
+        "points": [
+          {
+            "title": "The customer is in a hurry",
+            "text": "AI companies need power soon, so speed may matter to them as much as price."
+          },
+          {
+            "title": "It uses ordinary reactor fuel",
+            "text": "Some newer designs need a more enriched fuel that is scarce. Aalo chose the type existing reactors use."
+          },
+          {
+            "title": "It has hit a real deadline",
+            "text": "It went from breaking ground to a working test reactor in under a year."
+          }
+        ]
+      },
+      {
+        "title": "What could kill it",
+        "points": [
+          {
+            "title": "The factory savings may never appear",
+            "text": "Mass production only gets cheap at high volume, and nobody has proved this for reactors."
+          },
+          {
+            "title": "The hard engineering is still ahead",
+            "text": "The test reactor didn't prove the full sodium cooling system or make electricity."
+          },
+          {
+            "title": "Regulators could say no, or not yet",
+            "text": "Commercial plants still need approval from the US nuclear regulator. Critics have also raised safety concerns about how fast this new wave is moving."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Aalo on fuel",
+        "url": "https://www.aalo.com/aalo-x"
+      },
+      {
+        "name": "Data Center Dynamics",
+        "url": "https://www.datacenterdynamics.com/en/news/microsoft-backed-smr-firm-aalo-achieves-test-reactor-criticality-first-under-doe-pilot-program/"
+      },
+      {
+        "name": "Gadget Review",
+        "url": "https://www.gadgetreview.com/nuclear-reactors-could-soon-roll-off-factory-assembly-lines-like-trucks"
+      },
+      {
+        "name": "NPR",
+        "url": "https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump"
+      }
+    ],
+    "sourcesLabel": "Our analysis, using"
+  },
+  "rivals": {
+    "blocks": [
+      {
+        "title": "Plenty of others are racing",
+        "text": [
+          "Antares, Valar Atomics and Deployable Energy all started test reactors shortly before Aalo did.",
+          "Rivals are also betting on very different sizes. Aalo's answer is to keep each reactor small and group five together."
+        ],
+        "sources": [
+          {
+            "name": "test reactor race",
+            "url": "https://www.ans.org/news/article-8182/"
+          },
+          {
+            "name": "reactor sizes",
+            "url": "https://www.ans.org/news/2025-11-14/article-7543/the-progress-so-far-an-update-on-the-reactor-pilot-program"
+          },
+          {
+            "name": "Deep Fission",
+            "url": "https://www.ans.org/news/article-8178/the-deadline-arrives-checking-in-on-the-reactor-pilot-program/"
+          }
+        ]
+      },
+      {
+        "subtitle": "Electricity from one reactor, in megawatts",
+        "bars": [
+          {
+            "label": "Radiant",
+            "text": "1",
+            "value": 1
+          },
+          {
+            "label": "Aalo",
+            "text": "10",
+            "value": 10,
+            "highlight": true
+          },
+          {
+            "label": "Deep Fission",
+            "text": "15",
+            "value": 15
+          },
+          {
+            "label": "Last Energy",
+            "text": "20",
+            "value": 20
+          },
+          {
+            "label": "Oklo",
+            "text": "75",
+            "value": 75
+          }
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Start with whoever is most desperate",
+      "text": "Aalo wants cheap power for everyone, but starts with the customer willing to pay most."
+    },
+    {
+      "title": "Turn a project into a product",
+      "text": "Look for things that are rebuilt from scratch every time, then ask what a repeatable version would look like."
+    },
+    {
+      "title": "Find the person who has done it",
+      "text": "Loszak's software background wasn't enough. Bringing in Arafat made the idea believable."
+    }
+  ]
+}
