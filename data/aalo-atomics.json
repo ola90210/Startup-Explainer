@@ -2,6 +2,9 @@
   "name": "Aalo Atomics",
   "place": "Austin, Texas",
   "field": "Nuclear energy",
+  "topics": [
+    "Energy"
+  ],
   "hook": "Nuclear reactors built in a factory, then parked next to AI data centers.",
   "drawingLabel": "Five small reactors feed shared turbine equipment, which powers a data center",
   "theme": {

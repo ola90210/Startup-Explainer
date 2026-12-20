@@ -2,6 +2,10 @@
   "name": "Reflect Orbital",
   "place": "Hawthorne, California",
   "field": "Space and energy",
+  "topics": [
+    "Space",
+    "Energy"
+  ],
   "hook": "Sunlight after dark, delivered by mirrors in space.",
   "drawingLabel": "A mirror in orbit bounces sunlight down to solar panels at night",
   "theme": {

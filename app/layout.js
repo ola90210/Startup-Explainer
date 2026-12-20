@@ -1,19 +1,16 @@
+import "@fontsource/dela-gothic-one/latin-400.css";
+import "@fontsource-variable/instrument-sans";
 import "./globals.css";
+import "./motion.css";
 
 export const metadata = {
-  title: { default: "Startup Explainer", template: "%s | Startup Explainer" },
-  description: "Strange, ambitious startups explained in two minutes.",
+  title: { default: "Not Made Up", template: "%s | Not Made Up" },
+  description: "Real startups that sound completely made up, explained in two minutes.",
 };
 
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <head>
-        <link
-          rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&display=swap"
-        />
-      </head>
       <body>{children}</body>
     </html>
   );

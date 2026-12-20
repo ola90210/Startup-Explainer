@@ -2,6 +2,9 @@
   "name": "Monumental",
   "place": "Amsterdam, Netherlands",
   "field": "Construction",
+  "topics": [
+    "Buildings"
+  ],
   "hook": "Small robots that build brick walls.",
   "drawingLabel": "Two small robots lay bricks on a growing wall",
   "theme": {

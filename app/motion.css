@@ -1,0 +1,117 @@
+/* Everything here stays still until you hover over a drawing or a card.
+   On phones the same motion plays briefly (see components/Stage.js).
+   Each animation starts and ends where the still drawing sits. */
+
+.card { transition: transform .25s ease; }
+.card:hover, .card:focus-visible { transform: translateY(-6px) rotate(-.6deg); }
+.card:nth-child(even):hover, .card:nth-child(even):focus-visible { transform: translateY(-6px) rotate(.6deg); }
+.card:active { transform: translateY(-2px); }
+
+button { transition: transform .15s ease; }
+button:hover { transform: translateY(-2px); }
+.surprise:hover { transform: rotate(-3deg) scale(1.04); }
+
+/* Mascot */
+.brow, .pupils { transition: transform .25s ease; }
+.pupils { transform: translate(var(--look-x, 0), var(--look-y, 0)); transition-duration: .08s; }
+.face:hover .brow, .logo:hover .brow, .logo:focus-visible .brow { transform: translateY(-7px); }
+
+/* Parts scale and turn around their own middle */
+[class^="m-"] { transform-box: fill-box; transform-origin: center; }
+.m-steam, .m-placed { opacity: 0; }
+.m-cable { transform-origin: top; }
+.m-flame, .m-flicker { transform-origin: bottom; }
+.m-laser { transform-origin: top; }
+.m-needle { transform-origin: 0 100%; }
+
+@media (prefers-reduced-motion: no-preference) {
+  :is(.card:hover, .card:focus-visible, .stage:hover, .playing) {
+    .m-steam { opacity: 1; animation: steam .7s linear infinite; }
+    .m-core { animation: glow 1.2s ease-in-out infinite; }
+    .m-lights { animation: lights .8s steps(4) infinite; }
+
+    .m-cone { animation: thump .35s ease-in-out infinite; }
+    .m-wave { animation: wave 1.05s ease-out infinite; }
+    .m-flame { animation: snuff 3s ease-in-out infinite; }
+
+    .m-cell { animation: thump .9s ease-in-out infinite; }
+    .m-ball { animation: ball 1.8s linear infinite; }
+    .m-bat-left { animation: bat-left 1.8s ease-in-out infinite; }
+    .m-bat-right { animation: bat-right 1.8s ease-in-out infinite; }
+
+    .m-bob { animation: bob 2s ease-in-out infinite; }
+    .m-crystal { animation: grow 2.4s ease-out infinite; }
+    .m-return { animation: descend 3s cubic-bezier(.3, .6, .4, 1) infinite; }
+
+    .m-beam-in { animation: sunbeam 2.4s ease-in-out infinite; }
+    .m-beam-out { animation: sunbeam 2.4s ease-in-out .25s infinite; }
+    .m-panels { animation: charge 2.4s ease-in-out .5s infinite; }
+
+    .m-rock { animation: tumble 3s ease-in-out infinite; }
+    .m-craft { animation: approach 3s ease-in-out infinite; }
+    .m-gold { animation: twinkle 1s ease-in-out infinite; }
+    .m-arrow { animation: fade-out 3s ease-in-out infinite; }
+
+    .m-laser { animation: laser .16s steps(2) infinite; }
+    .m-spark { animation: spark .3s ease-in-out infinite; }
+    .m-lava { animation: lava 3s linear infinite; }
+
+    .m-scent { animation: scent 1.4s ease-in-out infinite; }
+    .m-nodes { animation: lights 1s steps(3) infinite; }
+    .m-bottle { animation: wiggle .8s ease-in-out infinite; }
+
+    .m-puff { animation: puff 1.8s ease-in infinite; }
+    .m-needle { animation: needle .5s ease-in-out infinite alternate; }
+    .m-flicker { animation: flicker .3s ease-in-out infinite; }
+    .m-butter { animation: butter 2.6s ease-out infinite; }
+
+    .m-robot { animation: drive 3.2s ease-in-out infinite; }
+    .m-cable { animation: cable 3.2s ease-in-out infinite; }
+    .m-grip { animation: lower 3.2s ease-in-out infinite; }
+    .m-held { animation: held 3.2s linear infinite; }
+    .m-placed { animation: placed 3.2s linear infinite; }
+
+    .m-d1 { animation-delay: .2s; }
+    .m-d2 { animation-delay: .4s; }
+  }
+}
+
+@keyframes steam { to { stroke-dashoffset: -32; } }
+@keyframes glow { 50% { fill: #4fd0ff; } }
+@keyframes lights { 50% { opacity: .35; } }
+@keyframes thump { 50% { transform: scale(1.16); } }
+@keyframes wave { 0% { opacity: 0; transform: translateY(-14px); } 40% { opacity: 1; } 100% { opacity: 1; transform: none; } }
+@keyframes snuff { 0%, 100% { transform: none; } 15% { transform: scale(1.15, .9); } 30% { transform: scale(.9, 1.1); } 55%, 75% { transform: scale(0); } }
+@keyframes ball { 0%, 100% { transform: none; } 18% { transform: translate(34px, 24px); } 50% { transform: translate(-120px, 40px); } 68% { transform: translate(-60px, -35px); } }
+@keyframes bat-left { 50% { transform: translateY(50px); } }
+@keyframes bat-right { 18% { transform: translateY(-8px); } 60% { transform: translateY(-30px); } }
+@keyframes bob { 50% { transform: translateY(-9px); } }
+@keyframes grow { 0% { transform: scale(.2); } 70%, 100% { transform: none; } }
+@keyframes descend { 0% { transform: translate(-165px, -90px) scale(.5); opacity: 0; } 15% { opacity: 1; } 70%, 100% { transform: none; opacity: 1; } }
+@keyframes sunbeam { 0%, 100% { opacity: .55; } 25% { opacity: .08; } 60% { opacity: .95; } }
+@keyframes charge { 25% { fill: #35599c; } 60% { fill: #ffe98a; } }
+@keyframes tumble { 50% { transform: rotate(6deg); } }
+@keyframes approach { 50%, 60% { transform: translateX(92px); } }
+@keyframes twinkle { 50% { fill: #fff4c2; transform: scale(1.25); } }
+@keyframes fade-out { 25%, 80% { opacity: 0; } }
+@keyframes laser { 50% { fill: #fff; transform: scaleX(1.5); } }
+@keyframes spark { 50% { transform: scale(1.3) rotate(12deg); } }
+@keyframes lava { to { transform: translateX(-360px); } }
+@keyframes scent { 0% { opacity: 0; transform: translateX(-18px); } 50% { opacity: 1; } 100% { opacity: 0; transform: translateX(26px); } }
+@keyframes wiggle { 25% { transform: rotate(-4deg); } 75% { transform: rotate(4deg); } }
+@keyframes puff { 70% { transform: translateX(150px) scale(.25); opacity: 1; } 71% { opacity: 0; transform: translateX(0) scale(.4); } 100% { transform: none; opacity: 1; } }
+@keyframes needle { from { transform: rotate(-70deg); } to { transform: rotate(30deg); } }
+@keyframes flicker { 50% { transform: scale(1.12, .88); } }
+@keyframes butter { 0% { transform: translateX(-205px); } 65%, 100% { transform: none; } }
+@keyframes drive { 0%, 8%, 100% { transform: none; } 35%, 65% { transform: translateX(-72px); } }
+@keyframes cable { 0%, 35%, 65%, 100% { transform: none; } 48%, 52% { transform: scaleY(2.1); } }
+@keyframes lower { 0%, 35%, 65%, 100% { transform: none; } 48%, 52% { transform: translateY(27px); } }
+@keyframes held { 0%, 50% { opacity: 1; } 50.1%, 96% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes placed { 0%, 50% { opacity: 0; } 50.1%, 92% { opacity: 1; } 100% { opacity: 0; } }
+
+/* Cards glide to their new places when you filter */
+::view-transition-group(*) { animation-duration: .35s; }
+@media (prefers-reduced-motion: reduce) {
+  .card, button, .brow, .pupils { transition: none; }
+  .card:hover, .card:focus-visible, button:hover { transform: none !important; }
+}

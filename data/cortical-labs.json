@@ -2,6 +2,9 @@
   "name": "Cortical Labs",
   "place": "Melbourne, Australia",
   "field": "Computing",
+  "topics": [
+    "Computing"
+  ],
   "hook": "Computers that run on living human brain cells.",
   "drawingLabel": "Living brain cells on a chip exchange signals with a simple video game",
   "theme": {
