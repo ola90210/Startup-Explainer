@@ -29,3 +29,11 @@ Open http://localhost:3000 in your browser.
 - Give every section its sources.
 - If a figure can't be found, say so. Never guess.
 - If sources disagree, show the disagreement.
+
+## Before a startup goes on the site
+
+Leave it out if any of these is true:
+
+- There's no solid proof from the last 12 months that it's active.
+- Its main numbers contradict each other and can't be settled.
+- It has changed so much that the short description is misleading.

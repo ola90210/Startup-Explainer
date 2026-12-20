@@ -237,72 +237,9 @@ function SolarFridge({ label }) {
   );
 }
 
-function FlowerFactory({ label }) {
-  return (
-    <svg viewBox="0 0 720 470" role="img" aria-label={label}>
-      {[[95, 300], [165, 320], [125, 245], [195, 262], [60, 250]].map(([x, y], i) => (
-        <g key={x} className="m-turn" style={{ animationDelay: `${i * 0.15}s` }}>
-          {[0, 45, 90, 135].map((a) => <ellipse key={a} cx={x} cy={y} rx="42" ry="15" fill={i % 2 ? "#ff5a3c" : "#d81e5b"} transform={`rotate(${a} ${x} ${y})`} />)}
-          <circle cx={x} cy={y} r="14" fill="#ffe066" />
-        </g>
-      ))}
-      <path d="M255 280h60M299 264l18 16-18 16" fill="none" stroke="#23140a" strokeWidth="8" />
-      <path d="M385 345L362 170M410 345V160M435 345L458 170" stroke="#5f3416" strokeWidth="8" strokeLinecap="round" />
-      <path d="M362 170l3 22M410 160v22M458 170l-3 22" stroke="#ff5a3c" strokeWidth="9" strokeLinecap="round" />
-      <g fill="none" stroke="#fff" strokeWidth="8" strokeLinecap="round"><path className="m-smoke" d="M362 148q-18-18 0-36t0-36" /><path className="m-smoke m-d1" d="M410 138q-18-18 0-36t0-36" /><path className="m-smoke m-d2" d="M458 148q-18-18 0-36t0-36" /></g>
-      <rect x="355" y="340" width="110" height="34" rx="8" fill="#8a1c4a" />
-      <g className="m-bag"><path d="M565 225v-25q0-44 45-44t45 44v25" fill="none" stroke="#5f3416" strokeWidth="12" /><path d="M530 220h160l14 154H516z" fill="#9a4a1f" /><path d="M530 220h160l5 54q-85 50-170 0z" fill="#7d3814" /><circle cx="610" cy="290" r="12" fill="#ffe066" /></g>
-      <text x="128" y="425" textAnchor="middle">Temple flowers</text><text x="410" y="425" textAnchor="middle">Incense</text><text x="610" y="425" textAnchor="middle">Fleather</text>
-    </svg>
-  );
-}
-
-function MoonBuilder({ label }) {
-  return (
-    <svg viewBox="0 0 720 470" role="img" aria-label={label}>
-      <rect width="720" height="470" fill="#14171d" />
-      <path d="M50 60h5M190 110h5M330 50h5M610 170h5M260 160h5" stroke="#fff" strokeWidth="6" strokeLinecap="round" />
-      <circle cx="630" cy="85" r="40" fill="#3b8fe0" /><path d="M605 70q20-18 34-4t-12 24q-22 2-22-20M642 98q18-6 22 4t-18 14z" fill="#7bd08a" />
-      <path d="M0 360Q200 320 400 350T720 335V470H0Z" fill="#9aa1ab" /><ellipse cx="620" cy="390" rx="58" ry="14" fill="#7b828d" /><ellipse cx="70" cy="410" rx="40" ry="10" fill="#7b828d" />
-      <path d="M430 352L455 150M530 352L505 150M434 320H526M440 270H520M446 220H514M434 320L520 270M526 320L440 270M440 270L514 220M520 270L446 220M446 220L508 170M514 220L452 170M452 150h56" stroke="#ffc83d" strokeWidth="8" strokeLinecap="round" />
-      <path d="M480 141v9" stroke="#ffc83d" strokeWidth="6" /><circle className="m-beacon" cx="480" cy="128" r="13" fill="#c8102e" />
-      <rect x="140" y="318" width="150" height="40" rx="12" fill="#e3e6ea" /><g fill="#4a515c"><circle cx="165" cy="366" r="22" /><circle cx="215" cy="366" r="22" /><circle cx="265" cy="366" r="22" /></g>
-      <g className="m-arm"><path d="M215 318L240 220L345 190" fill="none" stroke="#e3e6ea" strokeWidth="22" strokeLinejoin="round" strokeLinecap="round" /><circle cx="240" cy="220" r="17" fill="#c8102e" /><path d="M345 190l28-18M345 190l32 12" stroke="#e3e6ea" strokeWidth="10" strokeLinecap="round" /><path d="M372 160l34 58" stroke="#ffc83d" strokeWidth="9" strokeLinecap="round" /></g><circle cx="215" cy="318" r="17" fill="#c8102e" />
-      <text x="140" y="430">Robot arm</text><text x="480" y="440" textAnchor="middle">Tower</text><text x="575" y="92" textAnchor="end" style={{ fill: "#fff" }}>Earth</text>
-    </svg>
-  );
-}
-
-function PlasticBlocks({ label }) {
-  return (
-    <svg viewBox="0 0 720 470" role="img" aria-label={label}>
-      <rect y="395" width="720" height="75" fill="#c9b92c" />
-      {[[60, "#8fd3ff", "#c8102e"], [125, "#b7f0c8", "#1b6b57"], [190, "#ffd0e4", "#c8102e"]].map(([x, body, cap], i) => (
-        <g key={x} className="m-trash" style={{ animationDelay: `${i * 0.2}s` }}>
-          <rect x={x + 12} y="225" width="20" height="18" fill={cap} />
-          <path d={`M${x + 12} 244h20q0 22 14 34v105q0 12-12 12h-24q-12 0-12-12V278q14-12 14-34z`} fill={body} />
-          <path d={`M${x - 2} 310h48v34h-48z`} fill="#fff" opacity=".75" />
-        </g>
-      ))}
-      <path d="M265 310h56M305 294l18 16-18 16" fill="none" stroke="#23140a" strokeWidth="8" />
-      {[0, 1, 2].map((row) => [0, 1, 2].slice(0, row === 2 ? 2 : 3).map((i) => (
-        <g key={`${row}-${i}`} fill={(row + i) % 2 ? "#1b6b57" : "#2b9478"}>
-          <rect x={355 + i * 108} y={331 - row * 76} width="102" height="64" rx="5" />
-          <path d={`M${369 + i * 108} ${331 - row * 76}v-12h24v12M${419 + i * 108} ${331 - row * 76}v-12h24v12`} />
-        </g>
-      )))}
-      <g className="m-snap" fill="#2b9478"><rect x="571" y="179" width="102" height="64" rx="5" /><path d="M585 179v-12h24v12M635 179v-12h24v12" /></g>
-      <text x="147" y="440" textAnchor="middle">Plastic waste</text><text x="515" y="440" textAnchor="middle">Wall with no cement</text>
-    </svg>
-  );
-}
-
 // Matches each data file's name to its picture.
 const drawings = {
   "coldhubs": SolarFridge,
-  "gitai": MoonBuilder,
-  "kubik": PlasticBlocks,
-  "phool": FlowerFactory,
   "aalo-atomics": Reactors,
   "astroforge": AsteroidMiner,
   "cortical-labs": BrainCellChip,
