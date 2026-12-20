@@ -23,7 +23,7 @@ svg text { font: 650 25px Archivo, Arial, sans-serif; fill: var(--on-main); }
 /* Homepage */
 .intro { padding-bottom: 0; }
 .intro p { font-size: 20px; }
-.cards { display: grid; gap: 28px; max-width: 1280px; margin-inline: auto; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); }
+.cards { display: grid; gap: 28px; max-width: 1280px; margin-inline: auto; grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); }
 .card { background: var(--main); color: var(--on-main); padding: 24px; text-decoration: none; display: flex; flex-direction: column; }
 .card h2 { font-size: 32px; margin-block: 20px 8px; }
 .card p { font-size: 19px; }

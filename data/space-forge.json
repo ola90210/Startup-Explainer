@@ -1,0 +1,331 @@
+{
+  "name": "Space Forge",
+  "place": "Cardiff, Wales",
+  "field": "Space manufacturing",
+  "hook": "A tiny factory in space, making better materials for computer chips.",
+  "drawingLabel": "A small satellite grows a crystal in orbit, then returns to Earth behind a fold-out heat shield",
+  "theme": {
+    "main": "#7cc4ff",
+    "soft": "#e0f1ff",
+    "softDark": "#14283c",
+    "accent": "#b3261e",
+    "accentDark": "#ffb0a8"
+  },
+  "disclaimer": "Future plans are the company's own.",
+  "headline": "They put a tiny factory in space to make better computer chip materials",
+  "summary": "Crystals can grow with fewer flaws when there's almost no gravity. Space Forge wants to grow them inside small satellites, then bring them home.",
+  "researched": "20 December 2026",
+  "facts": [
+    {
+      "label": "Founders",
+      "value": "Joshua Western, Andrew Bacon",
+      "note": "CEO and CTO"
+    },
+    {
+      "label": "Started",
+      "value": "2018",
+      "note": "In a Bristol garage"
+    },
+    {
+      "label": "Raised",
+      "value": "About $66M",
+      "note": "Caplight estimate, including grants"
+    },
+    {
+      "label": "Team",
+      "value": "70",
+      "note": "2024 figure, the latest we found"
+    },
+    {
+      "label": "Valuation",
+      "value": "Not disclosed"
+    },
+    {
+      "label": "Revenue",
+      "value": "Not disclosed"
+    }
+  ],
+  "factSources": [
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Space_Forge"
+    },
+    {
+      "name": "Dealroom",
+      "url": "https://app.dealroom.co/companies/space_forge"
+    },
+    {
+      "name": "Caplight",
+      "url": "https://www.caplight.com/company/spaceforge"
+    }
+  ],
+  "background": {
+    "blocks": [
+      {
+        "title": "Their first satellite never reached space",
+        "text": [
+          "Western and Bacon met at the space company Thales Alenia Space, then started their own.",
+          "Their first satellite was lost in 2023 when the Virgin Orbit rocket carrying it failed. They built another, and it reached orbit in June 2025.",
+          "The company even gives out a Failure of the Month award. One winner had melted a hole in the carpet."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Space_Forge"
+          },
+          {
+            "name": "The Next Web",
+            "url": "https://thenextweb.com/news/space-forge-uk-space-factory-launch"
+          },
+          {
+            "name": "UKRI interview",
+            "url": "https://www.ukri.org/who-we-are/how-we-are-doing/research-outcomes-and-impact/innovate-uk/the-startup-building-factories-in-space/"
+          }
+        ]
+      },
+      {
+        "title": "Governments are some of its biggest backers",
+        "bars": [
+          {
+            "label": "Early funding, 2020",
+            "text": "£0.6M",
+            "value": 0.6
+          },
+          {
+            "label": "Series A, 2025",
+            "text": "£22.6M",
+            "value": 22.6
+          },
+          {
+            "label": "Heat shield funding, 2026",
+            "text": "£10M",
+            "value": 10
+          }
+        ],
+        "text": [
+          "The NATO Innovation Fund led the 2025 round. The 2026 money comes from a European Space Agency program, paid for by the UK.",
+          "These are three of its funding rounds, not the full list."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Space_Forge"
+          },
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2025/05/31/space-forge-raises-30m-series-a-to-make-chip-materials-in-space"
+          },
+          {
+            "name": "UK government",
+            "url": "https://www.gov.uk/government/news/made-in-space-uk-funding-boosts-breakthrough-space-technologies"
+          }
+        ]
+      }
+    ]
+  },
+  "business": {
+    "blocks": [
+      {
+        "title": "It makes money if tiny crystals are worth the trip",
+        "text": [
+          "Sending things to space is expensive, so the product has to be small, light and very valuable. Chip materials could fit.",
+          "The company compares its crystals to a sourdough starter: bring back a small piece, then use it to grow much more on Earth.",
+          "It can also charge other organizations to use its satellites for their own experiments."
+        ],
+        "sources": [
+          {
+            "name": "The Next Web",
+            "url": "https://thenextweb.com/news/nato-welsh-startup-space-forge-building-space-factory-supermaterials"
+          },
+          {
+            "name": "Dealroom",
+            "url": "https://app.dealroom.co/companies/space_forge"
+          }
+        ]
+      },
+      {
+        "title": "The return trip is half the business",
+        "text": [
+          "A crystal is worthless if it burns up on the way home. Space Forge's answer is Pridwen, a heat shield that unfolds to protect the satellite.",
+          "It also developed a floating net to catch satellites as they land on water.",
+          "If both work, it could sell the ride home to other companies too. That last part is our guess, not an announced plan."
+        ],
+        "sources": [
+          {
+            "name": "UK government",
+            "url": "https://www.gov.uk/government/news/made-in-space-uk-funding-boosts-breakthrough-space-technologies"
+          },
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2025/05/31/space-forge-raises-30m-series-a-to-make-chip-materials-in-space"
+          }
+        ]
+      }
+    ]
+  },
+  "timeline": {
+    "title": "The furnace works, but nothing has come home yet",
+    "events": [
+      {
+        "when": "January 2023",
+        "what": "First satellite lost in a rocket failure."
+      },
+      {
+        "when": "June 2025",
+        "what": "ForgeStar-1 reaches orbit."
+      },
+      {
+        "when": "December 2025",
+        "what": "Its furnace reaches about 1,000°C, hot enough for making crystals."
+      },
+      {
+        "when": "June 2026",
+        "what": "Wins £10M to develop the heat shield."
+      },
+      {
+        "when": "Next, no date found",
+        "what": "ForgeStar-2 makes materials and brings them back.",
+        "planned": true
+      }
+    ],
+    "sources": [
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Space_Forge"
+      },
+      {
+        "name": "Space.com",
+        "url": "https://www.space.com/space-exploration/a-completely-new-manufacturing-frontier-space-forge-fires-up-1st-commercial-semiconductor-factory-in-space"
+      },
+      {
+        "name": "UK government",
+        "url": "https://www.gov.uk/government/news/made-in-space-uk-funding-boosts-breakthrough-space-technologies"
+      },
+      {
+        "name": "The Next Web",
+        "url": "https://thenextweb.com/news/space-forge-uk-space-factory-launch"
+      }
+    ]
+  },
+  "verdict": {
+    "sourcesLabel": "Our analysis, using",
+    "blocks": [
+      {
+        "title": "Why it might work",
+        "points": [
+          {
+            "title": "The science isn't new",
+            "text": "People have known since the 1970s that space can help crystals grow. Cheaper launches make it more practical."
+          },
+          {
+            "title": "Governments want the result",
+            "text": "Better chip materials matter for defense, so public money may keep coming."
+          },
+          {
+            "title": "The furnace has run more than 100 times",
+            "text": "That makes it look like a working machine, not a lucky one-off."
+          }
+        ]
+      },
+      {
+        "title": "What could kill it",
+        "points": [
+          {
+            "title": "It hasn't brought anything back",
+            "text": "Making the material is only half the job. The return still has to be proved."
+          },
+          {
+            "title": "Earth could be good enough",
+            "text": "Factories on the ground keep improving and don't need a rocket."
+          },
+          {
+            "title": "One failed launch can cost years",
+            "text": "It has already lost one satellite through no fault of its own."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2025/05/31/space-forge-raises-30m-series-a-to-make-chip-materials-in-space"
+      },
+      {
+        "name": "Company mission page",
+        "url": "https://www.spaceforge.com/missions/forgestar-1"
+      },
+      {
+        "name": "Data Center Dynamics",
+        "url": "https://www.datacenterdynamics.com/en/analysis/can-you-really-make-semiconductors-in-space/"
+      },
+      {
+        "name": "The Next Web",
+        "url": "https://thenextweb.com/news/space-forge-uk-space-factory-launch"
+      }
+    ]
+  },
+  "rivals": {
+    "blocks": [
+      {
+        "title": "An American rival is ahead on getting home",
+        "text": [
+          "Varda Space Industries makes drug crystals in orbit. It returned some to Earth in 2024, which Space Forge has yet to do.",
+          "They're aiming at different products for now: Varda at medicines, Space Forge at chips."
+        ],
+        "sources": [
+          {
+            "name": "AOL",
+            "url": "https://www.aol.com/articles/push-semiconductors-space-just-took-193000385.html"
+          },
+          {
+            "name": "Data Center Dynamics",
+            "url": "https://www.datacenterdynamics.com/en/analysis/can-you-really-make-semiconductors-in-space/"
+          }
+        ]
+      },
+      {
+        "subtitle": "Total raised",
+        "bars": [
+          {
+            "label": "Varda",
+            "text": "$329M",
+            "value": 329
+          },
+          {
+            "label": "Space Forge",
+            "text": "about $66M",
+            "value": 66,
+            "highlight": true
+          }
+        ],
+        "text": [
+          "The Space Forge figure includes grants, so this is a rough comparison."
+        ],
+        "sources": [
+          {
+            "name": "Data Center Dynamics",
+            "url": "https://www.datacenterdynamics.com/en/analysis/can-you-really-make-semiconductors-in-space/"
+          },
+          {
+            "name": "Caplight",
+            "url": "https://www.caplight.com/company/spaceforge"
+          }
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Small and valuable beats big and cheap",
+      "text": "When delivery costs a fortune, pick a product worth a fortune per gram."
+    },
+    {
+      "title": "Solve the boring half too",
+      "text": "Everyone notices the space factory. The heat shield may matter just as much."
+    },
+    {
+      "title": "Plan for things to go wrong",
+      "text": "They lost their first satellite, kept going and built another."
+    }
+  ]
+}

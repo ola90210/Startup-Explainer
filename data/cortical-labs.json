@@ -1,0 +1,293 @@
+{
+  "name": "Cortical Labs",
+  "place": "Melbourne, Australia",
+  "field": "Computing",
+  "hook": "Computers that run on living human brain cells.",
+  "drawingLabel": "Living brain cells on a chip exchange signals with a simple video game",
+  "theme": {
+    "main": "#35c6a8",
+    "soft": "#d5f5ee",
+    "softDark": "#12332d",
+    "accent": "#8a1150",
+    "accentDark": "#ffa3d1"
+  },
+  "disclaimer": "Performance claims are mostly the company's own.",
+  "headline": "They sell a computer with living human brain cells inside",
+  "summary": "The cells are grown in a lab from donated blood or skin, then placed on a chip. The chip sends them electrical signals, reads their response and lets people program them.",
+  "researched": "20 December 2026",
+  "facts": [
+    {
+      "label": "Founder and CEO",
+      "value": "Hon Weng Chong",
+      "note": "One report also names Andy Kitchen as a founder"
+    },
+    {
+      "label": "Started",
+      "value": "2019"
+    },
+    {
+      "label": "Raised",
+      "value": "About $11.6M",
+      "note": "Our sum of the funding we found"
+    },
+    {
+      "label": "Customers",
+      "value": "At least 40",
+      "note": "Reported in August 2026"
+    },
+    {
+      "label": "Valuation",
+      "value": "Not disclosed"
+    },
+    {
+      "label": "Revenue",
+      "value": "Not disclosed"
+    }
+  ],
+  "factSources": [
+    {
+      "name": "Forbes Australia",
+      "url": "https://www.forbes.com.au/news/innovation/billionaire-backs-australian-biotech/"
+    },
+    {
+      "name": "e27",
+      "url": "https://e27.co/cortical-labs-the-startup-behind-dishbrain-closes-us10m-financing-round-20230419/"
+    },
+    {
+      "name": "The Edge Singapore",
+      "url": "https://www.theedgesingapore.com/amp/digitaledge/data-centres/why-cortical-labs-wants-human-neurons-data-centres"
+    },
+    {
+      "name": "Startup Fortune",
+      "url": "https://startupfortune.com/startups-are-growing-human-brain-cells-to-power-ai-instead-of-gpus/"
+    }
+  ],
+  "background": {
+    "blocks": [
+      {
+        "title": "A doctor taught brain cells to play a video game",
+        "text": [
+          "Hon Weng Chong trained as a doctor and ran a smart medical device startup before this one.",
+          "In 2022 his team showed that cells in a dish could learn to play Pong. When they got it wrong, they received messy, random signals. When they got it right, the signals were orderly.",
+          "In 2026 the company had cells playing the shooter game Doom. They can find enemies and fire, but they still die a lot."
+        ],
+        "sources": [
+          {
+            "name": "Computer Weekly",
+            "url": "https://www.computerweekly.com/news/366537095/How-lab-grown-neurons-could-power-the-future-of-AI"
+          },
+          {
+            "name": "Scientific American",
+            "url": "https://www.scientificamerican.com/article/how-human-neurons-on-a-chip-learned-to-play-doom/"
+          },
+          {
+            "name": "The Register",
+            "url": "https://theregister.com/2026/03/08/neurons_doom"
+          }
+        ]
+      },
+      {
+        "title": "It got to a real product on little money",
+        "bars": [
+          {
+            "label": "Before 2023",
+            "text": "$1.6M",
+            "value": 1.6
+          },
+          {
+            "label": "2023 round",
+            "text": "$10M",
+            "value": 10
+          }
+        ],
+        "text": [
+          "Horizons Ventures, the investment firm of Hong Kong billionaire Li Ka-shing, led the larger round.",
+          "One recent article dates that round to 2025. Reports published at the time show it was April 2023, so we use that."
+        ],
+        "sources": [
+          {
+            "name": "e27",
+            "url": "https://e27.co/cortical-labs-the-startup-behind-dishbrain-closes-us10m-financing-round-20230419/"
+          },
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2023/04/19/cortical-labs-raises-10m-for-its-pong-playing-stem-cells-which-eventually-could-power-ai"
+          },
+          {
+            "name": "Startup Fortune",
+            "url": "https://startupfortune.com/startups-are-growing-human-brain-cells-to-power-ai-instead-of-gpus/"
+          }
+        ]
+      }
+    ]
+  },
+  "business": {
+    "blocks": [
+      {
+        "title": "It sells the machine, or rents it over the internet",
+        "text": [
+          "Labs can buy a unit, use one remotely through the company's cloud service, or pay the team to run an experiment for them.",
+          "Renting matters. Most researchers won't spend $35,000 on something this new, but they might pay to try it.",
+          "The likely early buyers are researchers studying the brain or testing drugs. Replacing ordinary AI chips is a much bigger and less certain dream."
+        ]
+      },
+      {
+        "subtitle": "Price per computer",
+        "bars": [
+          {
+            "label": "Buying one",
+            "text": "about $35,000",
+            "value": 35,
+            "highlight": true
+          },
+          {
+            "label": "Each, when buying a rack",
+            "text": "about $20,000",
+            "value": 20
+          }
+        ],
+        "text": [
+          "The cells live for up to six months, so they have to be replaced. That could also bring in repeat income, although we found no price for it."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "The Edge Singapore",
+        "url": "https://www.theedgesingapore.com/amp/digitaledge/data-centres/why-cortical-labs-wants-human-neurons-data-centres"
+      },
+      {
+        "name": "BigGo Finance",
+        "url": "https://finance.biggo.com/news/202603010220_Cortical_Labs_CL1_Bio_Computer_Runs_Doom"
+      },
+      {
+        "name": "Scientific American",
+        "url": "https://www.scientificamerican.com/article/how-human-neurons-on-a-chip-learned-to-play-doom/"
+      }
+    ]
+  },
+  "timeline": {
+    "title": "It's on sale, but still very early",
+    "events": [
+      {
+        "when": "October 2022",
+        "what": "Publishes its Pong research."
+      },
+      {
+        "when": "March 2025",
+        "what": "Unveils the CL1 computer."
+      },
+      {
+        "when": "November 2025",
+        "what": "Sales begin."
+      },
+      {
+        "when": "August 2026",
+        "what": "A prototype data center in Singapore starts with a rack of 20 units."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Scientific American",
+        "url": "https://www.scientificamerican.com/article/how-human-neurons-on-a-chip-learned-to-play-doom/"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cortical_Labs"
+      },
+      {
+        "name": "The Edge Singapore",
+        "url": "https://www.theedgesingapore.com/amp/digitaledge/data-centres/why-cortical-labs-wants-human-neurons-data-centres"
+      }
+    ]
+  },
+  "verdict": {
+    "sourcesLabel": "Our analysis, using",
+    "blocks": [
+      {
+        "title": "Why it might work",
+        "points": [
+          {
+            "title": "Brain cells use very little energy",
+            "text": "AI needs huge amounts of electricity. Cells can do some calculations far more efficiently."
+          },
+          {
+            "title": "It doesn't need to beat normal computers",
+            "text": "Studying how real human brain cells react to a drug could be valuable on its own."
+          },
+          {
+            "title": "People can buy it today",
+            "text": "Many strange technologies never leave the lab. This one has paying customers."
+          }
+        ]
+      },
+      {
+        "title": "What could kill it",
+        "points": [
+          {
+            "title": "It may stay a curiosity",
+            "text": "Playing Doom badly is a brilliant demo, but it isn't proof of a useful computer."
+          },
+          {
+            "title": "Living parts are awkward",
+            "text": "The cells need food, warmth and replacing. Ordinary chips don't."
+          },
+          {
+            "title": "The ethics get harder as it improves",
+            "text": "Scientists already ask when a group of brain cells might count as conscious."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Scientific American",
+        "url": "https://www.scientificamerican.com/article/how-human-neurons-on-a-chip-learned-to-play-doom/"
+      },
+      {
+        "name": "The Register",
+        "url": "https://theregister.com/2026/03/08/neurons_doom"
+      },
+      {
+        "name": "National Geographic",
+        "url": "https://www.nationalgeographic.com/science/article/brain-cells-organoids-computers-ai-energy"
+      }
+    ]
+  },
+  "rivals": {
+    "blocks": [
+      {
+        "title": "Its closest rival grows tiny brain-like blobs",
+        "text": [
+          "FinalSpark, in Switzerland, connects electrodes to organoids, which are small 3D clumps of brain cells. Cortical Labs grows its cells flat on a chip."
+        ],
+        "sources": [
+          {
+            "name": "National Geographic",
+            "url": "https://www.nationalgeographic.com/science/article/brain-cells-organoids-computers-ai-energy"
+          }
+        ]
+      },
+      {
+        "title": "The real competition is the ordinary chip",
+        "text": [
+          "Normal AI chips are fast, reliable and improving every year. Cortical Labs needs to find jobs where living cells are clearly better, not just more interesting."
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "A great demo explains itself",
+      "text": "“Brain cells play Doom” tells the story faster than any technical paper."
+    },
+    {
+      "title": "Let people rent the expensive thing",
+      "text": "Cloud access lets customers try it without spending $35,000."
+    },
+    {
+      "title": "Sell to the curious first",
+      "text": "Researchers will accept rough edges that ordinary buyers wouldn't."
+    }
+  ]
+}
