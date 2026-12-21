@@ -17,11 +17,11 @@
   "disclaimer": "Future plans are the company's own.",
   "headline": "They drill with energy beams, not drill bits",
   "summary": "There is enormous heat deep underground, but very hard, hot rock destroys drills. Quaise uses powerful microwaves to turn the rock into vapor without touching it.",
-  "researched": "20 December 2026",
+  "researched": "21 December 2026",
   "facts": [
     {
       "label": "Founders",
-      "value": "Carlos Araque, Matt Houde",
+      "value": "Carlos Araque, Matt Houde, Aaron Mandell",
       "note": "Based on Paul Woskov's research at MIT"
     },
     {
@@ -59,6 +59,10 @@
     {
       "name": "ThinkGeoEnergy",
       "url": "https://www.thinkgeoenergy.com/quaise-energy-seeks-to-raise-200m-for-50-mw-geothermal-development-in-oregon/"
+    },
+    {
+      "name": "Quaise, 2020",
+      "url": "https://www.businesswire.com/news/home/20200608005111/en"
     }
   ],
   "background": {
@@ -67,7 +71,7 @@
         "title": "The tool came from nuclear fusion research",
         "text": [
           "In 2008 an MIT researcher, Paul Woskov, suggested aiming a gyrotron at rock. Gyrotrons make powerful beams and were used in fusion experiments.",
-          "Araque and Houde started Quaise ten years later to turn the idea into a business."
+          "Araque, Houde and Aaron Mandell started Quaise ten years later to turn the idea into a business."
         ],
         "sources": [
           {
@@ -134,8 +138,8 @@
       {
         "title": "It mixes old drills with the new beam",
         "text": [
-          "Ordinary drills can handle the easier rock near the top. The beam is for the hard, hot rock below.",
-          "Nabors, a major drilling company, has invested $35M. That gives Quaise access to rigs and people who know how to use them."
+          "Ordinary drills can handle the easier rock near the top. The beam is for the hard, hot rock below. The first wells in Oregon are being drilled the ordinary way.",
+          "Nabors, a major drilling company, put in $12M in 2021 and $35M in 2026, making it Quaise’s largest shareholder. That gives Quaise access to rigs and people who know how to use them."
         ],
         "sources": [
           {
@@ -145,6 +149,14 @@
           {
             "name": "Quaise",
             "url": "https://www.quaise.com/news/quaise-energy-closes-180-million-series-b-with-35-million-investment-by-nabors-industries"
+          },
+          {
+            "name": "Energy Global",
+            "url": "https://www.energyglobal.com/other-renewables/28082026/nabors-expands-geothermal-growth-platform-with-us35-million-investment/"
+          },
+          {
+            "name": "ThinkGeoEnergy",
+            "url": "https://www.thinkgeoenergy.com/quaise-presents-development-plans-for-50-mw-superhot-geothermal-plant-in-oregon/?noamp=mobile"
           }
         ]
       }
@@ -158,8 +170,8 @@
         "what": "Drills 118 m in Texas."
       },
       {
-        "when": "July 2026",
-        "what": "Drilling begins at the Oregon site."
+        "when": "Summer 2026",
+        "what": "A rig starts the first well in Oregon, using ordinary drills."
       },
       {
         "when": "August 2026",
@@ -183,6 +195,10 @@
       {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/energy/articles/quaise-energy-secures-134m-project-110317453.html"
+      },
+      {
+        "name": "Energy Global",
+        "url": "https://www.energyglobal.com/other-renewables/28082026/nabors-expands-geothermal-growth-platform-with-us35-million-investment/"
       }
     ]
   },

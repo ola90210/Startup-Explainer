@@ -17,12 +17,12 @@
   "disclaimer": "Performance claims are mostly the company's own.",
   "headline": "They sell a computer with living human brain cells inside",
   "summary": "The cells are grown in a lab from donated blood or skin, then placed on a chip. The chip sends them electrical signals, reads their response and lets people program them.",
-  "researched": "20 December 2026",
+  "researched": "21 December 2026",
   "facts": [
     {
       "label": "Founder and CEO",
       "value": "Hon Weng Chong",
-      "note": "One report also names Andy Kitchen as a founder"
+      "note": "Wikipedia also names Andy Kitchen and Brett Kagan as co-founders"
     },
     {
       "label": "Started",
@@ -30,13 +30,13 @@
     },
     {
       "label": "Raised",
-      "value": "About $11.6M",
-      "note": "Our sum of the funding we found"
+      "value": "At least $11.6M",
+      "note": "Plus a 2026 round of undisclosed size"
     },
     {
       "label": "Customers",
-      "value": "At least 40",
-      "note": "Reported in August 2026"
+      "value": "Not disclosed",
+      "note": "It says users work on AI, robotics, brain science and drug testing"
     },
     {
       "label": "Valuation",
@@ -63,6 +63,18 @@
     {
       "name": "Startup Fortune",
       "url": "https://startupfortune.com/startups-are-growing-human-brain-cells-to-power-ai-instead-of-gpus/"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cortical_Labs"
+    },
+    {
+      "name": "Preqin",
+      "url": "https://www.preqin.com/data/profile/asset/cortical-labs/477373"
+    },
+    {
+      "name": "Cosmos",
+      "url": "https://connectsci.au/news/news-parent/7947/Biocomputer-with-live-neurons-brought-to-life"
     }
   ],
   "background": {
@@ -129,9 +141,15 @@
       {
         "title": "It sells the machine, or rents it over the internet",
         "text": [
-          "Labs can buy a unit, use one remotely through the company's cloud service, or pay the team to run an experiment for them.",
+          "Labs can buy a unit or rent one over the internet for about $300 a week.",
           "Renting matters. Most researchers won't spend $35,000 on something this new, but they might pay to try it.",
           "The likely early buyers are researchers studying the brain or testing drugs. Replacing ordinary AI chips is a much bigger and less certain dream."
+        ],
+        "sources": [
+          {
+            "name": "IEEE Spectrum",
+            "url": "https://spectrum.ieee.org/biological-computer-for-sale"
+          }
         ]
       },
       {
@@ -181,8 +199,12 @@
         "what": "Unveils the CL1 computer."
       },
       {
-        "when": "November 2025",
-        "what": "Sales begin."
+        "when": "Mid 2025",
+        "what": "First of 115 units due to ship to buyers."
+      },
+      {
+        "when": "March 2026",
+        "what": "A room of 120 units in Melbourne opens for rent online."
       },
       {
         "when": "August 2026",
@@ -201,6 +223,14 @@
       {
         "name": "The Edge Singapore",
         "url": "https://www.theedgesingapore.com/amp/digitaledge/data-centres/why-cortical-labs-wants-human-neurons-data-centres"
+      },
+      {
+        "name": "IEEE Spectrum",
+        "url": "https://spectrum.ieee.org/biological-computer-for-sale"
+      },
+      {
+        "name": "The Register",
+        "url": "https://www.theregister.com/2026/03/14/cortical_labs_biological_cloud/"
       }
     ]
   },

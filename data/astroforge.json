@@ -17,7 +17,7 @@
   "disclaimer": "Future plans are the company's own.",
   "headline": "They want to mine platinum from asteroids",
   "summary": "AstroForge thinks some asteroids are full of valuable metals, though scientists say that isn't proven. It wants to send small, cheap spacecraft to find one, extract the metal and bring it back.",
-  "researched": "20 December 2026",
+  "researched": "21 December 2026",
   "facts": [
     {
       "label": "Founders",
@@ -30,13 +30,13 @@
     },
     {
       "label": "Raised",
-      "value": "$55M to $60M",
-      "note": "Reports differ slightly"
+      "value": "$55M",
+      "note": "Company figure, August 2024"
     },
     {
       "label": "Team",
-      "value": "51",
-      "note": "Wikipedia figure"
+      "value": "About 50",
+      "note": "Full-time staff, 2026 report"
     },
     {
       "label": "Valuation",
@@ -59,6 +59,14 @@
     {
       "name": "Yahoo News",
       "url": "https://www.yahoo.com/news/asteroid-hunting-company-could-history-192257193.html"
+    },
+    {
+      "name": "AstroForge Series A",
+      "url": "https://www.omm.com/news/press-releases/o-melveny-advises-astroforge-on-us-40-million-series-a-funding-round"
+    },
+    {
+      "name": "AOL",
+      "url": "https://aol.com/articles/two-failed-space-missions-scrappy-185627571.html"
     }
   ],
   "background": {
