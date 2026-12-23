@@ -255,19 +255,16 @@ function Mammoth({ label }) {
   return (
     <svg viewBox="0 0 720 470" role="img" aria-label={label}>
       <rect y="400" width="720" height="70" fill="#cfd8dc" />
-      <g className="m-helix" fill="none" strokeWidth="9" strokeLinecap="round">
-        <path d="M70 90q60 40 0 80t0 80t0 80" stroke="#8a4b12" /><path d="M130 90q-60 40 0 80t0 80t0 80" stroke="#3b82c4" />
-        <path d="M80 110h40M80 190h40M80 270h40M80 350h40" stroke="#23140a" strokeWidth="5" />
-      </g>
-      <path className="m-arrow" d="M175 250h70m-24-22l24 22-24 22" fill="none" stroke="#23140a" strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" />
-      <g className="m-bob">
+      <g className="m-helix" fill="none" strokeLinecap="round"><path d="M82.4 110.0H117.6M73.0 130.0H127.0M82.4 150.0H117.6M82.4 190.0H117.6M73.0 210.0H127.0M82.4 230.0H117.6M82.4 270.0H117.6M73.0 290.0H127.0M82.4 310.0H117.6M82.4 350.0H117.6" stroke="#23140a" strokeWidth="5" /><path d="M100.0 90.0 L106.2 95.0 L112.2 100.0 L117.8 105.0 L122.6 110.0 L126.6 115.0 L129.6 120.0 L131.4 125.0 L132.0 130.0 L131.4 135.0 L129.6 140.0 L126.6 145.0 L122.6 150.0 L117.8 155.0 L112.2 160.0 L106.2 165.0 L100.0 170.0 L93.8 175.0 L87.8 180.0 L82.2 185.0 L77.4 190.0 L73.4 195.0 L70.4 200.0 L68.6 205.0 L68.0 210.0 L68.6 215.0 L70.4 220.0 L73.4 225.0 L77.4 230.0 L82.2 235.0 L87.8 240.0 L93.8 245.0 L100.0 250.0 L106.2 255.0 L112.2 260.0 L117.8 265.0 L122.6 270.0 L126.6 275.0 L129.6 280.0 L131.4 285.0 L132.0 290.0 L131.4 295.0 L129.6 300.0 L126.6 305.0 L122.6 310.0 L117.8 315.0 L112.2 320.0 L106.2 325.0 L100.0 330.0 L93.8 335.0 L87.8 340.0 L82.2 345.0 L77.4 350.0 L73.4 355.0 L70.4 360.0 L68.6 365.0 L68.0 370.0" stroke="#8a4b12" strokeWidth="9" /><path d="M100.0 90.0 L93.8 95.0 L87.8 100.0 L82.2 105.0 L77.4 110.0 L73.4 115.0 L70.4 120.0 L68.6 125.0 L68.0 130.0 L68.6 135.0 L70.4 140.0 L73.4 145.0 L77.4 150.0 L82.2 155.0 L87.8 160.0 L93.8 165.0 L100.0 170.0 L106.2 175.0 L112.2 180.0 L117.8 185.0 L122.6 190.0 L126.6 195.0 L129.6 200.0 L131.4 205.0 L132.0 210.0 L131.4 215.0 L129.6 220.0 L126.6 225.0 L122.6 230.0 L117.8 235.0 L112.2 240.0 L106.2 245.0 L100.0 250.0 L93.8 255.0 L87.8 260.0 L82.2 265.0 L77.4 270.0 L73.4 275.0 L70.4 280.0 L68.6 285.0 L68.0 290.0 L68.6 295.0 L70.4 300.0 L73.4 305.0 L77.4 310.0 L82.2 315.0 L87.8 320.0 L93.8 325.0 L100.0 330.0 L106.2 335.0 L112.2 340.0 L117.8 345.0 L122.6 350.0 L126.6 355.0 L129.6 360.0 L131.4 365.0 L132.0 370.0" stroke="#3b82c4" strokeWidth="9" /></g>
+      <path className="m-arrow" d="M160 230h56m-22-20l22 20-22 20" fill="none" stroke="#23140a" strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" />
+      <g transform="translate(40 0)"><g className="m-bob">
         <path d="M300 220q0-110 140-110h90q110 0 110 120v40q0 30-30 30H330q-30 0-30-30z" fill="#8a5a2e" />
         <g stroke="#6b4220" strokeWidth="6" strokeLinecap="round"><path d="M340 160l-10 30M380 140l-8 34M420 132l-6 36M460 132l-4 36M500 134l-2 36M540 140l2 34M580 150l6 32" /></g>
         <rect x="330" y="290" width="44" height="110" rx="14" fill="#7a4d24" /><rect x="400" y="290" width="44" height="110" rx="14" fill="#7a4d24" /><rect x="520" y="290" width="44" height="110" rx="14" fill="#7a4d24" /><rect x="590" y="290" width="40" height="110" rx="14" fill="#7a4d24" />
         <circle cx="318" cy="205" r="62" fill="#8a5a2e" /><path d="M270 168q10-40 50-46" fill="none" stroke="#6b4220" strokeWidth="6" strokeLinecap="round" /><path d="M300 210q-50 10-50 80t30 90" fill="none" stroke="#8a5a2e" strokeWidth="34" strokeLinecap="round" />
         <path d="M310 280q-40 60 30 90" fill="none" stroke="#fff6e8" strokeWidth="14" strokeLinecap="round" />
         <circle cx="330" cy="200" r="9" fill="#23140a" /><path d="M350 165q30-20 46 10" fill="none" stroke="#6b4220" strokeWidth="10" strokeLinecap="round" />
-      </g>
+      </g></g>
       <text x="100" y="60" textAnchor="middle">Mammoth DNA</text><text x="470" y="445" textAnchor="middle">Hairy, mammoth-like elephant</text>
     </svg>
   );
