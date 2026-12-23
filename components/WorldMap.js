@@ -22,6 +22,12 @@ export default function WorldMap({ land, pins, width, height }) {
     <div className="world">
       <svg ref={svg} viewBox={`0 0 ${width} ${height}`} role="group" aria-label="World map of the startups">
         <path d={land} className="land" />
+        {pins.filter((p) => p.moved).map((p) => (
+          <g key={`real-${p.id}`} className="pin-real">
+            <path d={`M${p.realX} ${p.realY}L${p.x} ${p.y}`} />
+            <circle cx={p.realX} cy={p.realY} r={2.5} />
+          </g>
+        ))}
         {pins.map((p) => {
           const many = p.startups.length > 1;
           const label = `${p.label}: ${p.startups.map((s) => s.name).join(", ")}`;
@@ -40,10 +46,10 @@ export default function WorldMap({ land, pins, width, height }) {
               }}
             >
               <title>{label}</title>
-              <circle r="22" className="pin-hit" />
+              <circle r={p.r + 8} className="pin-hit" />
               <g className="pin-dot">
-                <circle r={many ? 15 : 11} style={many ? undefined : { fill: p.startups[0].style["--main"] }} />
-                {many && <text textAnchor="middle" dy="6">{p.startups.length}</text>}
+                <circle r={p.r} style={many ? undefined : { fill: p.startups[0].style["--main"] }} />
+                {many && <text textAnchor="middle" dy="5">{p.startups.length}</text>}
               </g>
             </g>
           );
