@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Explorer from "../components/Explorer";
 import Face from "../components/Face";
 import SiteHeader from "../components/SiteHeader";
@@ -16,6 +17,7 @@ export default function Home() {
           <div>
             <h1>Real startups that sound completely made up</h1>
             <p>What they do, how they could make money and what could kill them. Each one takes about two minutes, with sources.</p>
+            <Link href="/game" className="play">Play Real or Made Up?</Link>
           </div>
           <Face follow />
         </div>
