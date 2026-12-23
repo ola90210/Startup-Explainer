@@ -1,0 +1,333 @@
+{
+  "name": "UP Catalyst",
+  "place": "Tallinn, Estonia",
+  "field": "Battery materials",
+  "topics": [
+    "Energy",
+    "Materials"
+  ],
+  "hook": "Turning carbon dioxide from chimneys into battery materials.",
+  "drawingLabel": "Carbon dioxide goes into hot molten salt, and electricity turns it into graphite for batteries",
+  "theme": {
+    "main": "#bcc8de",
+    "soft": "#eef1f7",
+    "softDark": "#1d2230",
+    "accent": "#35508f",
+    "accentDark": "#aac0f2"
+  },
+  "disclaimer": "Production targets are the company’s own.",
+  "headline": "It turns waste carbon dioxide into the graphite inside electric car batteries",
+  "summary": "Graphite is the largest ingredient in a lithium-ion battery by weight, and Europe gets almost all of it from China. UP Catalyst, from Estonia, makes graphite and tiny carbon tubes out of captured carbon dioxide instead.",
+  "facts": [
+    {
+      "label": "Co-founder",
+      "value": "Gary Urb",
+      "note": "Former CEO"
+    },
+    {
+      "label": "CEO",
+      "value": "Rait Maasikas",
+      "note": "2026"
+    },
+    {
+      "label": "Started",
+      "value": "2019",
+      "note": "Its founders began the research in 2016"
+    },
+    {
+      "label": "Raised",
+      "value": "About €26M",
+      "note": "Includes an €18M loan from the European Investment Bank"
+    },
+    {
+      "label": "Team",
+      "value": "11 to 50",
+      "note": "LinkedIn range"
+    },
+    {
+      "label": "Revenue",
+      "value": "Not disclosed"
+    }
+  ],
+  "factSources": [
+    {
+      "name": "Seedtable",
+      "url": "https://seedtable.com/startups/UP_Catalyst-PBMW8AY"
+    },
+    {
+      "name": "The Org",
+      "url": "https://6895eddcc5a59a0008124e78--theorg.netlify.app/org/up-catalyst/org-chart/rait-maasikas"
+    },
+    {
+      "name": "Business Finland",
+      "url": "https://www.businessfinland.fi/en/whats-new/press-releases/2026/estonian-company-planning-to-set-up-a-synthetic-graphite-and-carbon-nanotube-production-facility-in-oulu/"
+    },
+    {
+      "name": "ArcticStartup",
+      "url": "https://arcticstartup.com/?p=96355"
+    },
+    {
+      "name": "Tech.eu",
+      "url": "https://funding.tech.eu/companies/2E284793-4359-4613-961A-366A0333F3CB"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://linkedin.com/company/upcatalyst"
+    }
+  ],
+  "background": {
+    "blocks": [
+      {
+        "title": "It came out of a university",
+        "text": [
+          "UP Catalyst is a spin-off from the University of Tartu in Estonia.",
+          "Its founders had been studying how to make carbon materials since 2016, three years before starting the company."
+        ],
+        "sources": [
+          {
+            "name": "University of Tartu",
+            "url": "https://ut.ee/en/content/university-tartu-spin-company-catalyst-makes-battery-industry-greener"
+          },
+          {
+            "name": "ArcticStartup",
+            "url": "https://arcticstartup.com/?p=96355"
+          }
+        ]
+      },
+      {
+        "title": "Europe relies on China for graphite",
+        "text": [
+          "Graphite is the biggest part of a lithium-ion battery by weight. China supplies about 95% of the graphite the EU uses, according to the European Investment Bank.",
+          "In 2025 the EU named UP Catalyst’s plans one of 47 Strategic Projects for critical raw materials."
+        ],
+        "sources": [
+          {
+            "name": "European Investment Bank",
+            "url": "https://www.eib.org/en/stories/estonia-carbon-capture-graphite"
+          },
+          {
+            "name": "WardsAuto",
+            "url": "https://www.wardsauto.com/news/archive-auto-gm-vianode-announce-multi-billion-synthetic-graphite-anode-supply-deal-batteries-evs/737490/"
+          }
+        ]
+      }
+    ]
+  },
+  "business": {
+    "blocks": [
+      {
+        "title": "It splits carbon dioxide with electricity",
+        "text": [
+          "Captured carbon dioxide is fed into salt melted at high temperature. An electric current splits it: solid carbon builds up on one side and oxygen comes off the other.",
+          "NASA first developed this kind of process to make oxygen on spacecraft."
+        ],
+        "sources": [
+          {
+            "name": "European Investment Bank",
+            "url": "https://www.eib.org/en/stories/estonia-carbon-capture-graphite"
+          },
+          {
+            "name": "US Department of Energy, on the chemistry",
+            "url": "https://netl.doe.gov/sites/default/files/netl-file/22CM_CC16_Douglas.pdf"
+          }
+        ]
+      },
+      {
+        "title": "It plans to grow a lot",
+        "subtitle": "Graphite per year",
+        "bars": [
+          {
+            "label": "Estonia, by 2027",
+            "text": "1,350 tonnes",
+            "value": 1350
+          },
+          {
+            "label": "Planned Finnish plant, 2031",
+            "text": "about 20,000 tonnes",
+            "value": 20000,
+            "highlight": true
+          }
+        ],
+        "text": [
+          "It also makes carbon nanotubes, which go into paints, coatings, concrete and electronics.",
+          "The lab work went from grams to kilograms, and it now needs to reach hundreds of kilograms a day."
+        ],
+        "sources": [
+          {
+            "name": "BeBeez",
+            "url": "https://bebeez.eu/2025/04/09/estonian-up-catalyst-receives-e18m-from-eib-to-scale-co%E2%82%82-based-raw-material-production/"
+          },
+          {
+            "name": "Business Oulu",
+            "url": "https://www.businessoulu.com/en/news/estonian-company-plans-to-establish-synthetic-graphite-and-carbon-nanotube-production-in-oulu/"
+          },
+          {
+            "name": "European Investment Bank",
+            "url": "https://www.eib.org/en/stories/estonia-carbon-capture-graphite"
+          }
+        ]
+      }
+    ]
+  },
+  "timeline": {
+    "title": "From a university lab to factory plans",
+    "events": [
+      {
+        "when": "2019",
+        "what": "UP Catalyst is founded."
+      },
+      {
+        "when": "December 2023",
+        "what": "Raises €4M, led by the climate fund Extantia."
+      },
+      {
+        "when": "2025",
+        "what": "The EU lists it as a Strategic Project, and the European Investment Bank lends it €18M."
+      },
+      {
+        "when": "June 2026",
+        "what": "Signs a letter of intent for a large plant in Oulu, Finland, backed by a €47M Finnish tax credit."
+      },
+      {
+        "when": "2027, planned",
+        "what": "Making 1,350 tonnes of graphite and 270 tonnes of nanotubes a year.",
+        "planned": true
+      },
+      {
+        "when": "2031, planned",
+        "what": "The Finnish plant starts, making about 20,000 tonnes a year.",
+        "planned": true
+      }
+    ],
+    "sources": [
+      {
+        "name": "Seedtable",
+        "url": "https://seedtable.com/startups/UP_Catalyst-PBMW8AY"
+      },
+      {
+        "name": "University of Tartu, 2023",
+        "url": "https://ut.ee/en/content/university-tartus-spin-catalyst-secures-eu4-million-funding-reduce-europes-reliance-chinese"
+      },
+      {
+        "name": "European Investment Bank",
+        "url": "https://www.eib.org/en/stories/estonia-carbon-capture-graphite"
+      },
+      {
+        "name": "BeBeez",
+        "url": "https://bebeez.eu/2025/04/09/estonian-up-catalyst-receives-e18m-from-eib-to-scale-co%E2%82%82-based-raw-material-production/"
+      },
+      {
+        "name": "Business Finland",
+        "url": "https://www.businessfinland.fi/en/whats-new/press-releases/2026/estonian-company-planning-to-set-up-a-synthetic-graphite-and-carbon-nanotube-production-facility-in-oulu/"
+      },
+      {
+        "name": "Business Oulu",
+        "url": "https://www.businessoulu.com/en/news/estonian-company-plans-to-establish-synthetic-graphite-and-carbon-nanotube-production-in-oulu/"
+      }
+    ]
+  },
+  "verdict": {
+    "sourcesLabel": "Our analysis, using",
+    "blocks": [
+      {
+        "title": "Why it might work",
+        "points": [
+          {
+            "title": "Europe wants its own graphite",
+            "text": "Relying on one country for 95% of a key battery material worries governments."
+          },
+          {
+            "title": "Its raw material is a waste product",
+            "text": "Factories already need somewhere to put their carbon dioxide."
+          },
+          {
+            "title": "Governments are backing it",
+            "text": "An EU loan, EU strategic status and a Finnish tax credit all point the same way."
+          }
+        ]
+      },
+      {
+        "title": "What could kill it",
+        "points": [
+          {
+            "title": "It is still very small",
+            "text": "Its process has gone from grams to kilograms. The Finnish plant would need thousands of tonnes a year."
+          },
+          {
+            "title": "It needs lots of cheap, clean electricity",
+            "text": "Business Finland says clean energy is one reason it is looking at Finland."
+          },
+          {
+            "title": "Bigger rivals are further along",
+            "text": "Norway’s Vianode already has a multi-billion-dollar deal to supply General Motors."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "European Investment Bank",
+        "url": "https://www.eib.org/en/stories/estonia-carbon-capture-graphite"
+      },
+      {
+        "name": "Business Finland",
+        "url": "https://www.businessfinland.fi/en/whats-new/press-releases/2026/estonian-company-planning-to-set-up-a-synthetic-graphite-and-carbon-nanotube-production-facility-in-oulu/"
+      },
+      {
+        "name": "Reuters, via Yahoo",
+        "url": "https://finance.yahoo.com/news/gm-signs-supply-deal-vianode-110859796.html"
+      }
+    ]
+  },
+  "rivals": {
+    "blocks": [
+      {
+        "title": "Vianode makes synthetic graphite in Norway",
+        "text": [
+          "It started its first full-scale plant in 2024 and is due to start supplying General Motors from a North American plant in 2027."
+        ],
+        "sources": [
+          {
+            "name": "BEST magazine",
+            "url": "https://www.bestmag.co.uk/vianode-signs-multi-billion-dollar-graphite-anode-contract-with-gm/"
+          },
+          {
+            "name": "Reuters, via Yahoo",
+            "url": "https://finance.yahoo.com/news/gm-signs-supply-deal-vianode-110859796.html"
+          }
+        ]
+      },
+      {
+        "title": "SkyNano does something similar in the US",
+        "text": [
+          "The Knoxville startup also uses molten salt and electricity to turn carbon dioxide into carbon nanotubes. It has raised about $8M, including several government grants."
+        ],
+        "sources": [
+          {
+            "name": "Knoxville News Sentinel, via AOL",
+            "url": "https://www.aol.com/skynano-turned-trash-treasure-technology-090910403.html"
+          },
+          {
+            "name": "CB Insights",
+            "url": "https://www.cbinsights.com/company/skynano-technologies/alternatives-competitors"
+          }
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Turn a cost into a product",
+      "text": "Carbon dioxide is something factories pay to get rid of."
+    },
+    {
+      "title": "Line up with what governments want",
+      "text": "Europe’s worry about China opened doors and funding."
+    },
+    {
+      "title": "Science takes years to become a factory",
+      "text": "Research began in 2016. The big plant is planned for 2031."
+    }
+  ],
+  "researched": "23 December 2026"
+}

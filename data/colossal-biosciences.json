@@ -1,0 +1,338 @@
+{
+  "name": "Colossal Biosciences",
+  "place": "Dallas, Texas, US",
+  "field": "Genetic engineering",
+  "topics": [
+    "Animals"
+  ],
+  "hook": "Bringing back the woolly mammoth (sort of).",
+  "drawingLabel": "Mammoth DNA is edited into elephant cells to make a hairy, mammoth-like calf",
+  "theme": {
+    "main": "#e3c29b",
+    "soft": "#f8efe4",
+    "softDark": "#33261a",
+    "accent": "#8a4b12",
+    "accentDark": "#f0b98a"
+  },
+  "disclaimer": "Timelines are the company’s own and have slipped before.",
+  "headline": "It wants to bring back extinct animals, starting with the woolly mammoth",
+  "summary": "Colossal edits the genes of living animals so they carry traits of extinct ones. It has made “woolly” mice and wolves it calls dire wolves, which many scientists dispute, and investors value it at over $10 billion.",
+  "facts": [
+    {
+      "label": "Founders",
+      "value": "Ben Lamm, George Church",
+      "note": "CEO, and a Harvard geneticist"
+    },
+    {
+      "label": "Started",
+      "value": "2021",
+      "note": "September"
+    },
+    {
+      "label": "Raised",
+      "value": "At least $555M",
+      "note": "$435M by January 2025, then $120M that September. One tracker adds a $60M deal in 2026"
+    },
+    {
+      "label": "Valuation",
+      "value": "$10.2B",
+      "note": "January 2025. Talks at $20B to $30B were reported in July 2026, but no new round has been confirmed"
+    },
+    {
+      "label": "Team",
+      "value": "201 to 500",
+      "note": "Tracker range"
+    },
+    {
+      "label": "Revenue",
+      "value": "Not disclosed",
+      "note": "Axios says it now has some"
+    }
+  ],
+  "factSources": [
+    {
+      "name": "Dallas Morning News",
+      "url": "https://dallasnews.com/business/local-companies/2025/01/15/colossal-biosciences-scores-new-funding-valuing-de-extinction-company-at-10b"
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2025/01/15/colossal-biosciences-raises-200m-at-10-2b-valuation-to-bring-back-woolly-mammoths"
+    },
+    {
+      "name": "Sacra",
+      "url": "https://sacra.com/c/colossal-biosciences"
+    },
+    {
+      "name": "Axios",
+      "url": "https://www.axios.com/2026/07/20/wooly-mammoth-colossal-20-billion"
+    },
+    {
+      "name": "Descubre",
+      "url": "https://www.descubre.vc/en/colossal"
+    }
+  ],
+  "background": {
+    "blocks": [
+      {
+        "title": "A tech founder teamed up with a famous geneticist",
+        "text": [
+          "Ben Lamm is a software entrepreneur. George Church is a Harvard geneticist who had long dreamed of bringing back the mammoth.",
+          "They launched Colossal in September 2021."
+        ],
+        "sources": [
+          {
+            "name": "Dallas Innovates",
+            "url": "https://dallasinnovates.com/dallas-colossal-biosciences-becomes-texas-first-decacorn-securing-10-2b-valuation-with-series-c-funding/"
+          },
+          {
+            "name": "Den of Geek",
+            "url": "https://www.denofgeek.com/culture/colossal-woolly-mammoth-on-track-2028-de-extinction-evolves/"
+          },
+          {
+            "name": "Dallas Morning News",
+            "url": "https://dallasnews.com/business/local-companies/2025/01/15/colossal-biosciences-scores-new-funding-valuing-de-extinction-company-at-10b"
+          }
+        ]
+      },
+      {
+        "title": "Its value jumped in two years",
+        "subtitle": "Valuation",
+        "bars": [
+          {
+            "label": "2023",
+            "text": "$1.5B",
+            "value": 1.5
+          },
+          {
+            "label": "January 2025",
+            "text": "$10.2B",
+            "value": 10.2,
+            "highlight": true
+          }
+        ],
+        "text": [
+          "In July 2026 Axios reported talks to raise money at $20 to $30 billion. We found no report that this has happened."
+        ],
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2025/01/15/colossal-biosciences-raises-200m-at-10-2b-valuation-to-bring-back-woolly-mammoths"
+          },
+          {
+            "name": "Axios",
+            "url": "https://www.axios.com/2026/07/20/wooly-mammoth-colossal-20-billion"
+          }
+        ]
+      }
+    ]
+  },
+  "business": {
+    "blocks": [
+      {
+        "title": "It doesn’t copy animals exactly",
+        "text": [
+          "Colossal doesn’t rebuild an extinct animal’s whole DNA. It edits a living relative so that it has some of the extinct animal’s traits.",
+          "Its “dire wolves” are gray wolves with 20 edits to 14 genes, carried by dogs as surrogate mothers."
+        ],
+        "sources": [
+          {
+            "name": "National Geographic",
+            "url": "https://www.nationalgeographic.com/science/article/dire-wolf-deextinction-colossal-paleontology"
+          },
+          {
+            "name": "Sacra",
+            "url": "https://sacra.com/c/colossal-biosciences"
+          },
+          {
+            "name": "Live Science",
+            "url": "https://www.livescience.com/animals/extinct-species/our-animals-are-gray-wolves-colossal-didnt-de-extinct-dire-wolves-chief-scientist-clarifies"
+          }
+        ]
+      },
+      {
+        "title": "The money is in the tools",
+        "text": [
+          "TechCrunch notes that investors are mostly betting on the technology Colossal builds along the way, not the animals.",
+          "It also spins out separate companies. One of them, Astromech, an AI biology company, was valued at $3.8 billion in August 2026."
+        ],
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2025/01/15/colossal-biosciences-raises-200m-at-10-2b-valuation-to-bring-back-woolly-mammoths"
+          },
+          {
+            "name": "Dealroom",
+            "url": "https://dealroom.co/news/146118-colossal-spinout-astromech-raises-20m-at-3-8b-valuation/"
+          }
+        ]
+      }
+    ]
+  },
+  "timeline": {
+    "title": "Big announcements, slipping dates",
+    "events": [
+      {
+        "when": "September 2021",
+        "what": "Colossal launches."
+      },
+      {
+        "when": "January 2025",
+        "what": "Raises $200M at a $10.2B valuation."
+      },
+      {
+        "when": "March 2025",
+        "what": "Shows off “woolly mice” with mammoth-style hair."
+      },
+      {
+        "when": "April 2025",
+        "what": "Announces three wolves it calls dire wolves."
+      },
+      {
+        "when": "May 2026",
+        "what": "Hatches 26 chicks from an artificial eggshell."
+      },
+      {
+        "when": "August 2026",
+        "what": "Pushes the first mammoth-like calf from 2028 to the early 2030s."
+      },
+      {
+        "when": "Early 2030s, planned",
+        "what": "First mammoth-like calf.",
+        "planned": true
+      }
+    ],
+    "sources": [
+      {
+        "name": "Dallas Morning News",
+        "url": "https://dallasnews.com/business/local-companies/2025/01/15/colossal-biosciences-scores-new-funding-valuing-de-extinction-company-at-10b"
+      },
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2025/01/15/colossal-biosciences-raises-200m-at-10-2b-valuation-to-bring-back-woolly-mammoths"
+      },
+      {
+        "name": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2025-03-04/startup-trying-to-un-extinct-prehistoric-mammoth-creates-woolly-mouse"
+      },
+      {
+        "name": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2025/04/08/1114371/game-of-clones-colossals-new-wolves-are-cute-but-are-they-dire/amp/?pubDate=20250421"
+      },
+      {
+        "name": "National Geographic, egg",
+        "url": "https://www.nationalgeographic.com/science/article/artificial-egg-colossal-chickens-moa-dodo"
+      },
+      {
+        "name": "Bioethics.com, citing TIME",
+        "url": "https://bioethics.com/?p=103879"
+      }
+    ]
+  },
+  "verdict": {
+    "sourcesLabel": "Our analysis, using",
+    "blocks": [
+      {
+        "title": "Why it might work",
+        "points": [
+          {
+            "title": "Everyone pays attention",
+            "text": "Each announcement makes headlines around the world, which helps it raise money."
+          },
+          {
+            "title": "The tools could matter on their own",
+            "text": "Scientific American called its artificial egg an interesting technical feat, even while doubting the bigger plan."
+          },
+          {
+            "title": "It has a lot of money",
+            "text": "At least $555M lets it run many projects at once."
+          }
+        ]
+      },
+      {
+        "title": "What could kill it",
+        "points": [
+          {
+            "title": "Scientists say it overclaims",
+            "text": "Experts advising the IUCN refused to call its wolves dire wolves. Its chief scientist later said, “Our animals are gray wolves” with 20 edits."
+          },
+          {
+            "title": "The hardest steps are slow",
+            "text": "An elephant pregnancy lasts about 22 months, and the mammoth date has already slipped."
+          },
+          {
+            "title": "The valuation is built on promises",
+            "text": "It hasn’t said how much revenue it makes, and the bigger round reported in July 2026 hasn’t been confirmed."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "The Wildlife Society",
+        "url": "https://wildlife.org/?p=22589"
+      },
+      {
+        "name": "Live Science",
+        "url": "https://www.livescience.com/animals/extinct-species/our-animals-are-gray-wolves-colossal-didnt-de-extinct-dire-wolves-chief-scientist-clarifies"
+      },
+      {
+        "name": "Scientific American",
+        "url": "https://www.scientificamerican.com/article/startup-reveals-artificial-egg-to-resurrect-extinct-birds-but-scientists-say-the-work-misses-the-point/"
+      },
+      {
+        "name": "Den of Geek",
+        "url": "https://www.denofgeek.com/culture/colossal-woolly-mammoth-on-track-2028-de-extinction-evolves/"
+      },
+      {
+        "name": "Bioethics.com, citing TIME",
+        "url": "https://bioethics.com/?p=103879"
+      },
+      {
+        "name": "Axios",
+        "url": "https://www.axios.com/2026/07/20/wooly-mammoth-colossal-20-billion"
+      }
+    ]
+  },
+  "rivals": {
+    "blocks": [
+      {
+        "title": "A charity started first",
+        "text": [
+          "Revive & Restore, a US nonprofit, began working on bringing back the passenger pigeon in 2012.",
+          "Its work produced Elizabeth Ann, a cloned black-footed ferret announced in 2021 and the first clone of a US endangered species."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Revive_%26_Restore"
+          },
+          {
+            "name": "Revive & Restore",
+            "url": "https://reviverestore.org/projects/"
+          }
+        ]
+      },
+      {
+        "title": "There’s no big company racing it",
+        "text": [
+          "Most work like this happens at universities and charities. That makes Colossal unusual, and also means it has nobody to compare itself with."
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "A big story attracts big money",
+      "text": "The mammoth is a story everyone wants to hear."
+    },
+    {
+      "title": "Choose your words carefully",
+      "text": "Calling the wolves “dire wolves” won headlines and lost scientists’ trust."
+    },
+    {
+      "title": "Sell what you make along the way",
+      "text": "The spin-off companies may pay off long before any mammoth does."
+    }
+  ],
+  "researched": "23 December 2026"
+}
