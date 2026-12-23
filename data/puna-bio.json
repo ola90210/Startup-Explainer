@@ -1,0 +1,282 @@
+{
+  "name": "Puna Bio",
+  "place": "Tucumán, Argentina",
+  "coordinates": [
+    -26.81,
+    -65.22
+  ],
+  "field": "Farming biology",
+  "topics": [
+    "Food"
+  ],
+  "hook": "Bacteria from one of the driest places on Earth, used to help crops grow.",
+  "drawingLabel": "Tough bacteria from a high desert salt flat coat a seed, and a stronger plant grows",
+  "theme": {
+    "main": "#f2a07b",
+    "soft": "#fdeee6",
+    "softDark": "#3a2216",
+    "accent": "#a8461d",
+    "accentDark": "#f6b79a"
+  },
+  "disclaimer": "Crop results and returns are the company’s own figures, from its field trials.",
+  "headline": "It finds tough bacteria in a desert and coats seeds with them",
+  "summary": "Puna Bio collects bacteria that survive in La Puna, a high, dry desert in the Andes. It puts them on seeds so crops cope better with drought and poor soil, and sells them to farmers instead of some chemical fertiliser.",
+  "facts": [
+    {
+      "label": "Founders",
+      "value": "Franco Martínez Levis and three scientists",
+      "note": "María Eugenia Farías, Elisa Bertini and Carolina Belfiore. Martínez Levis is CEO"
+    },
+    {
+      "label": "Started",
+      "value": "2020",
+      "note": "Built on more than 20 years of research"
+    },
+    {
+      "label": "Raised",
+      "value": "More than $10M",
+      "note": "Forbes Brasil, August 2026"
+    },
+    {
+      "label": "Team",
+      "value": "About 50 to 55",
+      "note": "Sources differ"
+    },
+    {
+      "label": "Farmland treated",
+      "value": "300,000 to 400,000 hectares",
+      "note": "This season, company figures"
+    },
+    {
+      "label": "Revenue",
+      "value": "Over $1M last year",
+      "note": "It aims to triple that in 2026"
+    }
+  ],
+  "factSources": [
+    {
+      "name": "Forbes Brasil, August 2026",
+      "url": "https://forbes.com.br/forbes-agro/2026/08/apoiada-por-corteva-e-fundacao-gates-biotech-argentina-quer-crescer-no-brasil-paraguai-e-eua/"
+    },
+    {
+      "name": "iProfesional, November 2026",
+      "url": "https://www.iprofesional.com/negocios/468735-como-puna-bio-revoluciono-el-agro-con-biotecnologia-del-conicet"
+    },
+    {
+      "name": "AgFunderNews, 2025",
+      "url": "https://agfundernews.com/gates-foundation-invests-in-puna-bio-to-bring-extremophile-based-ag-biologicals-to-africa"
+    }
+  ],
+  "background": {
+    "blocks": [
+      {
+        "title": "The bacteria come from a harsh desert",
+        "text": [
+          "La Puna is a high desert in the Andes. It gets about a fifth of the rain of Death Valley in the US.",
+          "Bacteria there survive strong sunlight, salt and drought. The founders noticed some of them helped plants grow in those conditions."
+        ],
+        "sources": [
+          {
+            "name": "AgFunderNews, 2022",
+            "url": "https://agfundernews.com/?p=32387"
+          },
+          {
+            "name": "Forbes Brasil, August 2026",
+            "url": "https://forbes.com.br/forbes-agro/2026/08/apoiada-por-corteva-e-fundacao-gates-biotech-argentina-quer-crescer-no-brasil-paraguai-e-eua/"
+          }
+        ]
+      },
+      {
+        "title": "Scientists teamed up with a businessman",
+        "text": [
+          "Three scientists from Argentina’s national research council, CONICET, started it with Martínez Levis in 2020. It licenses CONICET’s technology and pays royalties back."
+        ],
+        "sources": [
+          {
+            "name": "iProfesional, November 2026",
+            "url": "https://www.iprofesional.com/negocios/468735-como-puna-bio-revoluciono-el-agro-con-biotecnologia-del-conicet"
+          },
+          {
+            "name": "Forbes Brasil, August 2026",
+            "url": "https://forbes.com.br/forbes-agro/2026/08/apoiada-por-corteva-e-fundacao-gates-biotech-argentina-quer-crescer-no-brasil-paraguai-e-eua/"
+          }
+        ]
+      }
+    ]
+  },
+  "business": {
+    "blocks": [
+      {
+        "title": "It sells seed coatings to farmers",
+        "text": [
+          "Kunza helps soy, beans and cotton. Kanzama gives wheat and barley nitrogen, the main thing fertiliser provides. Tayrix fights a fungus.",
+          "Argentina is its main market. It also sells in Brazil, Paraguay and the US."
+        ],
+        "sources": [
+          {
+            "name": "iProfesional, November 2026",
+            "url": "https://www.iprofesional.com/negocios/468735-como-puna-bio-revoluciono-el-agro-con-biotecnologia-del-conicet"
+          },
+          {
+            "name": "Forbes Brasil, August 2026",
+            "url": "https://forbes.com.br/forbes-agro/2026/08/apoiada-por-corteva-e-fundacao-gates-biotech-argentina-quer-crescer-no-brasil-paraguai-e-eua/"
+          }
+        ]
+      },
+      {
+        "title": "Big names have invested",
+        "text": [
+          "Corteva, one of the world’s biggest seed and farm chemical companies, led its 2025 funding round. The Gates Foundation joined too. It was the foundation’s first investment in an Argentine startup."
+        ],
+        "sources": [
+          {
+            "name": "AgTechNavigator",
+            "url": "https://www.agtechnavigator.com/Article/2025/04/25/puna-bio-secures-series-a-as-corteva-catalyst-enters-latam"
+          },
+          {
+            "name": "AgFunderNews, 2025",
+            "url": "https://agfundernews.com/gates-foundation-invests-in-puna-bio-to-bring-extremophile-based-ag-biologicals-to-africa"
+          }
+        ]
+      }
+    ]
+  },
+  "timeline": {
+    "title": "From a salt flat to farms",
+    "events": [
+      {
+        "when": "2020",
+        "what": "Founded in Tucumán with about $200,000."
+      },
+      {
+        "when": "2022",
+        "what": "Raises $3.7M to launch its first soybean product."
+      },
+      {
+        "when": "April 2025",
+        "what": "Corteva leads its Series A, its next big funding round."
+      },
+      {
+        "when": "July 2025",
+        "what": "The Gates Foundation invests, to try its products in Africa."
+      },
+      {
+        "when": "2026",
+        "what": "Says it treats 300,000 to 400,000 hectares."
+      },
+      {
+        "when": "2027",
+        "what": "Plans a product for maize.",
+        "planned": true
+      }
+    ],
+    "sources": [
+      {
+        "name": "iProfesional, November 2026",
+        "url": "https://www.iprofesional.com/negocios/468735-como-puna-bio-revoluciono-el-agro-con-biotecnologia-del-conicet"
+      },
+      {
+        "name": "AgFunderNews, 2022",
+        "url": "https://agfundernews.com/puna-bio-lands-3-7m-to-fight-climate-change-with-extreme-bacteria"
+      },
+      {
+        "name": "AgTechNavigator",
+        "url": "https://www.agtechnavigator.com/Article/2025/04/25/puna-bio-secures-series-a-as-corteva-catalyst-enters-latam"
+      },
+      {
+        "name": "AgFunderNews, 2025",
+        "url": "https://agfundernews.com/gates-foundation-invests-in-puna-bio-to-bring-extremophile-based-ag-biologicals-to-africa"
+      },
+      {
+        "name": "Forbes Brasil, August 2026",
+        "url": "https://forbes.com.br/forbes-agro/2026/08/apoiada-por-corteva-e-fundacao-gates-biotech-argentina-quer-crescer-no-brasil-paraguai-e-eua/"
+      }
+    ]
+  },
+  "verdict": {
+    "sourcesLabel": "Our analysis, using",
+    "blocks": [
+      {
+        "title": "Why it might work",
+        "points": [
+          {
+            "title": "Farmers want cheaper fertiliser",
+            "text": "Its nitrogen product does part of fertiliser’s job using bacteria."
+          },
+          {
+            "title": "Strong backers",
+            "text": "Corteva can help it reach farmers worldwide."
+          },
+          {
+            "title": "Weather is getting harsher",
+            "text": "Microbes that survive drought suit hotter, drier seasons."
+          }
+        ]
+      },
+      {
+        "title": "What could kill it",
+        "points": [
+          {
+            "title": "The results are its own",
+            "text": "Its crop gains come from its own trials, run with Argentina’s farm research institute, INTA."
+          },
+          {
+            "title": "It is still small",
+            "text": "It says it spends more on research than it earns."
+          },
+          {
+            "title": "Each country needs approval",
+            "text": "Selling in new markets means new rules to clear first."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Forbes Brasil, August 2026",
+        "url": "https://forbes.com.br/forbes-agro/2026/08/apoiada-por-corteva-e-fundacao-gates-biotech-argentina-quer-crescer-no-brasil-paraguai-e-eua/"
+      },
+      {
+        "name": "iProfesional, November 2026",
+        "url": "https://www.iprofesional.com/negocios/468735-como-puna-bio-revoluciono-el-agro-con-biotecnologia-del-conicet"
+      }
+    ]
+  },
+  "rivals": {
+    "blocks": [
+      {
+        "title": "Other companies sell helpful microbes",
+        "text": [
+          "Pivot Bio, in California, uses edited microbes to feed crops nitrogen. It is the best-known company doing this."
+        ],
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2022/09/01/puna-bios-extremophile-microbe-menagerie-survives-and-revives-depleted-soil"
+          }
+        ]
+      },
+      {
+        "title": "Chemical fertiliser is the default",
+        "text": [
+          "It works, farmers know it, and it is sold everywhere."
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Look in odd places",
+      "text": "Life in extreme spots can solve everyday problems."
+    },
+    {
+      "title": "Pair science with selling",
+      "text": "Scientists found the bacteria. A businessman helped sell them."
+    },
+    {
+      "title": "Prove it in the field",
+      "text": "Hundreds of farm trials did more than any lab result."
+    }
+  ],
+  "researched": "23 December 2026"
+}

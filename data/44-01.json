@@ -1,0 +1,297 @@
+{
+  "name": "44.01",
+  "place": "Muscat, Oman",
+  "coordinates": [
+    23.59,
+    58.41
+  ],
+  "field": "Carbon removal",
+  "topics": [
+    "Energy",
+    "Materials"
+  ],
+  "hook": "A company that turns carbon dioxide into stone inside mountains.",
+  "drawingLabel": "Carbon dioxide is pumped down into a mountain, where it turns into white stone",
+  "theme": {
+    "main": "#b5c46a",
+    "soft": "#f4f7e3",
+    "softDark": "#2b3015",
+    "accent": "#5e6b17",
+    "accentDark": "#d3e08f"
+  },
+  "disclaimer": "It was founded in Oman and works there, but some company databases list its head office in London.",
+  "headline": "It pumps carbon dioxide into rock, where it turns to stone within months",
+  "summary": "Carbon dioxide (CO₂) is the main gas warming the planet. Oman’s mountains are full of a rock called peridotite, which reacts with CO₂ and locks it away as solid stone. 44.01 speeds this up from centuries to months, and sells the stored CO₂ as carbon removal.",
+  "facts": [
+    {
+      "label": "Founders",
+      "value": "Talal Hasan, Karan Khimji, Ehab Tasfai",
+      "note": "Hasan is CEO"
+    },
+    {
+      "label": "Started",
+      "value": "2020",
+      "note": "In Oman"
+    },
+    {
+      "label": "Raised",
+      "value": "About $42M to $48M",
+      "note": "Trackers differ"
+    },
+    {
+      "label": "Name",
+      "value": "The weight of a CO₂ molecule",
+      "note": "It weighs 44.01 units"
+    },
+    {
+      "label": "Biggest deal",
+      "value": "$11.7M",
+      "note": "To store about 21,000 tonnes of CO₂ from 2028 to 2031"
+    },
+    {
+      "label": "Revenue",
+      "value": "Not disclosed"
+    }
+  ],
+  "factSources": [
+    {
+      "name": "Wamda",
+      "url": "https://www.wamda.com/2024/07/oman-climatetech-4401-closes-37-million-series-a-round"
+    },
+    {
+      "name": "Sharikat Mubasher",
+      "url": "https://en.sharikatmubasher.com/media-hub/news/21467168/4401-secures-5mn-in-series-a-extension-with-total-funds-reaching-42mn?lang=en"
+    },
+    {
+      "name": "CB Insights",
+      "url": "https://www.cbinsights.com/company/44-01"
+    },
+    {
+      "name": "PitchBook",
+      "url": "https://pitchbook.com/profiles/company/454602-34"
+    },
+    {
+      "name": "Muscat Daily, October 2026",
+      "url": "https://www.muscatdaily.com/2026/10/18/omans-44-01-secures-11-7mn-carbon-removal-offtake-deals/"
+    },
+    {
+      "name": "Oman Observer",
+      "url": "https://www.omanobserver.om/article/1138021/business/energy/4401-signs-pact-for-first-of-its-kind-carbon-removal-project-in-oman"
+    }
+  ],
+  "background": {
+    "blocks": [
+      {
+        "title": "A dead zone in the sea started it",
+        "text": [
+          "Hasan worked at Oman’s state investment fund. He read that the sea off Oman had one of the world’s largest “dead zones”, areas with too little oxygen for fish, and wanted to fight the cause."
+        ],
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/?p=2187397"
+          }
+        ]
+      },
+      {
+        "title": "Oman has the right rock",
+        "text": [
+          "Oman’s Hajar Mountains have the largest exposed area of peridotite in the world. Rain and air already turn some CO₂ into stone there naturally, very slowly."
+        ],
+        "sources": [
+          {
+            "name": "Zawya",
+            "url": "https://www.zawya.com/en/economy/gcc/oman-the-future-of-carbon-removal-is-in-the-hajar-mountains-g7rei26d"
+          },
+          {
+            "name": "Impact Investor",
+            "url": "https://impact-investor.com/?p=22039"
+          }
+        ]
+      }
+    ]
+  },
+  "business": {
+    "blocks": [
+      {
+        "title": "It is paid to store carbon",
+        "text": [
+          "Companies pay for each tonne of CO₂ removed, to balance out their own pollution. These payments are called carbon credits.",
+          "In October 2026 Frontier, a buying group that includes Google, agreed to pay $11.7M for about 21,000 tonnes."
+        ],
+        "sources": [
+          {
+            "name": "Muscat Daily, October 2026",
+            "url": "https://www.muscatdaily.com/2026/10/18/omans-44-01-secures-11-7mn-carbon-removal-offtake-deals/"
+          },
+          {
+            "name": "Oman Ministry of Foreign Affairs",
+            "url": "https://www.fm.gov.om/en/9359/"
+          }
+        ]
+      },
+      {
+        "title": "Factories are a second market",
+        "text": [
+          "It is testing capturing CO₂ from a cement plant in the UAE, about 5 tonnes a day, and pumping it into rock nearby."
+        ],
+        "sources": [
+          {
+            "name": "Zawya, via TradingView",
+            "url": "https://www.tradingview.com/news/reuters.com,2025-12-09:newsml_ZawlsJ2q:0-projects-holcim-44-01-launch-first-cement-co2-mineralisation-pilot-in-uae/"
+          }
+        ]
+      }
+    ]
+  },
+  "timeline": {
+    "title": "From a pilot to its first big sale",
+    "events": [
+      {
+        "when": "2020",
+        "what": "Founded in Oman."
+      },
+      {
+        "when": "2022",
+        "what": "Wins the Earthshot Prize."
+      },
+      {
+        "when": "2023 to 2024",
+        "what": "In a pilot in the UAE, turns 10 tonnes of CO₂ into stone in under 100 days."
+      },
+      {
+        "when": "July 2024",
+        "what": "Raises $37M, then $5M more in 2025."
+      },
+      {
+        "when": "December 2025",
+        "what": "Starts a pilot with Holcim, a cement maker."
+      },
+      {
+        "when": "October 2026",
+        "what": "Signs its $11.7M deal with Frontier."
+      },
+      {
+        "when": "2028 to 2031",
+        "what": "Due to store the CO₂ Frontier paid for.",
+        "planned": true
+      }
+    ],
+    "sources": [
+      {
+        "name": "PwC",
+        "url": "https://www.pwc.com/m1/en/esg/images/future50/docs/ghg/44.01.pdf"
+      },
+      {
+        "name": "ADNOC",
+        "url": "https://adnoc.ae/en/news-and-media/press-releases/2024/adnoc-and-4401-to-scale-up-carbon-torock-project-following-successful-pilot"
+      },
+      {
+        "name": "Wamda",
+        "url": "https://www.wamda.com/2024/07/oman-climatetech-4401-closes-37-million-series-a-round"
+      },
+      {
+        "name": "Sharikat Mubasher",
+        "url": "https://en.sharikatmubasher.com/media-hub/news/21467168/4401-secures-5mn-in-series-a-extension-with-total-funds-reaching-42mn?lang=en"
+      },
+      {
+        "name": "Zawya, via TradingView",
+        "url": "https://www.tradingview.com/news/reuters.com,2025-12-09:newsml_ZawlsJ2q:0-projects-holcim-44-01-launch-first-cement-co2-mineralisation-pilot-in-uae/"
+      },
+      {
+        "name": "Muscat Daily, October 2026",
+        "url": "https://www.muscatdaily.com/2026/10/18/omans-44-01-secures-11-7mn-carbon-removal-offtake-deals/"
+      }
+    ]
+  },
+  "verdict": {
+    "sourcesLabel": "Our analysis, using",
+    "blocks": [
+      {
+        "title": "Why it might work",
+        "points": [
+          {
+            "title": "The stone does not leak",
+            "text": "Once CO₂ is rock, it cannot escape back into the air."
+          },
+          {
+            "title": "There is lots of rock",
+            "text": "Peridotite is also found in the Americas, Europe, Asia and Australasia."
+          },
+          {
+            "title": "Serious buyers",
+            "text": "Frontier’s deal was its first using this method."
+          }
+        ]
+      },
+      {
+        "title": "What could kill it",
+        "points": [
+          {
+            "title": "It is tiny so far",
+            "text": "Its pilot stored 10 tonnes. The world releases tens of billions of tonnes of CO₂ a year."
+          },
+          {
+            "title": "It depends on buyers",
+            "text": "If companies stop paying for carbon removal, it loses its main income."
+          },
+          {
+            "title": "It needs captured CO₂",
+            "text": "Taking CO₂ out of the air is still expensive, and someone has to do it first."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "ADNOC",
+        "url": "https://adnoc.ae/en/news-and-media/press-releases/2024/adnoc-and-4401-to-scale-up-carbon-torock-project-following-successful-pilot"
+      },
+      {
+        "name": "Muscat Daily, October 2026",
+        "url": "https://www.muscatdaily.com/2026/10/18/omans-44-01-secures-11-7mn-carbon-removal-offtake-deals/"
+      },
+      {
+        "name": "Oman Observer",
+        "url": "https://www.omanobserver.om/article/1138021/business/energy/4401-signs-pact-for-first-of-its-kind-carbon-removal-project-in-oman"
+      }
+    ]
+  },
+  "rivals": {
+    "blocks": [
+      {
+        "title": "Others also turn CO₂ into stone",
+        "text": [
+          "Carbfix, in Iceland, injects CO₂ into a different rock, basalt. Data trackers list it as a rival."
+        ],
+        "sources": [
+          {
+            "name": "PitchBook",
+            "url": "https://pitchbook.com/profiles/company/454602-34"
+          }
+        ]
+      },
+      {
+        "title": "Most CO₂ storage keeps it as a gas",
+        "text": [
+          "Usually CO₂ is pumped deep underground and stays a gas or liquid, so it has to be watched for leaks."
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Use what is on your doorstep",
+      "text": "Oman’s rocks gave it an edge almost nowhere else has."
+    },
+    {
+      "title": "Small tests first",
+      "text": "Ten tonnes proved the idea before anyone paid for thousands."
+    },
+    {
+      "title": "A memorable name helps",
+      "text": "People remember a company named after a molecule."
+    }
+  ],
+  "researched": "23 December 2026"
+}
