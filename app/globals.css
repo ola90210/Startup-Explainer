@@ -84,3 +84,30 @@ footer { background: var(--accent-solid); color: #fff; }
 }
 
 html, body { overflow-x: clip; }
+
+/* Real or Made Up game */
+.play { display: inline-block; margin-top: 22px; background: var(--ink); color: var(--bg); padding: 12px 22px; border-radius: 999px; font-weight: 650; text-decoration: none; }
+.play:hover { transform: rotate(-2deg) scale(1.04); }
+.play:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.game { margin-top: clamp(28px, 4vw, 44px); min-height: 360px; }
+.game > * { max-width: 760px; }
+.game a { color: inherit; font-weight: 650; }
+.game .game-count { font-size: 15px; font-weight: 650; opacity: .75; }
+.game .game-hook { font: 400 clamp(26px, 4vw, 40px)/1.15 "Dela Gothic One", Impact, sans-serif; margin-bottom: 28px; text-wrap: balance; }
+.game .game-score { font: 400 clamp(64px, 12vw, 120px)/1 "Dela Gothic One", Impact, sans-serif; margin-bottom: 12px; }
+.game-buttons { display: flex; flex-wrap: wrap; gap: 14px; }
+.game-buttons button { font-size: 19px; min-height: 56px; padding-inline: 30px; transition: transform .15s; }
+.game-buttons button:hover { transform: translateY(-3px); }
+.game-real { background: #23140a; color: #fff; }
+.game-fake { background: #ff4f2e; color: #23140a; }
+@media (prefers-color-scheme: dark) { .game-real { background: #fff3e6; color: #23140a; } }
+.game-reveal { display: grid; grid-template-columns: 72px 1fr; gap: 20px; align-items: start; padding: 22px; border-radius: 20px; animation: pop .35s ease-out; color: #23140a; }
+.game-reveal.right { background: #b8f0c2; }
+.game-reveal.wrong { background: #ffd0c4; }
+.game-reveal.wrong .face { transform: rotate(-8deg); }
+.game .game-reveal h2 { font-size: 24px; margin-bottom: 8px; }
+.game-next { background: #23140a; color: #fff; margin-top: 6px; }
+@keyframes pop { from { transform: scale(.94); opacity: 0; } to { transform: none; opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .game-reveal { animation: none; } .play:hover, .game-buttons button:hover { transform: none; } }
+@media (max-width: 480px) { .game-reveal { grid-template-columns: 1fr; } .game-reveal .face { width: 56px; } .game-buttons button { flex: 1; } }
+.game .game-reveal p { font-size: 18px; }
