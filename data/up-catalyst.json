@@ -1,6 +1,7 @@
 {
   "name": "UP Catalyst",
   "place": "Tallinn, Estonia",
+  "coordinates": [59.44, 24.75],
   "field": "Battery materials",
   "topics": [
     "Energy",

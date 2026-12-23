@@ -1,6 +1,7 @@
 {
   "name": "Space Forge",
   "place": "Cardiff, Wales",
+  "coordinates": [51.48, -3.18],
   "field": "Space manufacturing",
   "topics": [
     "Space",

@@ -1,6 +1,7 @@
 {
   "name": "Savor",
   "place": "San Jose, United States",
+  "coordinates": [37.34, -121.89],
   "field": "Food",
   "topics": [
     "Food"

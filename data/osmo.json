@@ -1,6 +1,7 @@
 {
   "name": "Osmo",
   "place": "Elizabeth, United States",
+  "coordinates": [40.66, -74.21],
   "field": "AI and fragrance",
   "topics": [
     "Computing"

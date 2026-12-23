@@ -17,7 +17,10 @@ export default function Home() {
           <div>
             <h1>Real startups that sound completely made up</h1>
             <p>What they do, how they could make money and what could kill them. Each one takes about two minutes, with sources.</p>
-            <Link href="/game" className="play">Play Real or Made Up?</Link>
+            <div className="hero-links">
+              <Link href="/game" className="play">Play Real or Made Up?</Link>
+              <Link href="/map" className="play map-link">See them on a map</Link>
+            </div>
           </div>
           <Face follow />
         </div>
