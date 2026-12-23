@@ -224,6 +224,94 @@ function SolarFridge({ label }) {
   );
 }
 
+function RobotDoll({ label }) {
+  return (
+    <svg viewBox="0 0 720 470" role="img" aria-label={label}>
+      <rect y="400" width="720" height="70" fill="#d9a7b4" />
+      <path d="M60 400V250q0-40 40-40h150q40 0 40 40v150z" fill="#7a4b5a" />
+      <circle cx="175" cy="150" r="52" fill="#f2c9a0" /><path d="M123 140q4-58 52-58t52 58q-20-30-52-30t-52 30z" fill="#e8e8ee" />
+      <circle cx="157" cy="150" r="5" fill="#23140a" /><circle cx="193" cy="150" r="5" fill="#23140a" /><path d="M160 172q15 10 30 0" fill="none" stroke="#23140a" strokeWidth="5" strokeLinecap="round" />
+      <path d="M120 250h110v150H120z" fill="#c25b7a" />
+      <g className="m-bob">
+        <circle cx="390" cy="268" r="44" fill="#ffe0c2" />
+        <path d="M346 262q4-52 44-52t44 52q-10-28-44-28t-44 28z" fill="#5a3418" /><circle cx="342" cy="268" r="14" fill="#5a3418" /><circle cx="438" cy="268" r="14" fill="#5a3418" />
+        <circle cx="374" cy="270" r="6" fill="#23140a" /><circle cx="406" cy="270" r="6" fill="#23140a" /><path d="M378 290q12 9 24 0" fill="none" stroke="#23140a" strokeWidth="5" strokeLinecap="round" />
+        <path d="M352 312h76l14 88h-104z" fill="#ff8fb0" /><path d="M352 340h90" stroke="#fff" strokeWidth="6" strokeDasharray="10 8" />
+      </g>
+      <g className="m-speech">
+        <path d="M430 92h240q16 0 16 16v66q0 16-16 16H500l-34 30 6-30h-42q-16 0-16-16v-66q0-16 16-16z" fill="#fff" />
+        <text x="550" y="150" textAnchor="middle">Medicine time!</text>
+      </g>
+      <g fill="none" stroke="#b0234f" strokeWidth="7" strokeLinecap="round">
+        <path className="m-wave" d="M520 300q18 18 0 36" /><path className="m-wave m-d1" d="M545 284q32 34 0 68" /><path className="m-wave m-d2" d="M570 268q46 50 0 100" />
+      </g>
+      <rect x="610" y="270" width="64" height="110" rx="12" fill="#23140a" /><rect x="618" y="284" width="48" height="76" rx="4" fill="#8fd3ff" />
+      <text x="40" y="445">Lives alone</text><text x="390" y="445" textAnchor="middle">Talking doll</text><text x="690" y="445" textAnchor="end">Carer's app</text>
+    </svg>
+  );
+}
+
+function Mammoth({ label }) {
+  return (
+    <svg viewBox="0 0 720 470" role="img" aria-label={label}>
+      <rect y="400" width="720" height="70" fill="#cfd8dc" />
+      <g className="m-helix" fill="none" strokeWidth="9" strokeLinecap="round">
+        <path d="M70 90q60 40 0 80t0 80t0 80" stroke="#8a4b12" /><path d="M130 90q-60 40 0 80t0 80t0 80" stroke="#3b82c4" />
+        <path d="M80 110h40M80 190h40M80 270h40M80 350h40" stroke="#23140a" strokeWidth="5" />
+      </g>
+      <path className="m-arrow" d="M175 250h70m-24-22l24 22-24 22" fill="none" stroke="#23140a" strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" />
+      <g className="m-bob">
+        <path d="M300 220q0-110 140-110h90q110 0 110 120v40q0 30-30 30H330q-30 0-30-30z" fill="#8a5a2e" />
+        <g stroke="#6b4220" strokeWidth="6" strokeLinecap="round"><path d="M340 160l-10 30M380 140l-8 34M420 132l-6 36M460 132l-4 36M500 134l-2 36M540 140l2 34M580 150l6 32" /></g>
+        <rect x="330" y="290" width="44" height="110" rx="14" fill="#7a4d24" /><rect x="400" y="290" width="44" height="110" rx="14" fill="#7a4d24" /><rect x="520" y="290" width="44" height="110" rx="14" fill="#7a4d24" /><rect x="590" y="290" width="40" height="110" rx="14" fill="#7a4d24" />
+        <circle cx="318" cy="205" r="62" fill="#8a5a2e" /><path d="M270 168q10-40 50-46" fill="none" stroke="#6b4220" strokeWidth="6" strokeLinecap="round" /><path d="M300 210q-50 10-50 80t30 90" fill="none" stroke="#8a5a2e" strokeWidth="34" strokeLinecap="round" />
+        <path d="M310 280q-40 60 30 90" fill="none" stroke="#fff6e8" strokeWidth="14" strokeLinecap="round" />
+        <circle cx="330" cy="200" r="9" fill="#23140a" /><path d="M350 165q30-20 46 10" fill="none" stroke="#6b4220" strokeWidth="10" strokeLinecap="round" />
+      </g>
+      <text x="100" y="60" textAnchor="middle">Mammoth DNA</text><text x="470" y="445" textAnchor="middle">Hairy, mammoth-like elephant</text>
+    </svg>
+  );
+}
+
+function SeaweedBubble({ label }) {
+  return (
+    <svg viewBox="0 0 720 470" role="img" aria-label={label}>
+      <rect y="380" width="720" height="90" fill="#2a8f9e" />
+      <g fill="#2f9e4f" className="m-sway"><path d="M60 470q-30-80 10-160t-10-150q40 60 20 150t10 160z" /><path d="M120 470q30-90-10-170t20-130q20 70 10 140t0 160z" fill="#43b866" /></g>
+      <g fill="#2f9e4f" className="m-sway m-d1"><path d="M180 470q-20-70 10-140t-5-120q30 50 15 120t5 140z" /></g>
+      <path className="m-arrow" d="M235 260h60m-22-20l22 20-22 20" fill="none" stroke="#23140a" strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" />
+      <g className="m-wobble">
+        <circle cx="400" cy="250" r="74" fill="#dff6ff" opacity=".9" /><circle cx="400" cy="250" r="74" fill="none" stroke="#7fc6db" strokeWidth="6" />
+        <path d="M352 230q12-30 40-36" fill="none" stroke="#fff" strokeWidth="10" strokeLinecap="round" />
+      </g>
+      <g className="m-bob">
+        <path d="M530 230h150l-18 150H548z" fill="#f2e2c4" /><path d="M530 230l30-40h90l30 40" fill="#e5cfa6" /><path d="M542 250h126" stroke="#7fcf8a" strokeWidth="8" />
+      </g>
+      <text x="400" y="365" textAnchor="middle">Edible drink bubble</text><text x="605" y="160" textAnchor="middle">Seaweed-lined box</text><text x="30" y="60">Seaweed</text>
+    </svg>
+  );
+}
+
+function CarbonToGraphite({ label }) {
+  return (
+    <svg viewBox="0 0 720 470" role="img" aria-label={label}>
+      <rect y="400" width="720" height="70" fill="#8497a3" />
+      <path d="M50 400V170h70v230z" fill="#6b7682" /><path d="M40 160h90v20H40z" fill="#4b5560" />
+      <g fill="#c9d1dc" className="m-puff"><circle cx="85" cy="120" r="28" /><circle cx="130" cy="100" r="32" /><circle cx="175" cy="118" r="24" /></g>
+      <text x="130" y="60" textAnchor="middle">CO₂</text>
+      <path d="M120 240h110" stroke="#23140a" strokeWidth="10" />
+      <path d="M230 160h210v220q0 20-20 20H250q-20 0-20-20z" fill="#3a4250" />
+      <path className="m-lava" d="M245 250q30-14 60 0t60 0t60 0v120q0 14-14 14H259q-14 0-14-14z" fill="#ff8a2e" />
+      <rect x="275" y="180" width="18" height="190" fill="#c9d1dc" /><rect x="377" y="180" width="18" height="190" fill="#23140a" />
+      <path className="m-flicker" d="M330 110l-24 40h22l-14 36 40-50h-24l16-26z" fill="#ffd23d" />
+      <path className="m-arrow" d="M455 290h60m-22-20l22 20-22 20" fill="none" stroke="#23140a" strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" />
+      <g className="m-crystal" fill="#4a5568"><path d="M540 360l30-18 30 18-30 18z" /><path d="M560 330l30-18 30 18-30 18z" fill="#5f6b80" /><path d="M590 360l30-18 30 18-30 18z" fill="#3a4250" /></g>
+      <rect x="560" y="170" width="90" height="140" rx="12" fill="#35508f" /><rect x="588" y="156" width="34" height="16" rx="4" fill="#35508f" /><path d="M605 205v40m-20-20h40" stroke="#fff" strokeWidth="9" strokeLinecap="round" />
+      <text x="335" y="445" textAnchor="middle">Molten salt + electricity</text><text x="700" y="135" textAnchor="end">Graphite for batteries</text>
+    </svg>
+  );
+}
+
 // Matches each data file's name to its picture.
 const drawings = {
   "coldhubs": SolarFridge,
@@ -236,6 +324,10 @@ const drawings = {
   "reflect-orbital": SpaceMirror,
   "savor": ButterMachine,
   "space-forge": SpaceFactory,
+  "hyodol": RobotDoll,
+  "colossal-biosciences": Mammoth,
+  "notpla": SeaweedBubble,
+  "up-catalyst": CarbonToGraphite,
 };
 
 export default function Drawing({ name, label }) {

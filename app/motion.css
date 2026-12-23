@@ -23,6 +23,7 @@ button:hover { transform: translateY(-2px); }
 .m-flicker { transform-origin: bottom; }
 .m-laser { transform-origin: top; }
 .m-needle { transform-origin: 0 100%; }
+.m-sway { transform-origin: bottom; }
 
 @media (prefers-reduced-motion: no-preference) {
   :is(.card:hover, .card:focus-visible, .stage:hover, .playing) {
@@ -71,6 +72,12 @@ button:hover { transform: translateY(-2px); }
     .m-snow { animation: snow 1.6s linear infinite; }
     .m-crate { animation: load 3s ease-in-out infinite; }
 
+    .m-speech { animation: speech 2.4s ease-in-out infinite; }
+    .m-wave { animation: lights .9s ease-in-out infinite; }
+    .m-helix { animation: wiggle 1.6s ease-in-out infinite; }
+    .m-sway { animation: sway 2s ease-in-out infinite; }
+    .m-wobble { animation: wobble 1.4s ease-in-out infinite; }
+
     .m-d1 { animation-delay: .2s; }
     .m-d2 { animation-delay: .4s; }
   }
@@ -109,6 +116,10 @@ button:hover { transform: translateY(-2px); }
 
 @keyframes snow { 0% { opacity: 0; transform: translateY(-14px); } 30% { opacity: 1; } 100% { opacity: 0; transform: translateY(70px) rotate(90deg); } }
 @keyframes load { 0%, 100% { transform: none; opacity: 1; } 45%, 72% { transform: translateX(250px); opacity: 1; } 80% { transform: translateX(250px); opacity: 0; } 81% { transform: translateX(-60px); opacity: 0; } }
+
+@keyframes speech { 0%, 100% { transform: none; } 10% { transform: scale(1.08); } 20% { transform: none; } }
+@keyframes sway { 50% { transform: rotate(5deg); } }
+@keyframes wobble { 25% { transform: scale(1.06, .94); } 75% { transform: scale(.95, 1.05); } }
 
 /* Cards glide to their new places when you filter */
 ::view-transition-group(*) { animation-duration: .35s; }

@@ -1,0 +1,323 @@
+{
+  "name": "Hyodol",
+  "place": "Anyang, South Korea",
+  "field": "Elder care and AI",
+  "topics": [
+    "Care",
+    "Computing"
+  ],
+  "hook": "Robot grandchild dolls that keep lonely grandparents company.",
+  "drawingLabel": "A talking doll reminds an older woman to take her medicine",
+  "theme": {
+    "main": "#ffb8cc",
+    "soft": "#ffeef3",
+    "softDark": "#3a1823",
+    "accent": "#b0234f",
+    "accentDark": "#ffadc4"
+  },
+  "disclaimer": "Usage and study figures are mostly the company’s own.",
+  "headline": "It makes cuddly robot grandchildren for older people who live alone",
+  "summary": "South Korea is ageing fast, and many older people live alone. Hyodol makes a soft doll that talks like a seven-year-old grandchild, reminds people to eat and take their medicine, and can alert carers if something seems wrong.",
+  "facts": [
+    {
+      "label": "CEO",
+      "value": "Kim Ji-hee"
+    },
+    {
+      "label": "Started",
+      "value": "2009",
+      "note": "Company registered in 2009. The doll went on sale in 2019"
+    },
+    {
+      "label": "Dolls in use",
+      "value": "About 14,500",
+      "note": "In South Korea, company figure, June 2026"
+    },
+    {
+      "label": "Team",
+      "value": "18",
+      "note": "June 2026"
+    },
+    {
+      "label": "Price",
+      "value": "About $1,000 to $1,800",
+      "note": "Reports differ: 1.3 to 1.6 million won, or $1,800 in 2024"
+    },
+    {
+      "label": "Raised",
+      "value": "Not disclosed"
+    }
+  ],
+  "factSources": [
+    {
+      "name": "AFP",
+      "url": "https://e.vnexpress.net/news/world/in-ageing-south-korea-ai-dolls-care-for-the-elderly-5084566.html"
+    },
+    {
+      "name": "The VC",
+      "url": "https://thevc.kr/hyodol"
+    },
+    {
+      "name": "MobiHealthNews",
+      "url": "https://www.mobihealthnews.com/news/asia/ai-care-robot-doll-korea-eyes-us-entry-2025"
+    },
+    {
+      "name": "InfoMoney, citing CNN",
+      "url": "https://www.infomoney.com.br/mundo/coreia-do-sul-aposta-em-bonecas-robo-para-combater-suicidio-e-solidao-entre-idosos/"
+    },
+    {
+      "name": "Gigazine",
+      "url": "https://gigazine.net/gsc_news/en/20250901-korea-ai-robot-hyodol"
+    },
+    {
+      "name": "Tech Startups",
+      "url": "https://techstartups.com/2024/03/12/south-korea-ai-startup-hyodol-ai-launches-1800-ai-powered-companion-doll-to-tackle-loneliness-among-seniors/"
+    }
+  ],
+  "background": {
+    "blocks": [
+      {
+        "title": "It was designed to feel like family",
+        "text": [
+          "Kim Ji-hee began working on the doll in 2015, and it first went on sale in 2019.",
+          "It looks like a stuffed toy, not a machine. Kim told CNN that the childlike look makes it easier for older people to trust it."
+        ],
+        "sources": [
+          {
+            "name": "Asia Economy, 2022",
+            "url": "https://www.asiae.co.kr/en/article/2022102510142790427"
+          },
+          {
+            "name": "MobiHealthNews",
+            "url": "https://www.mobihealthnews.com/news/asia/ai-care-robot-doll-korea-eyes-us-entry-2025"
+          },
+          {
+            "name": "InfoMoney, citing CNN",
+            "url": "https://www.infomoney.com.br/mundo/coreia-do-sul-aposta-em-bonecas-robo-para-combater-suicidio-e-solidao-entre-idosos/"
+          }
+        ]
+      },
+      {
+        "title": "More older Koreans live alone",
+        "subtitle": "Share of older people living alone",
+        "bars": [
+          {
+            "label": "2000",
+            "text": "16%",
+            "value": 16
+          },
+          {
+            "label": "2024",
+            "text": "22.1%",
+            "value": 22.1,
+            "highlight": true
+          }
+        ],
+        "text": [
+          "South Korea became a “super-aged” country in December 2024, when people over 65 passed 20% of the population.",
+          "A government committee warns the country could be short of 990,000 care workers by 2043."
+        ],
+        "sources": [
+          {
+            "name": "Korea Herald",
+            "url": "https://globalnation.inquirer.net/314236/can-ai-robots-replace-family"
+          }
+        ]
+      }
+    ]
+  },
+  "business": {
+    "blocks": [
+      {
+        "title": "Local councils are the main buyers",
+        "text": [
+          "Many local governments give the dolls to older people who live alone, or rent them out. Families and nursing homes buy them too.",
+          "Guro, a district of Seoul, started in 2019 and had handed out 412 dolls by 2025."
+        ],
+        "sources": [
+          {
+            "name": "AFP",
+            "url": "https://e.vnexpress.net/news/world/in-ageing-south-korea-ai-dolls-care-for-the-elderly-5084566.html"
+          },
+          {
+            "name": "Korea Herald",
+            "url": "https://globalnation.inquirer.net/314236/can-ai-robots-replace-family"
+          },
+          {
+            "name": "Gigazine",
+            "url": "https://gigazine.net/gsc_news/en/20250901-korea-ai-robot-hyodol"
+          }
+        ]
+      },
+      {
+        "title": "The doll is also a monitor",
+        "text": [
+          "Sensors in its head, hands and body respond to touch. A motion sensor can alert carers if no movement is detected for a while.",
+          "With the user’s agreement, it shares notes on sleep, mood, meals and pain with welfare workers through an app."
+        ],
+        "sources": [
+          {
+            "name": "Asia Economy, 2021",
+            "url": "https://view.asiae.co.kr/en/article/2021050221353886796"
+          },
+          {
+            "name": "Deccan Herald",
+            "url": "https://www.deccanherald.com/amp/story/technology%2Fsouth-korea-launches-ai-dolls-to-combat-loneliness-for-senior-citizen-2934201"
+          },
+          {
+            "name": "AFP",
+            "url": "https://e.vnexpress.net/news/world/in-ageing-south-korea-ai-dolls-care-for-the-elderly-5084566.html"
+          }
+        ]
+      }
+    ]
+  },
+  "timeline": {
+    "title": "Ten years from idea to thousands of homes",
+    "events": [
+      {
+        "when": "2015",
+        "what": "Kim Ji-hee starts developing the doll."
+      },
+      {
+        "when": "2019",
+        "what": "The first dolls go on sale, and Guro district starts handing them out."
+      },
+      {
+        "when": "2024",
+        "what": "An AI-powered version is reported to cost about $1,800."
+      },
+      {
+        "when": "June 2026",
+        "what": "About 14,500 dolls are in use across South Korea."
+      },
+      {
+        "when": "Next, planned",
+        "what": "Selling in the US, where the doll is registered with the FDA.",
+        "planned": true
+      }
+    ],
+    "sources": [
+      {
+        "name": "Asia Economy, 2022",
+        "url": "https://www.asiae.co.kr/en/article/2022102510142790427"
+      },
+      {
+        "name": "Gigazine",
+        "url": "https://gigazine.net/gsc_news/en/20250901-korea-ai-robot-hyodol"
+      },
+      {
+        "name": "Tech Startups",
+        "url": "https://techstartups.com/2024/03/12/south-korea-ai-startup-hyodol-ai-launches-1800-ai-powered-companion-doll-to-tackle-loneliness-among-seniors/"
+      },
+      {
+        "name": "AFP",
+        "url": "https://e.vnexpress.net/news/world/in-ageing-south-korea-ai-dolls-care-for-the-elderly-5084566.html"
+      },
+      {
+        "name": "MobiHealthNews",
+        "url": "https://www.mobihealthnews.com/news/asia/ai-care-robot-doll-korea-eyes-us-entry-2025"
+      }
+    ]
+  },
+  "verdict": {
+    "sourcesLabel": "Our analysis, using",
+    "blocks": [
+      {
+        "title": "Why it might work",
+        "points": [
+          {
+            "title": "The need keeps growing",
+            "text": "More older people live alone each year, and there aren’t enough carers."
+          },
+          {
+            "title": "Governments already pay for it",
+            "text": "Councils buy in bulk, so Hyodol doesn’t have to win over customers one by one."
+          },
+          {
+            "title": "Early results look good",
+            "text": "In the company’s study of about 1,230 users, the share at high risk of depression fell by 35.7%. Hyodol ran the study, so it isn’t independent."
+          }
+        ]
+      },
+      {
+        "title": "What could kill it",
+        "points": [
+          {
+            "title": "It could replace real visits",
+            "text": "One nurse worried that families might visit less if they thought a doll was looking after their parents."
+          },
+          {
+            "title": "It depends on public budgets",
+            "text": "If councils cut their programmes, most of its sales go with them."
+          },
+          {
+            "title": "It holds very personal data",
+            "text": "Mood and health recordings need careful protection. Hyodol says voice recordings are only used to train its own chatbot."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Korea Herald",
+        "url": "https://globalnation.inquirer.net/314236/can-ai-robots-replace-family"
+      },
+      {
+        "name": "AFP",
+        "url": "https://e.vnexpress.net/news/world/in-ageing-south-korea-ai-dolls-care-for-the-elderly-5084566.html"
+      },
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.pk/node/2646720"
+      }
+    ]
+  },
+  "rivals": {
+    "blocks": [
+      {
+        "title": "Other talking dolls are already in Korean homes",
+        "text": [
+          "Councils also hand out a smiling robot from Wonderful Platform, dolls from Mr. Mind, and a talking doll called Chorong."
+        ],
+        "sources": [
+          {
+            "name": "AFP",
+            "url": "https://e.vnexpress.net/news/world/in-ageing-south-korea-ai-dolls-care-for-the-elderly-5084566.html"
+          },
+          {
+            "name": "Korea Herald",
+            "url": "https://globalnation.inquirer.net/314236/can-ai-robots-replace-family"
+          }
+        ]
+      },
+      {
+        "title": "ElliQ is the American version",
+        "text": [
+          "ElliQ, a lamp-like robot from Intuition Robotics, does a similar job. New York State has given it to older people since 2022, and extended the programme in October 2026."
+        ],
+        "sources": [
+          {
+            "name": "The Robot Report",
+            "url": "https://www.therobotreport.com/nysofa-expands-partnership-intuition-robotics-bring-elliq-more-seniors/"
+          }
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Make technology feel friendly",
+      "text": "A cuddly doll is easier to love than a gadget."
+    },
+    {
+      "title": "Find out who pays",
+      "text": "The users are older people, but the buyers are councils."
+    },
+    {
+      "title": "Pick a problem that’s growing",
+      "text": "Every year there are more people who need this."
+    }
+  ],
+  "researched": "23 December 2026"
+}

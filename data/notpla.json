@@ -1,0 +1,322 @@
+{
+  "name": "Notpla",
+  "place": "London, UK",
+  "field": "Packaging",
+  "topics": [
+    "Food",
+    "Materials"
+  ],
+  "hook": "Packaging made from seaweed that you can eat.",
+  "drawingLabel": "Seaweed is turned into an edible drink bubble and a takeaway box",
+  "theme": {
+    "main": "#a8e0a0",
+    "soft": "#ecf8e9",
+    "softDark": "#18301a",
+    "accent": "#23703a",
+    "accentDark": "#9fe3ae"
+  },
+  "disclaimer": "Figures for plastic replaced are the company’s own.",
+  "headline": "It makes packaging from seaweed, and some of it you can eat",
+  "summary": "Notpla turns seaweed and plants into coatings, boxes and edible bubbles that replace small bits of single-use plastic. Its best-known product is Ooho, a drink you pop in your mouth, packaging and all.",
+  "facts": [
+    {
+      "label": "Founders",
+      "value": "Rodrigo García González, Pierre-Yves Paslier",
+      "note": "They run it together as co-CEOs"
+    },
+    {
+      "label": "Started",
+      "value": "2014",
+      "note": "As Skipping Rocks Lab. The idea came from a 2013 student project"
+    },
+    {
+      "label": "Raised",
+      "value": "About $47M to $58M",
+      "note": "Trackers differ"
+    },
+    {
+      "label": "Team",
+      "value": "About 110",
+      "note": "October 2026"
+    },
+    {
+      "label": "Plastic items replaced",
+      "value": "Over 40 million",
+      "note": "Company figure, April 2026"
+    },
+    {
+      "label": "Revenue",
+      "value": "Not disclosed"
+    }
+  ],
+  "factSources": [
+    {
+      "name": "Imperial College London",
+      "url": "https://www.imperial.ac.uk/news/256537/notpla-storms-america-with-20m-funding/"
+    },
+    {
+      "name": "ReLondon",
+      "url": "https://relondon.gov.uk/business/story/notpla"
+    },
+    {
+      "name": "Tracxn",
+      "url": "https://tracxn.com/d/companies/notpla/__hGiVLe2IuAl36PXubtGKkyyFKpvQL33IZjU5c4jVfso"
+    },
+    {
+      "name": "CB Insights",
+      "url": "https://www.cbinsights.com/company/notpla"
+    },
+    {
+      "name": "Welcome to the Jungle",
+      "url": "https://app.welcometothejungle.com/companies/Notpla"
+    },
+    {
+      "name": "Notpla, April 2026",
+      "url": "https://notpla.com/magazine-posts/from-40-million-to-what-comes-next-reflecting-on-a-year-of-notplas-impact"
+    }
+  ],
+  "background": {
+    "blocks": [
+      {
+        "title": "It began as a student project",
+        "text": [
+          "The founders met while studying design engineering at Imperial College London and the Royal College of Art.",
+          "In 2013 they started making edible water bubbles in their kitchen. They named the company Skipping Rocks Lab, after skimming stones on a trip to New Zealand."
+        ],
+        "sources": [
+          {
+            "name": "Imperial College London",
+            "url": "https://www.imperial.ac.uk/news/256537/notpla-storms-america-with-20m-funding/"
+          },
+          {
+            "name": "ReLondon",
+            "url": "https://relondon.gov.uk/business/story/notpla"
+          },
+          {
+            "name": "Cannes Lions entry",
+            "url": "https://lovethework.com/work-awards/entries/notpla-562049"
+          },
+          {
+            "name": "Imperial alumni",
+            "url": "https://www.imperial.ac.uk/alumni/alumni-stories/pierre-paslier-and-rodrigo-garcia-gonzalez/"
+          }
+        ]
+      },
+      {
+        "title": "A marathon made it famous",
+        "text": [
+          "At the 2019 London Marathon, runners were handed about 36,000 Oohos filled with Lucozade Sport instead of plastic bottles and cups.",
+          "In 2022 it won the £1 million Earthshot Prize."
+        ],
+        "sources": [
+          {
+            "name": "UK Intellectual Property Office",
+            "url": "https://ipo.blog.gov.uk/2024/04/26/sustainable-innovation-that-makes-you-go-ooho"
+          },
+          {
+            "name": "Imperial, Earthshot",
+            "url": "https://imperial.ac.uk/news/242053/imperial-graduates-1m-earthshot-prize-seaweed"
+          }
+        ]
+      }
+    ]
+  },
+  "business": {
+    "blocks": [
+      {
+        "title": "Takeaway boxes are the big market",
+        "text": [
+          "Many cardboard takeaway boxes have a thin plastic lining. Notpla swaps it for a seaweed coating, and has made boxes like this for Just Eat.",
+          "Customers include Compass Group and Decathlon, and in 2026 a Dutch restaurant chain, Kwalitaria."
+        ],
+        "sources": [
+          {
+            "name": "Imperial magazine",
+            "url": "https://www.imperial.ac.uk/be-inspired/magazine/issue-54/imperial-innovates/"
+          },
+          {
+            "name": "Imperial College London",
+            "url": "https://www.imperial.ac.uk/news/256537/notpla-storms-america-with-20m-funding/"
+          },
+          {
+            "name": "CB Insights",
+            "url": "https://www.cbinsights.com/company/notpla"
+          }
+        ]
+      },
+      {
+        "title": "Rules against plastic help it sell",
+        "text": [
+          "The Dutch government declared its coating “plastic-free”. That matters as European countries tax and restrict single-use plastic."
+        ],
+        "sources": [
+          {
+            "name": "Packaging Europe",
+            "url": "https://www.packagingeurope.com/over-23-million-raised-by-notpla-to-take-seaweed-packaging-into-us/"
+          },
+          {
+            "name": "FoodNavigator",
+            "url": "https://foodnavigator.com/Article/2023/10/27/Notpla-Edible-algae-packaging-helps-brands-ditch-plastic"
+          }
+        ]
+      }
+    ]
+  },
+  "timeline": {
+    "title": "From a kitchen to 40 million items",
+    "events": [
+      {
+        "when": "2014",
+        "what": "Skipping Rocks Lab is founded."
+      },
+      {
+        "when": "2019",
+        "what": "About 36,000 Oohos are handed out at the London Marathon."
+      },
+      {
+        "when": "2022",
+        "what": "Wins the Earthshot Prize."
+      },
+      {
+        "when": "September 2024",
+        "what": "Raises £20M to expand into North America."
+      },
+      {
+        "when": "2026",
+        "what": "Joins a €4M EU project to make a plastic-free coffee cup."
+      },
+      {
+        "when": "April 2026",
+        "what": "Says it has replaced over 40 million plastic items."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Imperial alumni",
+        "url": "https://www.imperial.ac.uk/alumni/alumni-stories/pierre-paslier-and-rodrigo-garcia-gonzalez/"
+      },
+      {
+        "name": "UK Intellectual Property Office",
+        "url": "https://ipo.blog.gov.uk/2024/04/26/sustainable-innovation-that-makes-you-go-ooho"
+      },
+      {
+        "name": "Imperial, Earthshot",
+        "url": "https://imperial.ac.uk/news/242053/imperial-graduates-1m-earthshot-prize-seaweed"
+      },
+      {
+        "name": "Imperial College London",
+        "url": "https://www.imperial.ac.uk/news/256537/notpla-storms-america-with-20m-funding/"
+      },
+      {
+        "name": "CB Insights",
+        "url": "https://www.cbinsights.com/company/notpla"
+      },
+      {
+        "name": "Notpla, April 2026",
+        "url": "https://notpla.com/magazine-posts/from-40-million-to-what-comes-next-reflecting-on-a-year-of-notplas-impact"
+      }
+    ]
+  },
+  "verdict": {
+    "sourcesLabel": "Our analysis, using",
+    "blocks": [
+      {
+        "title": "Why it might work",
+        "points": [
+          {
+            "title": "Seaweed already grows at scale",
+            "text": "About 40 million tonnes are harvested a year, and some kinds grow up to 60 cm a day, its co-founder says."
+          },
+          {
+            "title": "Laws are on its side",
+            "text": "Taxes and bans on single-use plastic keep spreading."
+          },
+          {
+            "title": "It suits short-lived uses",
+            "text": "Events and takeaways only need packaging for minutes or hours."
+          }
+        ]
+      },
+      {
+        "title": "What could kill it",
+        "points": [
+          {
+            "title": "It doesn’t last long",
+            "text": "A seaweed drink pod keeps for about three days, compared with weeks in a bottle. That rules out most supermarket shelves."
+          },
+          {
+            "title": "It costs more than plastic",
+            "text": "The founders say higher upfront costs are one reason plastic alternatives are slow to catch on."
+          },
+          {
+            "title": "Composting isn’t always on offer",
+            "text": "Even Imperial asks people to put its Notpla containers in general waste, where they are burned."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Streamline Feed, citing the Guardian",
+        "url": "https://streamlinefeed.co.ke/news/edible-seaweed-packaging-grows-but-shelf-life-limits-supermarket-use"
+      },
+      {
+        "name": "FoodNavigator",
+        "url": "https://foodnavigator.com/Article/2023/10/27/Notpla-Edible-algae-packaging-helps-brands-ditch-plastic"
+      },
+      {
+        "name": "Royal College of Art",
+        "url": "https://www.rca.ac.uk/news-and-events/news/rodrigo-garcia-gonzalez-and-pierre-paslier-on-a-mission-to-make-packaging-disappear/"
+      },
+      {
+        "name": "Imperial food services",
+        "url": "https://www.imperial.ac.uk/food-and-drink/about-us/sustainability/imperial-introduces-notpla/"
+      }
+    ]
+  },
+  "rivals": {
+    "blocks": [
+      {
+        "title": "Other plant-based packagers are close behind",
+        "text": [
+          "Kelpi, in Bristol, raised £4.3M for its own seaweed coating. Xampla, from Cambridge, makes an edible film from plants and has also worked with Just Eat. Loliware, in New York, makes cups from seaweed."
+        ],
+        "sources": [
+          {
+            "name": "Packaging Europe",
+            "url": "https://www.packagingeurope.com/over-23-million-raised-by-notpla-to-take-seaweed-packaging-into-us/"
+          },
+          {
+            "name": "Geographical",
+            "url": "https://geographical.co.uk/news/how-can-plants-turn-the-tide-on-the-plastic-crisis"
+          },
+          {
+            "name": "Inkl, from the Guardian",
+            "url": "https://www.inkl.com/news/the-edible-solutions-to-the-plastic-packaging-crisis"
+          }
+        ]
+      },
+      {
+        "title": "Plastic-lined paper is still the default",
+        "text": [
+          "It is cheap and familiar, and most kitchens already use it."
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "A great demo opens doors",
+      "text": "Thousands of runners eating their drinks was impossible to ignore."
+    },
+    {
+      "title": "Start with small things",
+      "text": "Sachets and linings came before anything bigger."
+    },
+    {
+      "title": "Watch the rules",
+      "text": "New laws against plastic can turn into new customers."
+    }
+  ],
+  "researched": "23 December 2026"
+}
