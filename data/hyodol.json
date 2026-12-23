@@ -1,6 +1,7 @@
 {
   "name": "Hyodol",
   "place": "Anyang, South Korea",
+  "coordinates": [37.39, 126.93],
   "field": "Elder care and AI",
   "topics": [
     "Care",

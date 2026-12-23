@@ -1,6 +1,7 @@
 {
   "name": "Quaise Energy",
   "place": "Houston, United States",
+  "coordinates": [29.76, -95.37],
   "field": "Geothermal energy",
   "topics": [
     "Energy"

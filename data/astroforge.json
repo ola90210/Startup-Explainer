@@ -1,6 +1,7 @@
 {
   "name": "AstroForge",
   "place": "Seal Beach, United States",
+  "coordinates": [33.74, -118.1],
   "field": "Space mining",
   "topics": [
     "Space"

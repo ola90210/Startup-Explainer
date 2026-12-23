@@ -1,6 +1,7 @@
 {
   "name": "Colossal Biosciences",
   "place": "Dallas, United States",
+  "coordinates": [32.78, -96.8],
   "field": "Genetic engineering",
   "topics": [
     "Animals"

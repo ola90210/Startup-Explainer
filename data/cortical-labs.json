@@ -1,6 +1,7 @@
 {
   "name": "Cortical Labs",
   "place": "Melbourne, Australia",
+  "coordinates": [-37.81, 144.96],
   "field": "Computing",
   "topics": [
     "Computing"

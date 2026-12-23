@@ -1,6 +1,7 @@
 {
   "name": "Monumental",
   "place": "Amsterdam, Netherlands",
+  "coordinates": [52.37, 4.9],
   "field": "Construction",
   "topics": [
     "Buildings"

@@ -1,6 +1,7 @@
 {
   "name": "ColdHubs",
   "place": "Owerri, Nigeria",
+  "coordinates": [5.48, 7.03],
   "field": "Food and solar energy",
   "topics": [
     "Food",
