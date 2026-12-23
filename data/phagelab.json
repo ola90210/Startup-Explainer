@@ -1,0 +1,293 @@
+{
+  "name": "PhageLab",
+  "place": "Santiago, Chile",
+  "coordinates": [
+    -33.45,
+    -70.67
+  ],
+  "field": "Animal health",
+  "topics": [
+    "Animals",
+    "Food"
+  ],
+  "hook": "Viruses fed to chickens to keep them healthy.",
+  "drawingLabel": "A phage virus attacks a harmful bacterium, then goes into a chicken’s drinking water",
+  "theme": {
+    "main": "#c7a6f0",
+    "soft": "#f3ecfd",
+    "softDark": "#2a1f3d",
+    "accent": "#6a3fb5",
+    "accentDark": "#cdb3f5"
+  },
+  "disclaimer": "Sales growth is the company’s own forecast. It does not share revenue.",
+  "headline": "It uses viruses that only attack bacteria, so farm animals need fewer antibiotics",
+  "summary": "Phages are tiny viruses that infect and kill one kind of bacteria and leave everything else alone. PhageLab picks phages that kill germs like Salmonella and adds them to the water that chickens drink.",
+  "facts": [
+    {
+      "label": "Founders",
+      "value": "Hans Pieringer, Pablo Cifuentes, Nicolás Ferreira",
+      "note": "They met while doing their theses"
+    },
+    {
+      "label": "Started",
+      "value": "2010"
+    },
+    {
+      "label": "CEO",
+      "value": "Caue Zortea",
+      "note": "He took over from Pieringer, who is now chief scientist"
+    },
+    {
+      "label": "Raised",
+      "value": "About $40M to $45M",
+      "note": "Sources differ"
+    },
+    {
+      "label": "Team",
+      "value": "About 80",
+      "note": "March 2026"
+    },
+    {
+      "label": "Revenue",
+      "value": "Not disclosed",
+      "note": "It expects sales to double or triple in 2026"
+    }
+  ],
+  "factSources": [
+    {
+      "name": "Diario Financiero, March 2026",
+      "url": "https://www.df.cl/df-lab/innovacion-y-startups/phagelab-cierra-ronda-liderada-por-kaszek-para-escalar-en-brasil-y-reordena"
+    },
+    {
+      "name": "CB Insights",
+      "url": "https://www.cbinsights.com/company/phage-technologies-sa"
+    },
+    {
+      "name": "El Referente, 2024",
+      "url": "https://elreferente.es/america/inversiones/biotech-phagelab-logra-11m-ronda-financiacion/"
+    }
+  ],
+  "background": {
+    "blocks": [
+      {
+        "title": "It began with dirty vegetables",
+        "text": [
+          "The founders were asked to solve a bacteria problem and turned to phages. In 2013 they made a phage that killed E. coli on vegetables, and won funding from Start-Up Chile, a government programme."
+        ],
+        "sources": [
+          {
+            "name": "Diario Financiero",
+            "url": "https://www.df.cl/df-mas/punto-de-partida/phage-lab-el-emprendimiento-chileno-que-cura-animales-sin-antibioticos"
+          },
+          {
+            "name": "Diario Financiero, March 2026",
+            "url": "https://www.df.cl/df-lab/innovacion-y-startups/phagelab-cierra-ronda-liderada-por-kaszek-para-escalar-en-brasil-y-reordena"
+          }
+        ]
+      },
+      {
+        "title": "Then it moved to farm animals",
+        "text": [
+          "In 2018 it launched a product for dairy calves, sold by a big drug company. In May 2024 it launched its first product for chickens."
+        ],
+        "sources": [
+          {
+            "name": "Diario Financiero",
+            "url": "https://www.df.cl/df-lab/innovacion-y-startups/phagelab-inaugura-fabrica-para-aumentar-su-produccion-de-productos"
+          },
+          {
+            "name": "Diario Financiero",
+            "url": "https://www.df.cl/df-mas/coffee-break/firma-de-venture-capital-ligada-al-fundador-de-mercado-libre-pone-sus"
+          }
+        ]
+      }
+    ]
+  },
+  "business": {
+    "blocks": [
+      {
+        "title": "It sells to big chicken farms",
+        "text": [
+          "It works with five of the biggest chicken producers in Chile and Brazil. Brazil is one of the world’s largest chicken exporters, so most of its growth is there.",
+          "Its products target Salmonella and a kind of E. coli that makes chickens ill."
+        ],
+        "sources": [
+          {
+            "name": "Diario Financiero, March 2026",
+            "url": "https://www.df.cl/df-lab/innovacion-y-startups/phagelab-cierra-ronda-liderada-por-kaszek-para-escalar-en-brasil-y-reordena"
+          },
+          {
+            "name": "Startups.com.br",
+            "url": "https://startups.com.br/noticias/phagelab-une-ciencia-e-tecnologia-para-combater-bacterias-resistentes/"
+          }
+        ]
+      },
+      {
+        "title": "Antibiotics are losing their power",
+        "text": [
+          "Giving farm animals lots of antibiotics helps germs become resistant, which makes the same drugs work less well in people. Phages are a way to use fewer."
+        ],
+        "sources": [
+          {
+            "name": "WIPO",
+            "url": "https://www.wipo.int/web/videos/phagelab"
+          },
+          {
+            "name": "El Referente, 2024",
+            "url": "https://elreferente.es/america/inversiones/biotech-phagelab-logra-11m-ronda-financiacion/"
+          }
+        ]
+      }
+    ]
+  },
+  "timeline": {
+    "title": "Sixteen years of phages",
+    "events": [
+      {
+        "when": "2010",
+        "what": "Founded in Santiago."
+      },
+      {
+        "when": "2013",
+        "what": "Makes a stable phage product and joins Start-Up Chile."
+      },
+      {
+        "when": "2018",
+        "what": "Launches a product for dairy calves."
+      },
+      {
+        "when": "February 2024",
+        "what": "Raises $11M."
+      },
+      {
+        "when": "May 2024",
+        "what": "Launches its first product for chickens."
+      },
+      {
+        "when": "Early 2026",
+        "what": "Raises about $3M more, led by Kaszek, its existing investor."
+      },
+      {
+        "when": "2027",
+        "what": "Plans new kinds of its products, beyond the liquid it sells now.",
+        "planned": true
+      }
+    ],
+    "sources": [
+      {
+        "name": "Diario Financiero, March 2026",
+        "url": "https://www.df.cl/df-lab/innovacion-y-startups/phagelab-cierra-ronda-liderada-por-kaszek-para-escalar-en-brasil-y-reordena"
+      },
+      {
+        "name": "Diario Financiero",
+        "url": "https://www.df.cl/df-mas/punto-de-partida/phage-lab-el-emprendimiento-chileno-que-cura-animales-sin-antibioticos"
+      },
+      {
+        "name": "Diario Financiero",
+        "url": "https://www.df.cl/df-lab/innovacion-y-startups/phagelab-inaugura-fabrica-para-aumentar-su-produccion-de-productos"
+      },
+      {
+        "name": "El Referente, 2024",
+        "url": "https://elreferente.es/america/inversiones/biotech-phagelab-logra-11m-ronda-financiacion/"
+      },
+      {
+        "name": "Leaders League",
+        "url": "https://www.leadersleague.com/en/news/chile-s-phagelab-raises-more-than-3-5m-in-financing-round"
+      }
+    ]
+  },
+  "verdict": {
+    "sourcesLabel": "Our analysis, using",
+    "blocks": [
+      {
+        "title": "Why it might work",
+        "points": [
+          {
+            "title": "Pressure to cut antibiotics",
+            "text": "Governments and buyers want less of them in meat."
+          },
+          {
+            "title": "Phages are very precise",
+            "text": "Each one targets a single kind of bacteria, so the useful gut bacteria survive."
+          },
+          {
+            "title": "Big customers already",
+            "text": "Five major chicken producers use it."
+          }
+        ]
+      },
+      {
+        "title": "What could kill it",
+        "points": [
+          {
+            "title": "Phages are fragile",
+            "text": "Heat can destroy them, which makes mixing them into hot-processed animal feed hard."
+          },
+          {
+            "title": "Germs can fight back",
+            "text": "Bacteria can become resistant to a phage, so new ones may be needed."
+          },
+          {
+            "title": "Money is tight",
+            "text": "Its latest round was a small one, meant to tide it over until a bigger one."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "AgTechNavigator",
+        "url": "https://www.agtechnavigator.com/Article/2025/06/18/taking-phages-from-the-lab-bench-to-the-global-market"
+      },
+      {
+        "name": "Diario Financiero, March 2026",
+        "url": "https://www.df.cl/df-lab/innovacion-y-startups/phagelab-cierra-ronda-liderada-por-kaszek-para-escalar-en-brasil-y-reordena"
+      },
+      {
+        "name": "WIPO",
+        "url": "https://www.wipo.int/web/videos/phagelab"
+      }
+    ]
+  },
+  "rivals": {
+    "blocks": [
+      {
+        "title": "A few phage companies sell to farms",
+        "text": [
+          "Proteon Pharmaceuticals, in Poland, sells phage feed additives for chickens. Intralytix, in the US, makes phage products against Salmonella."
+        ],
+        "sources": [
+          {
+            "name": "Petfood Industry",
+            "url": "https://www.petfoodindustry.com/home/article/15536280/using-bacteriophages-to-control-poultry-diseases"
+          },
+          {
+            "name": "AgTechNavigator",
+            "url": "https://www.agtechnavigator.com/Article/2025/06/18/taking-phages-from-the-lab-bench-to-the-global-market"
+          }
+        ]
+      },
+      {
+        "title": "Antibiotics and vaccines are the default",
+        "text": [
+          "Farmers know them, and they are cheap and easy to buy."
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Old science can be new again",
+      "text": "Phages were found about a century ago."
+    },
+    {
+      "title": "Pick the market that hurts most",
+      "text": "Chicken farms lose a lot when Salmonella spreads."
+    },
+    {
+      "title": "Follow the customers",
+      "text": "It opened an office in Brazil, where the big farms are."
+    }
+  ],
+  "researched": "23 December 2026"
+}

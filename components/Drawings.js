@@ -309,6 +309,89 @@ function CarbonToGraphite({ label }) {
   );
 }
 
+function DesertMicrobes({ label }) {
+  return (
+    <svg viewBox="0 0 720 470" role="img" aria-label={label}>
+      <path d="M0 260l90-110 70 70 80-120 110 160H0z" fill="#c98f7a" />
+      <rect y="260" width="350" height="210" fill="#f6e3dc" /><path d="M30 300h110M180 330h120" stroke="#fff" strokeWidth="8" strokeLinecap="round" />
+      <g className="m-cell" fill="#a8461d">
+        <rect x="70" y="380" width="44" height="20" rx="10" /><rect x="150" y="395" width="44" height="20" rx="10" transform="rotate(-20 172 405)" /><rect x="230" y="375" width="44" height="20" rx="10" transform="rotate(15 252 385)" />
+      </g>
+      <path className="m-arrow" d="M370 360h60m-22-20l22 20-22 20" fill="none" stroke="#23140a" strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" />
+      <rect x="440" y="400" width="280" height="70" fill="#8a5a3c" />
+      <ellipse cx="520" cy="392" rx="34" ry="22" fill="#e7c27d" /><g fill="#a8461d"><circle cx="505" cy="385" r="5" /><circle cx="528" cy="396" r="5" /><circle cx="538" cy="382" r="5" /></g>
+      <g className="m-sway">
+        <path d="M630 400V230" stroke="#3d8f3a" strokeWidth="10" strokeLinecap="round" />
+        <path d="M630 300q-60-10-70-60 50 0 70 45z" fill="#55b04f" /><path d="M630 260q60-10 70-60-50 0-70 45z" fill="#55b04f" /><path d="M630 230q-30-40 0-80 30 40 0 80z" fill="#6cc565" />
+      </g>
+      <text x="20" y="60">Salt flat in the Andes</text><text x="175" y="455" textAnchor="middle" fill="#23140a">Tough bacteria</text><text x="520" y="350" textAnchor="middle">Coated seed</text><text x="700" y="130" textAnchor="end">Stronger crop</text>
+    </svg>
+  );
+}
+
+function PhageChicken({ label }) {
+  return (
+    <svg viewBox="0 0 720 470" role="img" aria-label={label}>
+      <g className="m-bob">
+        <path d="M150 70l40 23v46l-40 23-40-23V93z" fill="#6a3fb5" /><path d="M150 162v90" stroke="#6a3fb5" strokeWidth="14" />
+        <path d="M150 250l-40 40M150 250l40 40M150 250l-55 10M150 250l55 10" stroke="#6a3fb5" strokeWidth="7" strokeLinecap="round" />
+      </g>
+      <g className="m-wobble"><rect x="70" y="310" width="160" height="70" rx="35" fill="#e9a23b" /><path d="M90 345q-30-10-50 10M210 345q30-10 50 10" stroke="#e9a23b" strokeWidth="6" fill="none" /><circle cx="120" cy="340" r="8" fill="#b06b10" /><circle cx="175" cy="352" r="8" fill="#b06b10" /></g>
+      <path className="m-arrow" d="M255 300h50m-20-20l20 20-20 20" fill="none" stroke="#23140a" strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" />
+      <rect y="420" width="720" height="50" fill="#d9c49a" />
+      <path d="M380 420v-80h70v80z" fill="#9db7c9" /><path d="M370 340h90v-14h-90z" fill="#5c7a8f" /><path d="M392 380h46" stroke="#7fc6db" strokeWidth="18" />
+      <g className="m-bob m-d1">
+        <ellipse cx="590" cy="330" rx="90" ry="70" fill="#fff" /><circle cx="650" cy="250" r="40" fill="#fff" />
+        <path d="M640 210q10-25 20-5 10-25 20 0" fill="#e0453a" /><path d="M688 252l26 8-26 8z" fill="#f2b632" /><circle cx="660" cy="245" r="6" fill="#23140a" />
+        <path d="M560 400v20M610 400v20" stroke="#f2b632" strokeWidth="8" strokeLinecap="round" />
+        <path d="M520 320q30 30 70 10" fill="none" stroke="#e8e2d6" strokeWidth="8" strokeLinecap="round" />
+      </g>
+      <text x="215" y="110">Phage (a virus)</text><text x="150" y="410" textAnchor="middle">Salmonella</text><text x="415" y="455" textAnchor="middle">Drinking water</text><text x="590" y="170" textAnchor="middle">Healthy chicken</text>
+    </svg>
+  );
+}
+
+function CarbonToStone({ label }) {
+  return (
+    <svg viewBox="0 0 720 470" role="img" aria-label={label}>
+      <g fill="#c9d1dc" className="m-puff"><circle cx="90" cy="110" r="28" /><circle cx="135" cy="92" r="32" /><circle cx="180" cy="110" r="24" /></g>
+      <text x="135" y="50" textAnchor="middle">CO₂</text>
+      <path d="M0 240l150-130 120 90 140-150 170 140 140-80v380H0z" fill="#6f7a45" />
+      <path d="M0 300l150-110 120 80 140-130 170 120 140-60v300H0z" fill="#4f5a2c" />
+      <path d="M135 150v220" stroke="#23140a" strokeWidth="14" /><path d="M115 150h40" stroke="#23140a" strokeWidth="14" strokeLinecap="round" />
+      <path className="m-arrow" d="M135 250v60m-20-22l20 22 20-22" fill="none" stroke="#fff" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
+      <g className="m-crystal" fill="#f3efe2">
+        <path d="M150 380l40-14 50 10 30-18 50 12-20 24-60 6-40-8z" /><path d="M250 410l40-10 40 14-30 16-50-4z" /><path d="M330 370l30-12 40 6-10 20-40 4z" />
+      </g>
+      <text x="500" y="320" textAnchor="middle" fill="#fff">Peridotite rock</text><text x="300" y="455" textAnchor="middle" fill="#fff">CO₂ turned to stone</text>
+    </svg>
+  );
+}
+
+function FlyingPicker({ label }) {
+  return (
+    <svg viewBox="0 0 720 470" role="img" aria-label={label}>
+      <rect y="420" width="720" height="50" fill="#9bc77a" />
+      <path d="M450 420V270" stroke="#7a4b2a" strokeWidth="26" />
+      <circle cx="450" cy="190" r="140" fill="#4e9a45" /><circle cx="380" cy="140" r="70" fill="#5fae55" />
+      <g fill="#e0453a"><circle cx="405" cy="235" r="16" /><circle cx="510" cy="150" r="16" /><circle cx="440" cy="320" r="16" /><circle cx="540" cy="220" r="16" /><circle cx="420" cy="120" r="16" /></g>
+      <rect x="70" y="350" width="190" height="60" rx="10" fill="#3a4250" /><circle cx="110" cy="420" r="18" fill="#23140a" /><circle cx="220" cy="420" r="18" fill="#23140a" />
+      <rect x="90" y="300" width="80" height="50" fill="#c98f4f" /><circle cx="115" cy="300" r="12" fill="#e0453a" /><circle cx="142" cy="296" r="12" fill="#e0453a" />
+      <path d="M230 350q30-110 100-130" fill="none" stroke="#23140a" strokeWidth="4" strokeDasharray="10 8" />
+      <path d="M245 350q30-40 90-40" fill="none" stroke="#23140a" strokeWidth="4" strokeDasharray="10 8" />
+      <g className="m-bob">
+        <rect x="300" y="200" width="80" height="32" rx="9" fill="#ffd23d" /><path d="M292 190h44M344 190h44M314 190v10M366 190v10" stroke="#23140a" strokeWidth="6" strokeLinecap="round" />
+        <path d="M380 216h12" stroke="#23140a" strokeWidth="9" strokeLinecap="round" />
+      </g>
+      <g className="m-bob m-d1">
+        <rect x="335" y="296" width="80" height="32" rx="9" fill="#ffd23d" /><path d="M327 286h44M379 286h44M349 286v10M401 286v10" stroke="#23140a" strokeWidth="6" strokeLinecap="round" />
+        <path d="M415 312h12" stroke="#23140a" strokeWidth="9" strokeLinecap="round" />
+      </g>
+      <text x="250" y="165" textAnchor="middle">Flying pickers</text><text x="130" y="280" textAnchor="middle">Fruit bin</text><text x="20" y="200">Cable for power</text>
+    </svg>
+  );
+}
+
 // Matches each data file's name to its picture.
 const drawings = {
   "coldhubs": SolarFridge,
@@ -325,6 +408,10 @@ const drawings = {
   "colossal-biosciences": Mammoth,
   "notpla": SeaweedBubble,
   "up-catalyst": CarbonToGraphite,
+  "puna-bio": DesertMicrobes,
+  "phagelab": PhageChicken,
+  "44-01": CarbonToStone,
+  "tevel": FlyingPicker,
 };
 
 export default function Drawing({ name, label }) {
