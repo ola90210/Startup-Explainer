@@ -368,26 +368,18 @@ function CarbonToStone({ label }) {
   );
 }
 
-function FlyingPicker({ label }) {
+function SmartLens({ label }) {
   return (
     <svg viewBox="0 0 720 470" role="img" aria-label={label}>
-      <rect y="420" width="720" height="50" fill="#9bc77a" />
-      <path d="M450 420V270" stroke="#7a4b2a" strokeWidth="26" />
-      <circle cx="450" cy="190" r="140" fill="#4e9a45" /><circle cx="380" cy="140" r="70" fill="#5fae55" />
-      <g fill="#e0453a"><circle cx="405" cy="235" r="16" /><circle cx="510" cy="150" r="16" /><circle cx="440" cy="320" r="16" /><circle cx="540" cy="220" r="16" /><circle cx="420" cy="120" r="16" /></g>
-      <rect x="70" y="350" width="190" height="60" rx="10" fill="#3a4250" /><circle cx="110" cy="420" r="18" fill="#23140a" /><circle cx="220" cy="420" r="18" fill="#23140a" />
-      <rect x="90" y="300" width="80" height="50" fill="#c98f4f" /><circle cx="115" cy="300" r="12" fill="#e0453a" /><circle cx="142" cy="296" r="12" fill="#e0453a" />
-      <path d="M230 350q30-110 100-130" fill="none" stroke="#23140a" strokeWidth="4" strokeDasharray="10 8" />
-      <path d="M245 350q30-40 90-40" fill="none" stroke="#23140a" strokeWidth="4" strokeDasharray="10 8" />
-      <g className="m-bob">
-        <rect x="300" y="200" width="80" height="32" rx="9" fill="#ffd23d" /><path d="M292 190h44M344 190h44M314 190v10M366 190v10" stroke="#23140a" strokeWidth="6" strokeLinecap="round" />
-        <path d="M380 216h12" stroke="#23140a" strokeWidth="9" strokeLinecap="round" />
+      <path d="M60 240q300-260 600 0-300 260-600 0z" fill="#fff" /><path d="M60 240q300-260 600 0-300 260-600 0z" fill="none" stroke="#23140a" strokeWidth="10" strokeLinejoin="round" />
+      <circle cx="360" cy="240" r="105" fill="#6b8fd6" /><circle cx="360" cy="240" r="48" fill="#23140a" /><circle cx="335" cy="215" r="14" fill="#fff" />
+      <g className="m-wobble">
+        <circle cx="360" cy="240" r="125" fill="#bfe7ff" opacity=".35" /><circle cx="360" cy="240" r="125" fill="none" stroke="#7fc6db" strokeWidth="6" />
       </g>
-      <g className="m-bob m-d1">
-        <rect x="335" y="296" width="80" height="32" rx="9" fill="#ffd23d" /><path d="M327 286h44M379 286h44M349 286v10M401 286v10" stroke="#23140a" strokeWidth="6" strokeLinecap="round" />
-        <path d="M415 312h12" stroke="#23140a" strokeWidth="9" strokeLinecap="round" />
-      </g>
-      <text x="250" y="165" textAnchor="middle">Flying pickers</text><text x="130" y="280" textAnchor="middle">Fruit bin</text><text x="20" y="200">Cable for power</text>
+      <g className="m-lights"><rect x="395" y="180" width="60" height="34" rx="6" fill="#35c6a8" opacity=".9" /><path d="M405 197h40" stroke="#fff" strokeWidth="6" strokeLinecap="round" /></g>
+      <path d="M540 165q-40 0-82 22" fill="none" stroke="#23140a" strokeWidth="4" />
+      <text x="360" y="440" textAnchor="middle">Smart contact lens</text><text x="562" y="172">Tiny screen</text><text x="120" y="80">Health sensors</text>
+      <path d="M200 95q50 20 95 75" fill="none" stroke="#23140a" strokeWidth="4" /><circle cx="300" cy="300" r="9" fill="#ffd23d" /><circle cx="420" cy="300" r="9" fill="#ffd23d" />
     </svg>
   );
 }
@@ -411,7 +403,7 @@ const drawings = {
   "puna-bio": DesertMicrobes,
   "phagelab": PhageChicken,
   "44-01": CarbonToStone,
-  "tevel": FlyingPicker,
+  "xpanceo": SmartLens,
 };
 
 export default function Drawing({ name, label }) {
