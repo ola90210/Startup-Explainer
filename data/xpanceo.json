@@ -1,0 +1,300 @@
+{
+  "name": "XPANCEO",
+  "place": "Dubai, United Arab Emirates",
+  "coordinates": [
+    25.2,
+    55.27
+  ],
+  "field": "Wearable tech",
+  "topics": [
+    "Computing",
+    "Care"
+  ],
+  "hook": "Contact lenses with a tiny screen built in.",
+  "drawingLabel": "A smart contact lens on an eye shows a tiny screen and has health sensors",
+  "theme": {
+    "main": "#8fb4ff",
+    "soft": "#eaf1ff",
+    "softDark": "#18233a",
+    "accent": "#2f5bc0",
+    "accentDark": "#a9c4ff"
+  },
+  "disclaimer": "It has no product on sale yet. Its plans and dates are its own.",
+  "headline": "It is building contact lenses that work like a phone screen in your eye",
+  "summary": "XPANCEO wants to replace phones and smart glasses with a contact lens. The lens would show pictures over what you see, and check your health from your tears. It has working parts, but not yet one lens that does everything.",
+  "facts": [
+    {
+      "label": "Founders",
+      "value": "Roman Axelrod, Valentyn Volkov",
+      "note": "Volkov, a physicist, is the chief technology officer"
+    },
+    {
+      "label": "Started",
+      "value": "2021"
+    },
+    {
+      "label": "Raised",
+      "value": "About $290M",
+      "note": "$40M in 2023, then $250M in 2025"
+    },
+    {
+      "label": "Valued at",
+      "value": "$1.35B",
+      "note": "July 2025"
+    },
+    {
+      "label": "Team",
+      "value": "About 100",
+      "note": "Half have PhDs, the company says"
+    },
+    {
+      "label": "Revenue",
+      "value": "None from lenses yet",
+      "note": "Nothing is on sale"
+    }
+  ],
+  "factSources": [
+    {
+      "name": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2025-07-08/dubai-startup-raises-250-million-for-night-vision-contact-lens"
+    },
+    {
+      "name": "Wamda",
+      "url": "https://www.wamda.com/en/2025/07/xpanceo-secures-250-million-series-135-billion-valuation"
+    },
+    {
+      "name": "Road to VR",
+      "url": "https://www.roadtovr.com/smart-contact-xpanceo-250m-investment-valuation/"
+    },
+    {
+      "name": "Forbes, 2025",
+      "url": "https://www.forbes.com/sites/charliefink/2025/11/12/xpancio-a-dubai-startup-is-building-an-ai-xr-contact-lens/"
+    },
+    {
+      "name": "PitchBook",
+      "url": "https://pitchbook.com/profiles/company/533379-79"
+    }
+  ],
+  "background": {
+    "blocks": [
+      {
+        "title": "A physicist and an entrepreneur",
+        "text": [
+          "Volkov researches nanophotonics, the science of controlling light at tiny scales. Axelrod worked in robotics and esports before this.",
+          "They build lens parts from materials only a few atoms thick."
+        ],
+        "sources": [
+          {
+            "name": "Forbes, 2025",
+            "url": "https://www.forbes.com/sites/charliefink/2025/11/12/xpancio-a-dubai-startup-is-building-an-ai-xr-contact-lens/"
+          }
+        ]
+      },
+      {
+        "title": "Lots of test lenses",
+        "text": [
+          "It has made more than 25 prototypes, each solving one piece: the screen, the battery, the sensors or the wireless power.",
+          "In 2026 it showed lenses that read sugar levels in tears and others that show images."
+        ],
+        "sources": [
+          {
+            "name": "Forbes, 2025",
+            "url": "https://www.forbes.com/sites/charliefink/2025/11/12/xpancio-a-dubai-startup-is-building-an-ai-xr-contact-lens/"
+          },
+          {
+            "name": "TechCrunch, November 2026",
+            "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
+          },
+          {
+            "name": "The Gadgeteer, March 2026",
+            "url": "https://the-gadgeteer.com/2026/03/09/forget-smart-glasses-try-smart-contact-lenses-instead/"
+          }
+        ]
+      }
+    ]
+  },
+  "business": {
+    "blocks": [
+      {
+        "title": "Medical and work uses come first",
+        "text": [
+          "It plans to start with medical and industrial lenses, where rules are clearer, and sell a lens for everyday people later.",
+          "Early ideas include checking blood sugar, showing pilots information, and tracking athletes’ heart rate."
+        ],
+        "sources": [
+          {
+            "name": "Forbes, 2025",
+            "url": "https://www.forbes.com/sites/charliefink/2025/11/12/xpancio-a-dubai-startup-is-building-an-ai-xr-contact-lens/"
+          },
+          {
+            "name": "TechCrunch, November 2026",
+            "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
+          }
+        ]
+      },
+      {
+        "title": "Investors are betting big early",
+        "text": [
+          "Its 2025 round made it a unicorn, a startup worth over $1 billion, before it had sold anything."
+        ],
+        "sources": [
+          {
+            "name": "Bloomberg",
+            "url": "https://www.bloomberg.com/news/articles/2025-07-08/dubai-startup-raises-250-million-for-night-vision-contact-lens"
+          },
+          {
+            "name": "Road to VR",
+            "url": "https://www.roadtovr.com/smart-contact-xpanceo-250m-investment-valuation/"
+          }
+        ]
+      }
+    ]
+  },
+  "timeline": {
+    "title": "From test parts to one lens",
+    "events": [
+      {
+        "when": "2021",
+        "what": "Founded in Dubai."
+      },
+      {
+        "when": "October 2023",
+        "what": "Raises $40M."
+      },
+      {
+        "when": "July 2025",
+        "what": "Raises $250M and is valued at $1.35B."
+      },
+      {
+        "when": "March 2026",
+        "what": "Shows five working test lenses at a tech show in Barcelona."
+      },
+      {
+        "when": "December 2026",
+        "what": "Shows the separate parts of its lens at a show in Dubai."
+      },
+      {
+        "when": "Early 2027",
+        "what": "Plans to show one lens that does everything, worn on stage by the founders.",
+        "planned": true
+      },
+      {
+        "when": "2029 to 2030",
+        "what": "Plans to prepare its applications to US regulators.",
+        "planned": true
+      }
+    ],
+    "sources": [
+      {
+        "name": "TechCrunch, 2023",
+        "url": "https://techcrunch.com/2023/10/16/xpanceo-a-deep-tech-startup-raises-40m-to-focus-on-smart-contact-lenses/"
+      },
+      {
+        "name": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2025-07-08/dubai-startup-raises-250-million-for-night-vision-contact-lens"
+      },
+      {
+        "name": "The Gadgeteer, March 2026",
+        "url": "https://the-gadgeteer.com/2026/03/09/forget-smart-glasses-try-smart-contact-lenses-instead/"
+      },
+      {
+        "name": "Heise, December 2026",
+        "url": "https://www.heise.de/en/news/Xpanceo-s-glucose-measuring-contact-lens-has-a-display-11556499.html"
+      },
+      {
+        "name": "TechCrunch, November 2026",
+        "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
+      }
+    ]
+  },
+  "verdict": {
+    "sourcesLabel": "Our analysis, using",
+    "blocks": [
+      {
+        "title": "Why it might work",
+        "points": [
+          {
+            "title": "Millions already wear contacts",
+            "text": "Those people are its first target."
+          },
+          {
+            "title": "Lots of money",
+            "text": "About $290M gives it years to keep working."
+          },
+          {
+            "title": "A screen on the eye needs little power",
+            "text": "Volkov says it can use hundreds of times less than other screens."
+          }
+        ]
+      },
+      {
+        "title": "What could kill it",
+        "points": [
+          {
+            "title": "Its dates have slipped",
+            "text": "In 2025 it said a full lens would come in 2026. Now it says early 2027."
+          },
+          {
+            "title": "Others gave up",
+            "text": "Mojo Vision spent over $100M on smart contact lenses and then switched to other work."
+          },
+          {
+            "title": "Safety approval takes years",
+            "text": "A lens sits on your eye all day, so regulators will be strict."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "XPANCEO, 2025",
+        "url": "https://www.xpanceo.com/newsroom/xpanceo-partners-with-the-university-of-dubai"
+      },
+      {
+        "name": "TechCrunch, November 2026",
+        "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
+      },
+      {
+        "name": "Forbes, 2025",
+        "url": "https://www.forbes.com/sites/charliefink/2025/11/12/xpancio-a-dubai-startup-is-building-an-ai-xr-contact-lens/"
+      }
+    ]
+  },
+  "rivals": {
+    "blocks": [
+      {
+        "title": "A few others are trying smart lenses",
+        "text": [
+          "Mojo Vision, InWith and Innovega have all worked on screens in contact lenses. Big lens makers like Johnson & Johnson Vision and Alcon could join in."
+        ],
+        "sources": [
+          {
+            "name": "TechCrunch, November 2026",
+            "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
+          }
+        ]
+      },
+      {
+        "title": "Smart glasses are the easier option",
+        "text": [
+          "They are already on sale and don’t touch your eye."
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "title": "Break a huge goal into parts",
+      "text": "It solved the screen, power and sensors one at a time."
+    },
+    {
+      "title": "Start where rules allow",
+      "text": "Medical and work lenses come before consumer ones."
+    },
+    {
+      "title": "Watch the deadlines",
+      "text": "Bold dates that slip can cost trust."
+    }
+  ],
+  "researched": "23 December 2026"
+}
