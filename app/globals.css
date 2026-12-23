@@ -82,3 +82,5 @@ footer { background: var(--accent-solid); color: #fff; }
   .two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   ol { grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); }
 }
+
+html, body { overflow-x: clip; }

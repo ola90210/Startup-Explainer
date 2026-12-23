@@ -17,7 +17,7 @@
   "disclaimer": "Performance claims are mostly the company's own.",
   "headline": "They're teaching computers to smell",
   "summary": "Computers can see and hear, but smell is still hard for them. Osmo trains AI to connect molecules with the smells people describe, then uses it to design fragrances.",
-  "researched": "20 December 2026",
+  "researched": "21 December 2026",
   "facts": [
     {
       "label": "Founder and CEO",
@@ -34,8 +34,8 @@
     },
     {
       "label": "Trained smellers",
-      "value": "About 70",
-      "note": "They sniff and describe samples"
+      "value": "About 30",
+      "note": "Experienced sniffers, November 2026"
     },
     {
       "label": "Valuation",
@@ -58,6 +58,10 @@
     {
       "name": "MIT Technology Review",
       "url": "https://www.technologyreview.com/2026/11/18/1148816/smell-startup-osmo-ai-nose-good-as-humans/amp/"
+    },
+    {
+      "name": "MIT Technology Review",
+      "url": "https://technologyreview.com/2026/11/18/1148816/smell-startup-osmo-ai-nose-good-as-humans"
     }
   ],
   "background": {
@@ -124,7 +128,7 @@
         "title": "Perfume pays while it works on stranger things",
         "text": [
           "Osmo worked with StockX, an online marketplace, on spotting fake sneakers by their smell.",
-          "It also found eight substances that repelled insects better than DEET, a common repellent, according to MIT Technology Review.",
+          "With a $3.5M grant from the Gates Foundation, it also found eight substances that repelled insects better than DEET, a common repellent.",
           "Medical uses are a long-term hope, not a proven product."
         ],
         "sources": [
@@ -200,7 +204,7 @@
         "points": [
           {
             "title": "Some claims haven't been shown",
-            "text": "Smell scientist Avery Gilbert says some of Osmo's marketing claims are undocumented, and that its patents still rely on human testers."
+            "text": "Smell scientist Avery Gilbert says Osmo’s boast about patents counted applications, not patents actually granted, and that its results still rest on human testers."
           },
           {
             "title": "The big fragrance houses can fight back",
@@ -229,6 +233,10 @@
       {
         "name": "Fast Company",
         "url": "https://www.fastcompany.com/91226556/osmo-smell-ai-counterfeit-sneakers"
+      },
+      {
+        "name": "Avery Gilbert",
+        "url": "https://averygilbert.substack.com/p/the-great-and-powerful-osmo"
       }
     ]
   },

@@ -17,7 +17,7 @@
   "disclaimer": "Future plans are the company's own.",
   "headline": "Their robots build brick walls on real building sites",
   "summary": "Small electric robots drive around the site, spread mortar and place bricks with a little crane arm. Cameras and software tell them where every brick goes.",
-  "researched": "20 December 2026",
+  "researched": "21 December 2026",
   "facts": [
     {
       "label": "Founders",
@@ -128,8 +128,7 @@
       {
         "title": "That means Monumental takes the risk",
         "text": [
-          "If a robot breaks, it's Monumental's problem. It also has to pay for the whole fleet before earning the money back.",
-          "An Australian rival's machine was reported to cost nearly $6M. Asking a builder to buy one of those is a much harder sale."
+          "If a robot breaks, it's Monumental's problem. It also has to pay for the whole fleet before earning the money back."
         ],
         "sources": [
           {
@@ -160,6 +159,10 @@
         "what": "Raises $32M and has worked on more than 100 homes."
       },
       {
+        "when": "Late 2026",
+        "what": "Robots lay every brick of a house in Almere and start on 112 homes near Groningen."
+      },
+      {
         "when": "Next, planned",
         "what": "More UK projects and first tests in the US.",
         "planned": true
@@ -177,6 +180,10 @@
       {
         "name": "Construction Management",
         "url": "https://constructionmanagement.co.uk/bricklaying-robots-from-the-netherlands-target-the-uk/"
+      },
+      {
+        "name": "Dealroom",
+        "url": "https://dealroom.co/news/167754-monumental-s-robots-lay-every-brick-of-a-dutch-house-as-fleet-tops-100-h/"
       }
     ]
   },
@@ -208,8 +215,8 @@
             "text": "Rain, mud and uneven ground are much harder than a factory."
           },
           {
-            "title": "One robot isn't faster than a person",
-            "text": "In 2024 the company said it worked at about the same speed. The savings depend on running many together."
+            "title": "One robot is slower than a person",
+            "text": "In 2025 a robot laid about 350 bricks a day, against about 600 for a bricklayer. The savings depend on running many together."
           },
           {
             "title": "Owning the fleet is expensive",
@@ -226,6 +233,10 @@
       {
         "name": "The Next Web",
         "url": "https://thenextweb.com/news/monumental-32m-khosla-bricklaying-robots-uk-us"
+      },
+      {
+        "name": "NOS",
+        "url": "https://nos.nl/l/2576656"
       }
     ]
   },
@@ -234,12 +245,16 @@
       {
         "title": "One rival went much bigger",
         "text": [
-          "FBR, in Australia, built a truck with a long robot arm that can lay up to 360 blocks an hour. Monumental chose many small machines instead."
+          "FBR, in Australia, built a truck with a long robot arm. It laid 330 blocks an hour in a 2024 factory test. Monumental chose many small machines instead."
         ],
         "sources": [
           {
             "name": "Fortune",
             "url": "https://fortune.com/2026/07/15/construction-robotics-startup-monumental-raises-32-million-from-khosla-ventures-to-tackle-labor-shortages/"
+          },
+          {
+            "name": "FBR",
+            "url": "https://www.fbr.com.au/view/project-pages/20240905120106"
           }
         ]
       },

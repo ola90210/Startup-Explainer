@@ -17,7 +17,7 @@
   "disclaimer": "Plans and price targets are the company's own.",
   "headline": "They want to build nuclear reactors like cars, then park them next to AI data centers",
   "summary": "Most nuclear plants are giant one-off construction projects. Aalo wants to make small reactors on an assembly line, truck them to the site and bolt five together into one power plant.",
-  "researched": "20 December 2026",
+  "researched": "21 December 2026",
   "facts": [
     {
       "label": "Founders",
@@ -31,8 +31,8 @@
     },
     {
       "label": "Team",
-      "value": "About 197",
-      "note": "Tracxn estimate, October 2026"
+      "value": "About 200",
+      "note": "Company figure"
     },
     {
       "label": "Raised",
@@ -52,10 +52,6 @@
   ],
   "factSources": [
     {
-      "name": "Tracxn",
-      "url": "https://tracxn.com/d/companies/aalo-atomics/__GYXfHmNWLqjVd-8GhmJC92tGTuAdGdLzJ7cXATZjFwQ"
-    },
-    {
       "name": "Aalo press release",
       "url": "https://www.businesswire.com/news/home/20250820559252/en"
     },
@@ -70,6 +66,10 @@
     {
       "name": "POWER",
       "url": "https://www.powermag.com/?p=239717"
+    },
+    {
+      "name": "Aalo",
+      "url": "https://www.aalo.com/company"
     }
   ],
   "background": {
@@ -77,7 +77,7 @@
       {
         "title": "A software founder teamed up with a reactor designer",
         "text": [
-          "Matt Loszak studied nuclear engineering and physics, then founded Humi and worked in software. Aalo says Humi sold for nine figures.",
+          "Matt Loszak studied engineering physics at Queen’s University in Canada. In 2016 he co-founded Humi, a software company for payroll and HR. Aalo says Humi sold for nine figures.",
           "Yasir Arafat led MARVEL, a small reactor project at Idaho National Laboratory, a US government lab. Aalo's design is inspired by it.",
           "One knew how to build and fund a company. The other had already led a reactor project."
         ],
@@ -93,6 +93,10 @@
           {
             "name": "MCJ interview",
             "url": "https://ovr.vc/inevitable-archive/aalo/"
+          },
+          {
+            "name": "BetaKit",
+            "url": "https://betakit.com/?p=376532"
           }
         ]
       },
@@ -193,12 +197,12 @@
       },
       {
         "when": "2027, planned",
-        "what": "Aalo-X, a 10 MW plant in Idaho, powers a small data center.",
+        "what": "A second 10 MW reactor at Aalo’s Idaho site is due to power a Crusoe data center next to it.",
         "planned": true
       },
       {
-        "when": "2028, planned",
-        "what": "Construction starts on the first commercial plant.",
+        "when": "Late 2028, planned",
+        "what": "First Aalo Pod, a group of five reactors, ready.",
         "planned": true
       },
       {
@@ -219,6 +223,10 @@
       {
         "name": "Aalo roadmap",
         "url": "https://www.aalo.com/aalo-x"
+      },
+      {
+        "name": "POWER magazine",
+        "url": "https://powermag.com/aalo-crusoe-plan-2027-inl-demonstration-pairing-nuclear-power-and-ai-data-center-load"
       }
     ]
   },
@@ -232,8 +240,8 @@
             "text": "AI companies need power soon, so speed may matter to them as much as price."
           },
           {
-            "title": "It uses ordinary reactor fuel",
-            "text": "Some newer designs need a more enriched fuel that is scarce. Aalo chose the type existing reactors use."
+            "title": "Its fuel is only a step up",
+            "text": "Aalo uses uranium enriched to about 8%. Today’s reactors mostly use under 5%, but some new designs need up to 20%, which is much harder to get."
           },
           {
             "title": "It has hit a real deadline",
@@ -284,7 +292,7 @@
       {
         "title": "Plenty of others are racing",
         "text": [
-          "Antares, Valar Atomics and Deployable Energy all started test reactors shortly before Aalo did.",
+          "Antares and Valar Atomics got their test reactors running in June and early July 2026, just before Aalo did.",
           "Rivals are also betting on very different sizes. Aalo's answer is to keep each reactor small and group five together."
         ],
         "sources": [

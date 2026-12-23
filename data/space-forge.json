@@ -18,7 +18,7 @@
   "disclaimer": "Future plans are the company's own.",
   "headline": "They put a tiny factory in space to make better computer chip materials",
   "summary": "Crystals can grow with fewer flaws when there's almost no gravity. Space Forge wants to grow them inside small satellites, then bring them home.",
-  "researched": "20 December 2026",
+  "researched": "21 December 2026",
   "facts": [
     {
       "label": "Founders",
@@ -37,8 +37,8 @@
     },
     {
       "label": "Team",
-      "value": "70",
-      "note": "2024 figure, the latest we found"
+      "value": "About 70 to 75",
+      "note": "Wikipedia (2024) and Dealroom"
     },
     {
       "label": "Valuation",
@@ -61,6 +61,10 @@
     {
       "name": "Caplight",
       "url": "https://www.caplight.com/company/spaceforge"
+    },
+    {
+      "name": "Dealroom",
+      "url": "https://dealroom.co/companies/space-forge/"
     }
   ],
   "background": {
@@ -69,8 +73,7 @@
         "title": "Their first satellite never reached space",
         "text": [
           "Western and Bacon met at the space company Thales Alenia Space, then started their own.",
-          "Their first satellite was lost in 2023 when the Virgin Orbit rocket carrying it failed. They built another, and it reached orbit in June 2025.",
-          "The company even gives out a Failure of the Month award. One winner had melted a hole in the carpet."
+          "Their first satellite was lost in 2023 when the Virgin Orbit rocket carrying it failed. They built another, and it reached orbit in June 2025."
         ],
         "sources": [
           {
@@ -226,8 +229,8 @@
             "text": "Better chip materials matter for defense, so public money may keep coming."
           },
           {
-            "title": "The furnace has run more than 100 times",
-            "text": "That makes it look like a working machine, not a lucky one-off."
+            "title": "The furnace works in orbit",
+            "text": "In December 2025 it reached about 1,000°C in space, hot enough to make crystals."
           }
         ]
       },
@@ -265,6 +268,10 @@
       {
         "name": "The Next Web",
         "url": "https://thenextweb.com/news/space-forge-uk-space-factory-launch"
+      },
+      {
+        "name": "Space.com",
+        "url": "https://www.space.com/space-exploration/a-completely-new-manufacturing-frontier-space-forge-fires-up-1st-commercial-semiconductor-factory-in-space"
       }
     ]
   },
@@ -273,7 +280,7 @@
       {
         "title": "An American rival is ahead on getting home",
         "text": [
-          "Varda Space Industries makes drug crystals in orbit. It returned some to Earth in 2024, which Space Forge has yet to do.",
+          "Varda Space Industries makes drug crystals in orbit. It first returned some to Earth in 2024 and has since flown six missions there and back, which Space Forge has yet to do once.",
           "They're aiming at different products for now: Varda at medicines, Space Forge at chips."
         ],
         "sources": [
@@ -284,6 +291,10 @@
           {
             "name": "Data Center Dynamics",
             "url": "https://www.datacenterdynamics.com/en/analysis/can-you-really-make-semiconductors-in-space/"
+          },
+          {
+            "name": "LA Business Journal",
+            "url": "https://labusinessjournal.com/manufacturing/varda-raises-250-million-in-series-d/"
           }
         ]
       },
@@ -292,8 +303,8 @@
         "bars": [
           {
             "label": "Varda",
-            "text": "$329M",
-            "value": 329
+            "text": "$598M",
+            "value": 598
           },
           {
             "label": "Space Forge",
@@ -313,6 +324,10 @@
           {
             "name": "Caplight",
             "url": "https://www.caplight.com/company/spaceforge"
+          },
+          {
+            "name": "LA Business Journal",
+            "url": "https://labusinessjournal.com/manufacturing/varda-raises-250-million-in-series-d/"
           }
         ]
       }

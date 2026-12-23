@@ -18,7 +18,7 @@
   "disclaimer": "Future plans are the company's own.",
   "headline": "They want to sell sunlight at night using mirrors in space",
   "summary": "A satellite unfolds a huge, thin mirror. It catches sunlight that would have missed Earth and points it at one spot on the ground, such as a solar farm.",
-  "researched": "20 December 2026",
+  "researched": "21 December 2026",
   "facts": [
     {
       "label": "Founders",
@@ -36,8 +36,8 @@
     },
     {
       "label": "Team",
-      "value": "60",
-      "note": "2026 figure"
+      "value": "About 40 to 60",
+      "note": "Sources differ: PitchBook says 38, Wikipedia says 60"
     },
     {
       "label": "Valuation",
@@ -60,6 +60,10 @@
     {
       "name": "FourWeekMBA",
       "url": "https://fourweekmba.com/companies/reflect-orbital/"
+    },
+    {
+      "name": "PitchBook",
+      "url": "https://pitchbook.com/profiles/company/521618-23"
     }
   ],
   "background": {
@@ -105,7 +109,7 @@
           }
         ],
         "text": [
-          "The first investors included Sequoia and Lux Capital, two well-known Silicon Valley firms."
+          "Sequoia, a famous Silicon Valley firm, led the first round. Lux Capital led the second."
         ],
         "sources": [
           {
@@ -115,6 +119,10 @@
           {
             "name": "citybiz",
             "url": "https://www.citybiz.co/?p=933651"
+          },
+          {
+            "name": "Reflect Orbital",
+            "url": "https://www.reflectorbital.com/news"
           }
         ]
       }
@@ -178,7 +186,7 @@
         "what": "Announces $73.5M in new funding."
       },
       {
-        "when": "Spring 2027, planned",
+        "when": "2027, planned",
         "what": "Launches the Eärendil-1 test satellite.",
         "planned": true
       }
@@ -199,6 +207,10 @@
       {
         "name": "Daily Galaxy",
         "url": "https://dailygalaxy.com/2026/12/sunlight-earth-after-dark-scientists-warn"
+      },
+      {
+        "name": "Nacionale, citing CNN",
+        "url": "https://www.nacionale.com/en/articles/what-is-reflect-orbital-space-mirror-earendil-1-light-up-night-launch-2027"
       }
     ]
   },
@@ -231,7 +243,7 @@
           },
           {
             "title": "People may not want brighter nights",
-            "text": "Astronomers object, and scientists worry about effects beyond the target area."
+            "text": "Astronomers object, a pilots’ union warned about glare, and scientists worry about effects beyond the target area."
           },
           {
             "title": "It needs a huge number of mirrors",
@@ -252,6 +264,10 @@
       {
         "name": "Daily Galaxy",
         "url": "https://dailygalaxy.com/2026/12/sunlight-earth-after-dark-scientists-warn"
+      },
+      {
+        "name": "Nacionale, citing CNN",
+        "url": "https://www.nacionale.com/en/articles/what-is-reflect-orbital-space-mirror-earendil-1-light-up-night-launch-2027"
       }
     ]
   },
